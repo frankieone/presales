@@ -1,0 +1,145 @@
+{
+  "status": 201,
+  "data": {
+    "individual": {
+      "addresses": [
+        {
+          "addressId": "28e90cfc-b7e0-4aa7-ad82-368e0bf7a31f",
+          "country": "AUS",
+          "locality": "Armadale",
+          "postalCode": "3143",
+          "status": "CURRENT",
+          "streetName": "Wattletree",
+          "streetNumber": "19",
+          "streetType": "Road",
+          "subdivision": "VIC",
+          "type": "RESIDENTIAL",
+          "updatedAt": "2026-09-03T06:06:43.695799Z"
+        }
+      ],
+      "consents": [
+        {
+          "type": "GENERAL"
+        },
+        {
+          "type": "DOCS"
+        }
+      ],
+      "createdAt": "2026-09-03T06:06:43.683176Z",
+      "dateOfBirth": {
+        "dateOfBirthId": "4c858540-d8a6-4d42-a97b-e5a0f825b0b3",
+        "day": "14",
+        "month": "03",
+        "normalized": "1974-03-14",
+        "type": "GREGORIAN",
+        "updatedAt": "2026-09-03T06:06:43.687442Z",
+        "year": "1974"
+      },
+      "documents": {
+        "IDENTITY": [
+          {
+            "class": "IDENTITY",
+            "country": "AUS",
+            "createdAt": "2026-09-03T06:06:43.746681Z",
+            "customAttributes": {
+              "check.0.date": {
+                "type": "STRING",
+                "value": "2024-06-01T00:00:00.000Z"
+              },
+              "check.0.result": {
+                "type": "STRING",
+                "value": "PASS"
+              },
+              "check.0.service": {
+                "type": "STRING",
+                "value": "legacy-idv"
+              },
+              "check.0.source": {
+                "type": "STRING",
+                "value": "LegacyKYCVendor"
+              },
+              "check.0.type": {
+                "type": "STRING",
+                "value": "name"
+              },
+              "check.1.date": {
+                "type": "STRING",
+                "value": "2024-06-01T00:00:00.000Z"
+              },
+              "check.1.result": {
+                "type": "STRING",
+                "value": "PASS"
+              },
+              "check.1.service": {
+                "type": "STRING",
+                "value": "legacy-idv"
+              },
+              "check.1.source": {
+                "type": "STRING",
+                "value": "LegacyKYCVendor"
+              },
+              "check.1.type": {
+                "type": "STRING",
+                "value": "dob"
+              },
+              "check.2.date": {
+                "type": "STRING",
+                "value": "2024-06-01T00:00:00.000Z"
+              },
+              "check.2.index": {
+                "type": "STRING",
+                "value": "0"
+              },
+              "check.2.result": {
+                "type": "STRING",
+                "value": "PASS"
+              },
+              "check.2.service": {
+                "type": "STRING",
+                "value": "legacy-idv"
+              },
+              "check.2.source": {
+                "type": "STRING",
+                "value": "LegacyKYCVendor"
+              },
+              "check.2.type": {
+                "type": "STRING",
+                "value": "address"
+              }
+            },
+            "documentId": "2fc6aca4-6d5d-4cd1-991e-bcdb56c58068",
+            "entityId": "5bafa462-506c-4b38-ae24-9f1f07f70147",
+            "type": "CHECK_RESULTS"
+          }
+        ]
+      },
+      "entityId": "5bafa462-506c-4b38-ae24-9f1f07f70147",
+      "entityType": "INDIVIDUAL",
+      "name": {
+        "displayName": "Quillon Braxmoor63013041",
+        "familyName": "Braxmoor63013041",
+        "givenName": "Quillon",
+        "language": "ENG",
+        "nameId": "818c4fdf-0dbf-46de-acc1-e8e237e9c80e",
+        "updatedAt": "2026-09-03T06:06:43.683176Z"
+      },
+      "schemaVersion": 2
+    },
+    "requestId": "01M1JY0WY88ZKCJ83MJP7ZWRT2",
+    "serviceProfiles": [
+      {
+        "createdAt": "2026-09-03T06:06:43.745137Z",
+        "createdBy": "",
+        "createdRequestId": "01M1JY0WY88ZKCJ83MJP7ZWRT2",
+        "entityId": "5bafa462-506c-4b38-ae24-9f1f07f70147",
+        "entityName": "Quillon Braxmoor63013041",
+        "entityType": "INDIVIDUAL",
+        "serviceName": "DEFAULT",
+        "serviceProfileId": "8cc7ba86-cbb3-437b-9748-34ed38ff3d4a",
+        "state": "INIT",
+        "subscriptions": [],
+        "updatedAt": "2026-09-03T06:06:43.745137Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "entityRelationships": [
+    {
+      "entity": {
+        "entityId": "3af06349-420a-4db7-a8b2-9d2a0e5a765d",
+        "entityType": "INDIVIDUAL"
+      },
+      "relationships": [
+        {
+          "role": {
+            "code": "UBO",
+            "description": "Ultimate Beneficial Owner"
+          },
+          "sourceId": "01a03bd2-8685-73b0-8ba5-f6eb50aa1884",
+          "type": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "entity": {
+        "entityId": "724c5149-61a6-4306-9799-1d91e6c35018",
+        "entityType": "INDIVIDUAL"
+      },
+      "relationships": [
+        {
+          "role": {
+            "code": "DR",
+            "description": "Director"
+          },
+          "sourceId": "01a03bd2-8685-73b0-8ba5-f6eb50aa1884",
+          "type": "OFFICIAL"
+        }
+      ]
+    }
+  ],
+  "requestId": "01M0XX52GRP3DAFX39MVF27QWF"
+}

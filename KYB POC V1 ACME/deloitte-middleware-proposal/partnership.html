@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deloitte × FrankieOne Partnership</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0C1C2B; --navy2:#13283D; --blue:#4284FB; --blue-l:#EBF2FE; --blue-m:#C9DCFE;
+    --grey:#626679; --line:#DDE2EA; --bg:#F6F8FB; --green:#44B988; --green-l:#E6F6EF;
+    --amber:#FBB041; --amber-t:#B8860B; --amber-l:#FEF5E4; --red:#F85655; --purple:#8A6CF0; --purple-l:#F0ECFE;
+    --dgreen:#86BC25; /* Deloitte green, used only to tag Deloitte-owned layers */
+  }
+  @page{ size:A4; margin:0 }
+  *{ box-sizing:border-box; margin:0; padding:0 }
+  html,body{ background:#fff }
+  body{ font-family:Figtree,"Helvetica Neue",Arial,sans-serif; color:var(--grey); font-size:9.6pt; line-height:1.45; -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  .page{ width:210mm; height:297mm; position:relative; overflow:hidden; page-break-after:always; padding:20mm 17mm 18mm }
+  .page:last-child{ page-break-after:auto }
+  h1,h2,h3,h4{ color:var(--navy); line-height:1.15 }
+  h2{ font-size:22pt; font-weight:800; letter-spacing:-.01em; margin-bottom:3mm }
+  h3{ font-size:11.5pt; font-weight:700; margin-bottom:1.5mm }
+  h4{ font-size:9.6pt; font-weight:700; margin-bottom:1mm }
+  p{ margin-bottom:2.5mm }
+  b,strong{ color:var(--navy); font-weight:700 }
+  .eyebrow{ display:inline-block; font-size:7.5pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--blue); margin-bottom:2.5mm }
+  .lede{ font-size:11pt; color:var(--navy); line-height:1.5; margin-bottom:5mm; max-width:160mm }
+  .runner{ position:absolute; top:9mm; left:17mm; right:17mm; display:flex; justify-content:space-between; font-size:7pt; letter-spacing:.08em; text-transform:uppercase; color:#9AA0B1; border-bottom:1px solid var(--line); padding-bottom:2mm }
+  .runner b{ color:var(--navy); font-weight:700 }
+  .foot{ position:absolute; bottom:8mm; left:17mm; right:17mm; display:flex; justify-content:space-between; font-size:7pt; color:#9AA0B1 }
+  .foot .pn{ color:var(--navy); font-weight:700 }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:5mm }
+  .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm }
+  .card{ border:1px solid var(--line); border-radius:3mm; padding:4mm; background:#fff }
+  .card.tint{ background:var(--bg); border-color:transparent }
+  .card .tag{ display:inline-block; font-size:6.8pt; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:.6mm 2mm; border-radius:10mm; margin-bottom:2mm }
+  .t-blue{ background:var(--blue-l); color:var(--blue) } .t-green{ background:var(--green-l); color:#2E8A63 }
+  .t-amber{ background:var(--amber-l); color:var(--amber-t) } .t-purple{ background:var(--purple-l); color:var(--purple) }
+  .t-dl{ background:#EEF6DD; color:#4E7A0B } .t-navy{ background:var(--navy); color:#fff }
+  ul.tick{ list-style:none } ul.tick li{ position:relative; padding-left:4.5mm; margin-bottom:1.3mm }
+  ul.tick li:before{ content:""; position:absolute; left:0; top:1.6mm; width:2mm; height:2mm; border-radius:50%; background:var(--blue) }
+  .callout{ background:var(--navy); color:#C8D3E0; border-radius:3mm; padding:5mm 6mm; }
+  .callout b{ color:#fff }
+  .stat{ font-size:20pt; font-weight:800; color:var(--blue); line-height:1 }
+  .mono{ font-family:"JetBrains Mono",Menlo,monospace; font-size:7.6pt }
+  table{ width:100%; border-collapse:collapse; font-size:8.3pt }
+  th{ background:var(--navy); color:#fff; text-align:left; font-weight:600; padding:2mm 2.5mm; font-size:7.6pt; letter-spacing:.03em }
+  th:first-child{ border-top-left-radius:2mm } th:last-child{ border-top-right-radius:2mm }
+  td{ padding:2mm 2.5mm; border-bottom:1px solid var(--line); vertical-align:top }
+  td.m{ font-family:"JetBrains Mono",Menlo,monospace; font-size:7.1pt; color:var(--navy); white-space:nowrap }
+  .verb{ display:inline-block; font-weight:700; font-size:6.6pt; padding:.3mm 1.4mm; border-radius:1mm; margin-right:1.2mm; color:#fff }
+  .post{ background:var(--blue) } .get{ background:var(--green) } .hook{ background:var(--purple) }
+  svg text{ font-family:Figtree,"Helvetica Neue",Arial,sans-serif }
+  .fig{ margin:2mm 0 4mm }
+  .inv h4{ font-size:8.6pt } .inv p{ font-size:7.9pt; line-height:1.38 }
+  .compact .card{ padding:3mm 3.5mm } .compact p{ font-size:8.7pt; line-height:1.4; margin-bottom:1.5mm } .compact h3{ font-size:10.5pt } .compact p.mono{ font-size:7.2pt; margin:0 }
+  .figcap{ font-size:7.5pt; color:#9AA0B1; margin-top:1.5mm }
+  .legend{ display:flex; gap:5mm; font-size:7.4pt; margin-top:2mm; flex-wrap:wrap }
+  .legend span{ display:inline-flex; align-items:center; gap:1.5mm }
+  .sw{ width:3mm; height:3mm; border-radius:.8mm; display:inline-block }
+
+  /* cover */
+  .cover{ background:#0D1923; color:#fff; padding:0 }
+  .cover .globe{ position:absolute; right:-38mm; top:-6mm; width:190mm; opacity:.95 }
+  .cover .logo{ position:absolute; left:17mm; top:18mm; width:48mm }
+  .cover .body{ position:absolute; left:17mm; right:17mm; top:128mm }
+  .cover h1{ color:#fff; font-size:34pt; font-weight:800; letter-spacing:-.02em; line-height:1.06; margin:4mm 0 6mm; max-width:165mm }
+  .cover h1 em{ font-style:normal; color:var(--blue) }
+  .cover .sub{ font-size:12.5pt; color:#AFC0D3; max-width:150mm; line-height:1.5 }
+  .cover .parties{ display:flex; gap:3mm; margin-top:12mm; align-items:center }
+  .cover .pill{ border:1px solid #2B4258; border-radius:20mm; padding:2.2mm 5mm; font-size:9pt; color:#DCE6F1; font-weight:600 }
+  .cover .pill.dl{ border-color:#86BC25 } .cover .pill.fo{ border-color:var(--blue) }
+  .cover .x{ color:#5D7690; font-weight:700 }
+  .cover .meta{ position:absolute; left:17mm; right:17mm; bottom:16mm; display:flex; justify-content:space-between; font-size:8pt; color:#7D93AA; border-top:1px solid #22364A; padding-top:4mm }
+  .cover .eyebrow{ color:#7FAAFC }
+</style>
+</head>
+<body>
+
+<!-- ============================ PAGE 1 — COVER ============================ -->
+<section class="page cover">
+  <img class="globe" src="assets/globe-network-graphic.png" alt="">
+  <img class="logo" src="assets/frankieone-logo-white.png" alt="FrankieOne">
+  <div class="body">
+    <span class="eyebrow">Partnership proposal · Prepared for Deloitte Digital</span>
+    <h1>Verification-as-a-Service,<br>inside the systems<br>clients <em>already use</em></h1>
+    <p class="sub">FrankieOne works across the CRM and case management tools clients already run, such as Microsoft Dynamics. Deloitte implements the integration for each client, covering KYIB, KYC, IDV, fraud and AML.</p>
+    <div class="parties">
+      <span class="pill">Deloitte clients</span><span class="x">↔</span>
+      <span class="pill dl">Deloitte implementation</span><span class="x">↔</span>
+      <span class="pill fo">FrankieOne platform</span>
+    </div>
+  </div>
+  <div class="meta">
+    <span>October 2026 · Draft for discussion</span>
+    <span>Commercial-in-confidence</span>
+  </div>
+</section>
+
+<!-- ============================ PAGE 2 — EXEC SUMMARY ============================ -->
+<section class="page">
+  <div class="runner"><span><b>Deloitte × FrankieOne</b> · Partnership proposal</span><span>Executive summary</span></div>
+
+  <span class="eyebrow">01 · Executive summary</span>
+  <h2>One verification platform, any system of record.</h2>
+  <p class="lede">Deloitte already owns the client relationship, and often the system of record. FrankieOne is an integration: one API that plugs verification into whichever system a client uses. Microsoft Dynamics is the one in focus today. Each client has its own Dynamics (or other CRM), set up its own way, so Deloitte implements the integration for each client. What stays the same every time is FrankieOne: one API, one data model, one set of workflows. Every client gets compliance-grade onboarding inside the screen they already use. That opens up a potential revenue stream for Deloitte.</p>
+
+  <div class="grid3" style="margin-bottom:6mm">
+    <div class="card">
+      <span class="tag t-dl">For Deloitte</span>
+      <h3>Repeatable implementation work</h3>
+      <ul class="tick">
+        <li>Implement FrankieOne into each client's Dynamics or other CRM, against the same API and data model every time</li>
+        <li>Then build the potential for a revenue stream and/or a managed service offering: AML exception handling, trust review, EDD</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag t-blue">For Deloitte's clients</span>
+      <h3>One pane of glass</h3>
+      <ul class="tick">
+        <li>KYIB, KYC, IDV, fraud and AML results land directly on the case in the client's own system</li>
+        <li>No extra vendor portal, logins or re-keying</li>
+        <li>Option to hand alert triage to Deloitte as a managed service</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag t-navy">For FrankieOne</span>
+      <h3>Reach through a trusted channel</h3>
+      <ul class="tick">
+        <li>Access to Deloitte's enterprise and government clients</li>
+        <li>Volume through a single, well-governed integration</li>
+        <li>Co-sell on regulated-sector opportunities</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid2" style="margin-bottom:6mm">
+    <div>
+      <h3>A high-level proposal</h3>
+      <ol style="padding-left:4.5mm">
+        <li style="margin-bottom:1.5mm"><b>Deloitte implements</b> FrankieOne into each client's system, starting with Microsoft Dynamics: the connection, data mapping and approval workflows.</li>
+        <li style="margin-bottom:1.5mm"><b>FrankieOne orchestrates</b> every KYIB, KYC, AML, fraud and transaction monitoring check, headless. Results arrive through the API and webhooks, removing the need for FrankieOne portal access.</li>
+        <li style="margin-bottom:1.5mm"><b>Each client keeps its own setup</b> in its own system, with its own FrankieOne account. Data, configuration and billing stay separate.</li>
+        <li><b>Deloitte has the option to own the commercial relationship</b> and manage commercials with the end customer.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Why now</h3>
+      <ul class="tick">
+        <li><b>AML/CTF Tranche 2</b> extends obligations to accountants, lawyers, real estate firms and other professional services firms. Many of them are Deloitte clients who now need KYIB and KYC, often for the first time.</li>
+        <li><b>Government and enterprise</b> buyers want verification inside the platforms they already run, not in another SaaS console.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout">
+    <b>The ask.</b> Agree to co-design a reference architecture and commercial model for FrankieOne integrations delivered by Deloitte, starting with Microsoft Dynamics, prove it with a first client, then offer it across Deloitte clients.
+  </div>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">2</span></div>
+</section>
+
+<!-- ============================ PAGE 3 — PARTNERSHIP MODEL ============================ -->
+<section class="page">
+  <div class="runner"><span><b>Deloitte × FrankieOne</b> · Partnership proposal</span><span>Partnership model</span></div>
+
+  <span class="eyebrow">02 · The partnership model</span>
+  <h2>One contract, one invoice, every provider</h2>
+  <p class="lede">Deloitte owns the client relationship and the integration. FrankieOne orchestrates KYIB, KYC, AML, fraud and transaction monitoring, and holds every provider contract, so neither Deloitte nor its clients manage dozens of vendors.</p>
+
+  <div class="fig">
+  <svg viewBox="0 0 680 400" width="100%">
+    <defs>
+      </defs>
+    
+    <text x="70" y="16" text-anchor="middle" font-size="9" font-weight="700" fill="#9AA0B1" letter-spacing="1.2">CLIENTS</text>
+    <text x="262" y="16" text-anchor="middle" font-size="9" font-weight="700" fill="#9AA0B1" letter-spacing="1.2">DELOITTE</text>
+    <text x="458" y="16" text-anchor="middle" font-size="9" font-weight="700" fill="#9AA0B1" letter-spacing="1.2">FRANKIEONE</text>
+    <text x="625" y="16" text-anchor="middle" font-size="9" font-weight="700" fill="#9AA0B1" letter-spacing="1.2">PROVIDERS</text>
+
+    
+    <g font-size="10" fill="#0C1C2B" font-weight="600">
+      <rect x="10" y="30" width="120" height="40" rx="8" fill="#F6F8FB" stroke="#DDE2EA" /><text x="70" y="54" text-anchor="middle">Government dept.</text>
+      <rect x="10" y="80" width="120" height="40" rx="8" fill="#F6F8FB" stroke="#DDE2EA" /><text x="70" y="104" text-anchor="middle">Bank / lender</text>
+      <rect x="10" y="130" width="120" height="40" rx="8" fill="#F6F8FB" stroke="#DDE2EA" /><text x="70" y="154" text-anchor="middle">Accounting firm</text>
+      <rect x="10" y="180" width="120" height="40" rx="8" fill="#F6F8FB" stroke="#DDE2EA" /><text x="70" y="204" text-anchor="middle">Law / real estate</text>
+      <rect x="10" y="230" width="120" height="40" rx="8" fill="#F6F8FB" stroke="#DDE2EA" /><text x="70" y="254" text-anchor="middle">Super / wealth</text>
+    </g>
+    <text x="70" y="290" text-anchor="middle" font-size="9" fill="#9AA0B1">…and more Deloitte clients</text>
+
+    
+    <g stroke="#4284FB" stroke-width="1.6" fill="none">
+      <path d="M 130.0 50.0 C 160.0 50.0 150.0 150.0 168.0 150.0 L 172.6 150.0" />
+      <path d="M 130.0 100.0 C 160.0 100.0 150.0 150.0 168.0 150.0 L 172.6 150.0" />
+      <path d="M 130.0 150.0 L 172.6 150.0" />
+      <path d="M 130.0 200.0 C 160.0 200.0 150.0 150.0 168.0 150.0 L 172.6 150.0" />
+      <path d="M 130.0 250.0 C 160.0 250.0 150.0 150.0 168.0 150.0 L 172.6 150.0" />
+    </g>
+
+    
+    <rect x="180" y="30" width="165" height="240" rx="12" fill="#fff" stroke="#86BC25" stroke-width="2" />
+    <rect x="180" y="30" width="165" height="30" rx="12" fill="#86BC25" /><rect x="180" y="48" width="165" height="12" fill="#86BC25" />
+    <text x="262" y="50" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">Deloitte implementation</text>
+    <g font-size="9.2" fill="#0C1C2B">
+      <rect x="192" y="72" width="141" height="30" rx="6" fill="#F4F9EA" /><text x="262" y="91" text-anchor="middle">Case management</text>
+      <rect x="192" y="108" width="141" height="30" rx="6" fill="#F4F9EA" /><text x="262" y="127" text-anchor="middle">Integration to FrankieOne</text>
+      <rect x="192" y="144" width="141" height="30" rx="6" fill="#F4F9EA" /><text x="262" y="163" text-anchor="middle">Approvals and audit trail</text>
+      <rect x="192" y="180" width="141" height="30" rx="6" fill="#F4F9EA" /><text x="262" y="199" text-anchor="middle">Reporting</text>
+      <rect x="192" y="216" width="141" height="42" rx="6" fill="#0C1C2B" /><text x="262" y="234" text-anchor="middle" fill="#fff" font-weight="700">Managed services</text><text x="262" y="249" text-anchor="middle" fill="#AFC0D3" font-size="8.4">AML alerts · trusts · EDD</text>
+    </g>
+
+    
+    <path d="M 345.0 135.0 L 365.8 135.0" stroke="#4284FB" stroke-width="2.4" />
+    <path d="M 372.0 165.0 L 351.2 165.0" stroke="#8A6CF0" stroke-width="2.4" />
+    <text x="360" y="288" text-anchor="middle" font-size="8" font-weight="700"><tspan fill="#4284FB">API</tspan><tspan fill="#9AA0B1"> + </tspan><tspan fill="#8A6CF0">webhooks</tspan></text>
+
+    
+    <rect x="375" y="30" width="165" height="240" rx="12" fill="#0C1C2B" />
+    <text x="458" y="52" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">FrankieOne platform</text>
+    <g font-size="9.2" fill="#fff">
+      <rect x="387" y="72" width="141" height="30" rx="6" fill="#1D3550" /><text x="458" y="91" text-anchor="middle" font-weight="700">Orchestration</text>
+      <rect x="387" y="108" width="141" height="30" rx="6" fill="#1D3550" /><text x="458" y="127" text-anchor="middle">Common data model</text>
+      <rect x="387" y="144" width="141" height="30" rx="6" fill="#1D3550" /><text x="458" y="163" text-anchor="middle">Risk scoring and decisioning</text>
+      <rect x="387" y="180" width="141" height="30" rx="6" fill="#1D3550" /><text x="458" y="199" text-anchor="middle">Ongoing monitoring</text>
+      <rect x="387" y="216" width="141" height="42" rx="6" fill="#4284FB" /><text x="458" y="234" text-anchor="middle" font-weight="700">Account per client</text><text x="458" y="249" text-anchor="middle" fill="#EBF2FE" font-size="8.4">data kept separate</text>
+    </g>
+
+    
+    <g stroke="#4284FB" stroke-width="1.6" fill="none">
+      <path d="M 540.0 150.0 C 560.0 150.0 550.0 50.0 562.0 50.0 L 566.6 50.0" />
+      <path d="M 540.0 150.0 C 560.0 150.0 550.0 100.0 562.0 100.0 L 566.6 100.0" />
+      <path d="M 540.0 150.0 L 566.6 150.0" />
+      <path d="M 540.0 150.0 C 560.0 150.0 550.0 200.0 562.0 200.0 L 566.6 200.0" />
+      <path d="M 540.0 150.0 C 560.0 150.0 550.0 250.0 562.0 250.0 L 566.6 250.0" />
+    </g>
+    <g font-size="9.4" fill="#0C1C2B" font-weight="600">
+      <rect x="574" y="30" width="102" height="40" rx="8" fill="#EBF2FE" /><text x="625" y="54" text-anchor="middle">KYIB sources</text>
+      <rect x="574" y="80" width="102" height="40" rx="8" fill="#EBF2FE" /><text x="625" y="104" text-anchor="middle">KYC data sources</text>
+      <rect x="574" y="130" width="102" height="40" rx="8" fill="#EBF2FE" /><text x="625" y="154" text-anchor="middle">IDV and biometrics</text>
+      <rect x="574" y="180" width="102" height="40" rx="8" fill="#EBF2FE" /><text x="625" y="197" text-anchor="middle">Fraud: device</text><text x="625" y="210" text-anchor="middle">+ email intel</text>
+      <rect x="574" y="230" width="102" height="40" rx="8" fill="#EBF2FE" /><text x="625" y="247" text-anchor="middle">PEP, sanctions</text><text x="625" y="260" text-anchor="middle">+ adverse media</text>
+    </g>
+
+    
+    <line x1="10" y1="318" x2="676" y2="318" stroke="#DDE2EA" />
+    <text x="10" y="338" font-size="9" font-weight="700" fill="#9AA0B1" letter-spacing="1.2">COMMERCIAL FLOW</text>
+    <rect x="10" y="350" width="120" height="40" rx="8" fill="#E6F6EF" /><text x="70" y="367" text-anchor="middle" font-size="9.4" font-weight="700" fill="#0C1C2B">Client</text><text x="70" y="381" text-anchor="middle" font-size="8.2" fill="#626679">contracts with either party</text>
+    <path d="M 130.0 370.0 L 172.2 370.0" stroke="#44B988" stroke-width="2" />
+    <rect x="180" y="350" width="165" height="40" rx="8" fill="#E6F6EF" /><text x="262" y="367" text-anchor="middle" font-size="9.4" font-weight="700" fill="#0C1C2B">Deloitte</text><text x="262" y="381" text-anchor="middle" font-size="8.2" fill="#626679">implementation + services</text>
+    <path d="M 345.0 370.0 L 366.2 370.0" stroke="#44B988" stroke-width="2" />
+    <rect x="375" y="350" width="165" height="40" rx="8" fill="#E6F6EF" /><text x="458" y="367" text-anchor="middle" font-size="9.4" font-weight="700" fill="#0C1C2B">FrankieOne</text><text x="458" y="381" text-anchor="middle" font-size="8.2" fill="#626679">direct or via Deloitte</text>
+    <path d="M 540.0 370.0 L 566.2 370.0" stroke="#44B988" stroke-width="2" />
+    <rect x="574" y="350" width="102" height="40" rx="8" fill="#E6F6EF" /><text x="625" y="367" text-anchor="middle" font-size="9.4" font-weight="700" fill="#0C1C2B">Providers</text><text x="625" y="381" text-anchor="middle" font-size="8.2" fill="#626679">paid by FrankieOne</text>
+  <g><polygon points="178.0,150.0 170.3,153.3 170.3,146.7" fill="#4284FB" /><polygon points="178.0,150.0 170.3,153.3 170.3,146.7" fill="#4284FB" /><polygon points="178.0,150.0 170.3,153.3 170.3,146.7" fill="#4284FB" /><polygon points="178.0,150.0 170.3,153.3 170.3,146.7" fill="#4284FB" /><polygon points="178.0,150.0 170.3,153.3 170.3,146.7" fill="#4284FB" /><polygon points="372.0,135.0 363.1,138.7 363.1,131.3" fill="#4284FB" /><polygon points="345.0,165.0 353.9,161.3 353.9,168.7" fill="#8A6CF0" /><polygon points="572.0,50.0 564.3,53.3 564.3,46.7" fill="#4284FB" /><polygon points="572.0,100.0 564.3,103.3 564.3,96.7" fill="#4284FB" /><polygon points="572.0,150.0 564.3,153.3 564.3,146.7" fill="#4284FB" /><polygon points="572.0,200.0 564.3,203.3 564.3,196.7" fill="#4284FB" /><polygon points="572.0,250.0 564.3,253.3 564.3,246.7" fill="#4284FB" /><polygon points="178.0,370.0 169.7,373.5 169.7,366.5" fill="#44B988" /><polygon points="372.0,370.0 363.7,373.5 363.7,366.5" fill="#44B988" /><polygon points="572.0,370.0 563.7,373.5 563.7,366.5" fill="#44B988" /></g></svg>
+  <div class="figcap">Figure 1 — Ecosystem and commercial flow. The client can contract with Deloitte or directly with FrankieOne; we are flexible.</div>
+  </div>
+
+  <table>
+    <tr><th style="width:24%">Revenue stream</th><th style="width:38%">Deloitte opportunity</th><th>Notes</th></tr>
+    <tr><td><b>Implementation</b></td><td>Integrate FrankieOne into each client's Dynamics or other CRM</td><td>The FrankieOne side is the same every time: one API and data model</td></tr>
+    <tr><td><b>Managed services</b></td><td>Potential for Deloitte analysts to review trusts, complex decisions, no-decisions and cases needing enhanced due diligence</td><td>Optional add-on; higher margin and stickier</td></tr>
+    <tr><td><b>Advisory</b></td><td>AML/CTF program design, risk methodology, regulator readiness</td><td>Natural pull-through from Tranche 2</td></tr>
+    <tr><td><b>Commercial relationship</b> (optional)</td><td>Hold the FrankieOne contract and re-sell checks, with the potential for margin</td><td>Or the client contracts with FrankieOne directly</td></tr>
+  </table>
+  <h3 style="margin-top:4mm">A single invoice across many vendors</h3>
+  <div class="inv" style="display:grid;grid-template-columns:repeat(4,1fr);gap:2.5mm">
+    <div class="card tint" style="padding:2.6mm 3mm"><h4>One commercial agreement</h4><p style="margin:0">FrankieOne holds every registry, data and screening contract.</p></div>
+    <div class="card tint" style="padding:2.6mm 3mm"><h4>One invoice, per client</h4><p style="margin:0">All provider usage on one invoice, broken down by client.</p></div>
+    <div class="card tint" style="padding:2.6mm 3mm"><h4>One security review</h4><p style="margin:0">Assess one platform, not each provider behind it.</p></div>
+    <div class="card tint" style="padding:2.6mm 3mm"><h4>Same invoice, new providers</h4><p style="margin:0">A new source is a routing change, not a new vendor.</p></div>
+  </div>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">3</span></div>
+</section>
+
+<!-- ============================ PAGE 4 — SERVICE CATALOGUE ============================ -->
+<section class="page">
+  <div class="runner"><span><b>Deloitte × FrankieOne</b> · Partnership proposal</span><span>Service catalogue</span></div>
+
+  <span class="eyebrow">03 · What Deloitte can offer its clients</span>
+  <h2>A full verification catalogue behind one API</h2>
+  <p class="lede">Every capability below is configured as a FrankieOne workflow. The integration calls a workflow by name, so Deloitte can add a service for a client without changing the integration.</p>
+
+  <div class="grid3 compact" style="margin-bottom:4mm">
+    <div class="card">
+      <span class="tag t-blue">KYIB</span>
+      <h3>Business verification (KYIB)</h3>
+      <p>Know your business, in Australia and internationally, with routing between multiple sources. Returns profiles, officeholders, shareholders and UBOs.</p>
+      <p class="mono" style="color:var(--navy)">AUS / GLB-Organization-Ownership</p>
+    </div>
+    <div class="card">
+      <span class="tag t-blue">KYC</span>
+      <h3>Individual verification</h3>
+      <p>Electronic verification of directors, UBOs, signatories and customers against data sources in Australia and internationally, with configurable match rules.</p>
+      <p class="mono" style="color:var(--navy)">KYC service profile</p>
+    </div>
+    <div class="card">
+      <span class="tag t-purple">IDV</span>
+      <h3>Identity documents and biometrics</h3>
+      <p>Document capture, liveness and face match through a choice of IDV providers. Clients can be sent a hosted link, so the client's system never handles images.</p>
+      <p class="mono" style="color:var(--navy)">OneSDK · hosted URL</p>
+    </div>
+    <div class="card">
+      <span class="tag t-amber">Fraud</span>
+      <h3>Fraud: device and email intelligence</h3>
+      <p>Device intelligence (fingerprinting, emulators, proxies and VPNs) and email intelligence (age, reputation, risky domains). The fraud signals feed a single risk score on the entity.</p>
+      <p class="mono" style="color:var(--navy)">Device · email → entity score</p>
+    </div>
+    <div class="card">
+      <span class="tag t-amber">AML</span>
+      <h3>Screening and monitoring</h3>
+      <p>PEP, sanctions and adverse media screening for organisations and individuals, plus ongoing monitoring that pushes new alerts to the client's system as they happen.</p>
+      <p class="mono" style="color:var(--navy)">Screening · monitoring webhooks</p>
+    </div>
+    <div class="card">
+      <span class="tag t-green">Trusts</span>
+      <h3>Trust Analyzer</h3>
+      <p>Upload a trust deed and get back the trust name, type, trustees, settlors and beneficiaries as structured data, linked to the organisation's ownership graph.</p>
+      <p class="mono" style="color:var(--navy)">GLB-Trust-Analysis</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:2mm">Deloitte's value-added layer</h3>
+  <p style="margin-bottom:1mm">The platform automates the bulk of cases. Exceptions are where Deloitte's people add value, as a managed service and an additional revenue stream.</p>
+
+  <svg viewBox="0 0 680 150" width="100%" class="fig">
+    <rect x="0" y="0" width="680" height="62" rx="10" fill="#0C1C2B" />
+    <text x="16" y="22" font-size="9" font-weight="700" fill="#7FAAFC" letter-spacing="1.2">FRANKIEONE · AUTOMATED</text>
+    <g font-size="9.6" fill="#fff" font-weight="600">
+      <rect x="16" y="32" width="100" height="22" rx="11" fill="#1D3550" /><text x="66" y="47" text-anchor="middle">KYIB</text>
+      <rect x="124" y="32" width="100" height="22" rx="11" fill="#1D3550" /><text x="174" y="47" text-anchor="middle">KYC</text>
+      <rect x="232" y="32" width="100" height="22" rx="11" fill="#1D3550" /><text x="282" y="47" text-anchor="middle">IDV + biometrics</text>
+      <rect x="340" y="32" width="100" height="22" rx="11" fill="#1D3550" /><text x="390" y="47" text-anchor="middle">Fraud signals</text>
+      <rect x="448" y="32" width="100" height="22" rx="11" fill="#1D3550" /><text x="498" y="47" text-anchor="middle">AML screening</text>
+      <rect x="556" y="32" width="108" height="22" rx="11" fill="#1D3550" /><text x="610" y="47" text-anchor="middle">Trust extraction</text>
+    </g>
+    <path d="M340,64 L340,84" stroke="#9AA0B1" stroke-width="1.4" stroke-dasharray="3 3" />
+    <text x="350" y="78" font-size="8.4" fill="#626679">Only exceptions escalate: potential matches, unresolved owners, complex trusts</text>
+    <rect x="0" y="88" width="680" height="62" rx="10" fill="#F4F9EA" stroke="#86BC25" stroke-width="1.5" />
+    <text x="16" y="110" font-size="9" font-weight="700" fill="#4E7A0B" letter-spacing="1.2">DELOITTE · MANAGED SERVICE (OPTIONAL)</text>
+    <g font-size="9.6" fill="#0C1C2B" font-weight="600">
+      <rect x="16" y="120" width="150" height="22" rx="11" fill="#fff" stroke="#C8E09A" /><text x="91" y="135" text-anchor="middle">AML alert triage</text>
+      <rect x="176" y="120" width="150" height="22" rx="11" fill="#fff" stroke="#C8E09A" /><text x="251" y="135" text-anchor="middle">Trust and UBO review</text>
+      <rect x="336" y="120" width="150" height="22" rx="11" fill="#fff" stroke="#C8E09A" /><text x="411" y="135" text-anchor="middle">Enhanced due diligence</text>
+      <rect x="496" y="120" width="168" height="22" rx="11" fill="#fff" stroke="#C8E09A" /><text x="580" y="135" text-anchor="middle">Monitoring alert response</text>
+    </g>
+  <g /></svg>
+
+  <h3 style="margin-top:0">Packaging it for sale: an illustrative tiering</h3>
+  <div class="grid3 compact">
+    <div class="card tint"><span class="tag t-blue">Essentials</span><h4>KYIB + AML</h4><p style="margin:0">Registry, ownership, UBOs, PEP and sanctions screening, and ongoing monitoring.</p></div>
+    <div class="card tint"><span class="tag t-purple">Professional</span><h4>+ KYC, IDV, fraud, trusts</h4><p style="margin:0">Full person verification with biometrics, device and email fraud intelligence, and Trust Analyzer.</p></div>
+    <div class="card tint"><span class="tag t-dl">Managed</span><h4>+ Deloitte operations</h4><p style="margin:0">Deloitte analysts evaluate every alert and exception under an agreed SLA.</p></div>
+  </div>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">4</span></div>
+</section>
+
+<!-- ============================ PAGE 5 — REFERENCE ARCHITECTURE ============================ -->
+<section class="page">
+  <div class="runner"><span><b>Deloitte × FrankieOne</b> · Partnership proposal</span><span>Reference architecture</span></div>
+
+  <span class="eyebrow">04 · Technical architecture</span>
+  <h2>Reference architecture</h2>
+  <p class="lede">A conceptual design for discussion. It shows what each layer does, not how any one client is built. FrankieOne is the orchestration platform for KYIB, KYC, AML, fraud and transaction monitoring, and the same pattern works for Microsoft Dynamics, Salesforce, a client's own platform, or FrankieOne's portal. There is no middleware in between: the client's system connects straight to FrankieOne, and Deloitte sets up and manages that side.</p>
+
+  <div class="fig">
+  <svg viewBox="0 0 680 410" width="100%">
+    <rect x="0" y="0" width="680" height="176" rx="10" fill="#F6F8FB"/>
+    <text x="14" y="20" font-size="8.6" font-weight="700" fill="#9AA0B1" letter-spacing="1.2">① CLIENT SYSTEM OF RECORD · WHICHEVER PLATFORM THE CLIENT USES</text>
+    <g font-size="9.4" fill="#0C1C2B" text-anchor="middle">
+      <rect x="14" y="32" width="150" height="52" rx="7" fill="#fff" stroke="#86BC25" stroke-width="1.6"/><text x="89" y="54" font-weight="700">Microsoft Dynamics</text><text x="89" y="70" font-size="8.4" fill="#4E7A0B">current focus</text>
+      <rect x="176" y="32" width="150" height="52" rx="7" fill="#fff" stroke="#DDE2EA"/><text x="251" y="54" font-weight="700">Salesforce</text><text x="251" y="70" font-size="8.4" fill="#626679">CRM / case management</text>
+      <rect x="338" y="32" width="150" height="52" rx="7" fill="#fff" stroke="#DDE2EA"/><text x="413" y="54" font-weight="700">Client's own platform</text><text x="413" y="70" font-size="8.4" fill="#626679">in-house case management</text>
+      <rect x="500" y="32" width="166" height="52" rx="7" fill="#fff" stroke="#DDE2EA"/><text x="583" y="54" font-weight="700">FrankieOne portal</text><text x="583" y="70" font-size="8.4" fill="#626679">built-in case management</text>
+    </g>
+    <rect x="14" y="96" width="652" height="68" rx="8" fill="#F4F9EA" stroke="#86BC25" stroke-width="1.4"/>
+    <text x="26" y="114" font-size="8.6" font-weight="700" fill="#4E7A0B" letter-spacing="1.2">SET UP AND MANAGED BY DELOITTE, INSIDE THE CLIENT'S SYSTEM (DYNAMICS TODAY)</text>
+    <g font-size="8.8" fill="#0C1C2B" text-anchor="middle">
+      <rect x="26" y="124" width="148" height="28" rx="14" fill="#fff" stroke="#C8E09A"/><text x="100" y="142">API connection</text>
+      <rect x="186" y="124" width="148" height="28" rx="14" fill="#fff" stroke="#C8E09A"/><text x="260" y="142">Data mapping to case records</text>
+      <rect x="346" y="124" width="148" height="28" rx="14" fill="#fff" stroke="#C8E09A"/><text x="420" y="142">Webhook endpoint</text>
+      <rect x="506" y="124" width="148" height="28" rx="14" fill="#fff" stroke="#C8E09A"/><text x="580" y="142">Approvals and audit trail</text>
+    </g>
+    <path d="M251,176 L251,206.7" stroke="#4284FB" stroke-width="2"/><polygon points="251.0,212.0 247.8,204.5 254.2,204.5" fill="#4284FB"/>
+    <path d="M431,212 L431,181.3" stroke="#8A6CF0" stroke-width="2"/><polygon points="431.0,176.0 434.1,183.5 427.9,183.5" fill="#8A6CF0"/>
+    <text x="260" y="198" font-size="8.2" fill="#4284FB" font-weight="700">HTTPS · REST · client's own API key</text>
+    <text x="440" y="198" font-size="8.2" fill="#8A6CF0" font-weight="700">signed webhooks (events)</text>
+    <rect x="0" y="214" width="680" height="110" rx="10" fill="#0C1C2B"/>
+    <text x="14" y="234" font-size="8.6" font-weight="700" fill="#7FAAFC" letter-spacing="1.2">② FRANKIEONE · ORCHESTRATION PLATFORM · AWS SYDNEY (BACKUPS IN MELBOURNE)</text>
+    <g font-size="9.4" fill="#fff" text-anchor="middle">
+      <rect x="14" y="246" width="120" height="66" rx="7" fill="#1D3550"/><text x="74" y="272" font-weight="700">V2 API</text><text x="74" y="288" font-size="8.4" fill="#AFC0D3">individuals ·</text><text x="74" y="300" font-size="8.4" fill="#AFC0D3">organisations</text>
+      <rect x="146" y="246" width="120" height="66" rx="7" fill="#1D3550"/><text x="206" y="272" font-weight="700">Orchestration</text><text x="206" y="288" font-size="8.4" fill="#AFC0D3">KYIB · KYC · AML ·</text><text x="206" y="300" font-size="8.4" fill="#AFC0D3">fraud · transactions</text>
+      <rect x="278" y="246" width="120" height="66" rx="7" fill="#1D3550"/><text x="338" y="272" font-weight="700">Entity graph</text><text x="338" y="288" font-size="8.4" fill="#AFC0D3">orgs, people, trusts,</text><text x="338" y="300" font-size="8.4" fill="#AFC0D3">relationships</text>
+      <rect x="410" y="246" width="120" height="66" rx="7" fill="#1D3550"/><text x="470" y="272" font-weight="700">Monitoring</text><text x="470" y="288" font-size="8.4" fill="#AFC0D3">AML and registry</text><text x="470" y="300" font-size="8.4" fill="#AFC0D3">change events</text>
+      <rect x="542" y="246" width="124" height="66" rx="7" fill="#4284FB"/><text x="604" y="272" font-weight="700">Account per client</text><text x="604" y="288" font-size="8.4" fill="#EBF2FE">direct, or under a</text><text x="604" y="300" font-size="8.4" fill="#EBF2FE">Deloitte parent</text>
+    </g>
+    <path d="M340,324 L340,342.7" stroke="#4284FB" stroke-width="2"/><polygon points="340.0,348.0 336.9,340.5 343.1,340.5" fill="#4284FB"/>
+    <rect x="0" y="350" width="680" height="56" rx="10" fill="#EBF2FE"/>
+    <text x="14" y="368" font-size="8.6" font-weight="700" fill="#4284FB" letter-spacing="1.2">③ PROVIDER NETWORK · SWAPPABLE WITHOUT CHANGING THE CLIENT SYSTEM</text>
+    <text x="14" y="391" font-size="8.6" fill="#0C1C2B" font-weight="600">KYIB sources<tspan fill="#9AA0B1">  ·  </tspan>KYC data sources<tspan fill="#9AA0B1">  ·  </tspan>IDV / biometrics<tspan fill="#9AA0B1">  ·  </tspan>Fraud: device + email intel<tspan fill="#9AA0B1">  ·  </tspan>PEP / sanctions / media</text>
+  </svg>
+  <div class="figcap">Figure 2 — Conceptual architecture. The client's system calls FrankieOne directly and receives results by webhook. There is no separate middleware: Deloitte sets up and manages the client-system side, and FrankieOne does the orchestration.</div>
+  </div>
+
+  <div class="grid3" style="gap:4mm">
+    <div class="card tint"><h4>Integrate once</h4><p style="margin:0">Each system maps a single FrankieOne schema. New sources, countries or routing rules appear as workflow changes, not client-system rewrites.</p></div>
+    <div class="card tint"><h4>Audit trail by default</h4><p style="margin:0">Every registry record, match, document and officer decision comes back with its source and time. The client's system holds a complete, consistent history with no manual assembly.</p></div>
+    <div class="card tint"><h4>Each client, its own setup</h4><p style="margin:0">Each client's system is integrated in its own environment, with its own FrankieOne account, with its own data, workflows and usage reporting.</p></div>
+  </div>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">5</span></div>
+</section>
+
+<!-- ============================ PAGE 6 — API SEQUENCE ============================ -->
+<section class="page">
+  <div class="runner"><span><b>Deloitte × FrankieOne</b> · Partnership proposal</span><span>API integration</span></div>
+
+  <span class="eyebrow">05 · API integration</span>
+  <h2>A KYIB onboarding, call by call</h2>
+  <p class="lede">A business applicant is onboarded end to end: registry lookup, ownership and UBOs, screening, then KYC on the people. Calls are asynchronous and webhook-driven, so the client's system never polls.</p>
+
+  <div class="fig">
+  <svg viewBox="0 0 680 420" width="100%">
+    <g font-size="9.4" font-weight="700" text-anchor="middle">
+      <rect x="10" y="0" width="160" height="34" rx="7" fill="#86BC25"/><text x="90" y="15" fill="#fff">Client system</text><text x="90" y="27" fill="#fff" font-size="7.8" font-weight="500">e.g. Dynamics, set up by Deloitte</text>
+      <rect x="315" y="0" width="130" height="34" rx="7" fill="#0C1C2B"/><text x="380" y="21" fill="#fff">FrankieOne API</text>
+      <rect x="545" y="0" width="110" height="34" rx="7" fill="#EBF2FE"/><text x="600" y="21" fill="#0C1C2B">Providers</text>
+    </g>
+    <g stroke="#C7CDD8" stroke-dasharray="3 4" stroke-width="1.2"><line x1="90" y1="34" x2="90" y2="418"/><line x1="380" y1="34" x2="380" y2="418"/><line x1="600" y1="34" x2="600" y2="418"/></g>
+    <g font-size="8.6" fill="#0C1C2B">
+      <rect x="10" y="44" width="160" height="22" rx="6" fill="#F4F9EA" stroke="#86BC25"/><circle cx="10" cy="55" r="7" fill="#44B988"/><text x="10" y="58" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">1</text><text x="90" y="59" text-anchor="middle" font-size="8.4">Case created (name / ABN)</text>
+      <path d="M90,88 L374.7,88" stroke="#4284FB" stroke-width="1.5"/><polygon points="380.0,88.0 373.0,90.9 373.0,85.1" fill="#4284FB"/><circle cx="104" cy="80" r="7" fill="#4284FB"/><text x="104" y="83" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">2</text><text x="116" y="83">POST /organizations/lookup</text>
+      <path d="M380,100 L594.7,100" stroke="#4284FB" stroke-width="1.2"/><polygon points="600.0,100.0 593.0,102.9 593.0,97.1" fill="#4284FB"/><text x="392" y="96" fill="#626679" font-size="8">routed registry search</text>
+      <path d="M380,114 L95.3,114" stroke="#44B988" stroke-width="1.5" stroke-dasharray="5 3"/><polygon points="90.0,114.0 97.0,111.1 97.0,116.9" fill="#44B988"/><text x="116" y="126" fill="#2E8A63" font-size="8">candidate matches</text>
+      <path d="M90,148 L374.7,148" stroke="#4284FB" stroke-width="1.5"/><polygon points="380.0,148.0 373.0,150.9 373.0,145.1" fill="#4284FB"/><circle cx="104" cy="140" r="7" fill="#4284FB"/><text x="104" y="143" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">3</text><text x="116" y="143">trigger Organization-Ownership</text>
+      <path d="M380,162 L594.7,162" stroke="#4284FB" stroke-width="1.2"/><polygon points="600.0,162.0 593.0,164.9 593.0,159.1" fill="#4284FB"/><text x="392" y="158" fill="#626679" font-size="8">profile, officers, owners</text>
+      <path d="M380,176 L95.3,176" stroke="#44B988" stroke-width="1.5" stroke-dasharray="5 3"/><polygon points="90.0,176.0 97.0,173.1 97.0,178.9" fill="#44B988"/><text x="116" y="188" fill="#2E8A63" font-size="8">202 · workflowExecutionId</text>
+      <path d="M380,212 L95.3,212" stroke="#8A6CF0" stroke-width="1.8"/><polygon points="90.0,212.0 97.0,209.1 97.0,214.9" fill="#8A6CF0"/><circle cx="104" cy="204" r="7" fill="#8A6CF0"/><text x="104" y="207" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">4</text><text x="116" y="207" fill="#8A6CF0" font-weight="700">webhook: workflow complete</text>
+      <path d="M90,244 L374.7,244" stroke="#4284FB" stroke-width="1.5"/><polygon points="380.0,244.0 373.0,246.9 373.0,241.1" fill="#4284FB"/><circle cx="104" cy="236" r="7" fill="#4284FB"/><text x="104" y="239" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">5</text><text x="116" y="239">GET results + relationships</text>
+      <path d="M380,258 L95.3,258" stroke="#44B988" stroke-width="1.5" stroke-dasharray="5 3"/><polygon points="90.0,258.0 97.0,255.1 97.0,260.9" fill="#44B988"/><text x="116" y="270" fill="#2E8A63" font-size="8">UBOs, risk, screening (common model)</text>
+      <rect x="10" y="280" width="160" height="22" rx="6" fill="#F4F9EA" stroke="#86BC25"/><circle cx="10" cy="291" r="7" fill="#44B988"/><text x="10" y="294" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">6</text><text x="90" y="295" text-anchor="middle" font-size="8.4">Results written to the case</text>
+      <path d="M90,326 L374.7,326" stroke="#4284FB" stroke-width="1.5"/><polygon points="380.0,326.0 373.0,328.9 373.0,323.1" fill="#4284FB"/><circle cx="104" cy="318" r="7" fill="#4284FB"/><text x="104" y="321" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">7</text><text x="116" y="321">per UBO: trigger KYC workflow / IDV link</text>
+      <path d="M380,340 L594.7,340" stroke="#4284FB" stroke-width="1.2"/><polygon points="600.0,340.0 593.0,342.9 593.0,337.1" fill="#4284FB"/><text x="392" y="336" fill="#626679" font-size="8">KYC · IDV · AML · fraud</text>
+      <path d="M380,356 L95.3,356" stroke="#8A6CF0" stroke-width="1.8"/><polygon points="90.0,356.0 97.0,353.1 97.0,358.9" fill="#8A6CF0"/><circle cx="104" cy="348" r="7" fill="#8A6CF0"/><text x="104" y="351" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">8</text><text x="116" y="351" fill="#8A6CF0" font-weight="700">webhook: results</text>
+      <rect x="10" y="368" width="160" height="22" rx="6" fill="#F4F9EA" stroke="#86BC25"/><circle cx="10" cy="379" r="7" fill="#44B988"/><text x="10" y="382" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">9</text><text x="90" y="383" text-anchor="middle" font-size="8.4">Case → Pass / Refer / Fail</text>
+      <rect x="5" y="396" width="670" height="22" rx="5" fill="#F0ECFE"/>
+      <text x="340" y="411" text-anchor="middle" fill="#8A6CF0" font-weight="700">Ongoing: monitoring alerts arrive by webhook → new alert on the case</text>
+    </g>
+  </svg>
+  <div class="figcap">Figure 3 — Sequence for a business onboarding. Solid blue = request, dashed green = response, purple = webhook event.</div>
+  </div>
+
+  <table>
+    <tr><th style="width:46%">Endpoint (V2)</th><th>Purpose in the integration</th></tr>
+    <tr><td class="m"><span class="verb post">POST</span>/v2/organizations/lookup</td><td>Search registries by name or number and pick the right entity</td></tr>
+    <tr><td class="m"><span class="verb post">POST</span>/v2/organizations/workflows/{wf}/execute</td><td>Profile, officeholders, shareholders and UBOs (AUS / GLB ownership)</td></tr>
+    <tr><td class="m"><span class="verb get">GET</span>&nbsp;/v2/organizations/{entityId}/relationships</td><td>Ownership graph to render on the case</td></tr>
+    <tr><td class="m"><span class="verb post">POST</span>/v2/individuals/{id}/serviceprofiles/…/execute</td><td>KYC, PEP / sanctions and fraud on each director or UBO</td></tr>
+    <tr><td class="m"><span class="verb post">POST</span>/v2/individuals/hostedUrl</td><td>Send an IDV and biometrics link to the individual</td></tr>
+    <tr><td class="m"><span class="verb post">POST</span>/v2/organizations/{entityId}/documents</td><td>Upload a trust deed for Trust Analyzer (GLB-Trust-Analysis)</td></tr>
+    <tr><td class="m"><span class="verb hook">HOOK</span>Webhook endpoint in the client system</td><td>Workflow completed, monitoring alert, status change</td></tr>
+  </table>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">6</span></div>
+</section>
+
+<!-- ============================ PAGE 7 — CASE LIFECYCLE FLOWCHART ============================ -->
+<section class="page">
+  <div class="runner"><span><b>Deloitte × FrankieOne</b> · Partnership proposal</span><span>Case lifecycle</span></div>
+
+  <span class="eyebrow">06 · Operating model</span>
+  <h2>Case lifecycle, from submission to monitoring</h2>
+  <p class="lede">Most cases go through untouched. Exceptions go to the client's team or Deloitte's managed service, working in the client's system or in FrankieOne's case management.</p>
+
+  <div class="fig">
+  <svg viewBox="0 0 680 560" width="100%">
+    <defs>
+      </defs>
+    
+    <g font-size="8.8" font-weight="700" letter-spacing="1">
+      <rect x="0" y="0" width="680" height="110" fill="#F6F8FB" />
+      <rect x="0" y="110" width="680" height="150" fill="#F4F9EA" />
+      <rect x="0" y="260" width="680" height="150" fill="#EEF3FB" />
+      <rect x="0" y="410" width="680" height="150" fill="#FBF7EC" />
+      <rect x="0" y="0" width="26" height="560" fill="#0C1C2B" />
+      <text transform="translate(17,55) rotate(-90)" text-anchor="middle" fill="#fff">CLIENT</text>
+      <text transform="translate(17,185) rotate(-90)" text-anchor="middle" fill="#fff">CLIENT SYSTEM</text>
+      <text transform="translate(17,335) rotate(-90)" text-anchor="middle" fill="#fff">FRANKIEONE</text>
+      <text transform="translate(17,485) rotate(-90)" text-anchor="middle" fill="#fff">REVIEW</text>
+    </g>
+    <g stroke="#fff" stroke-width="2"><line x1="26" y1="110" x2="680" y2="110" /><line x1="26" y1="260" x2="680" y2="260" /><line x1="26" y1="410" x2="680" y2="410" /></g>
+
+    <g font-size="9" fill="#0C1C2B" text-anchor="middle">
+      
+      <rect x="40" y="35" width="110" height="40" rx="20" fill="#0C1C2B" /><text x="95" y="59" fill="#fff" font-weight="700">Applicant submits</text>
+      <rect x="520" y="35" width="140" height="40" rx="7" fill="#fff" stroke="#0C1C2B" /><text x="590" y="52" font-weight="700">Delegate approves</text><text x="590" y="66" font-size="8" fill="#626679">formal decision in client system</text>
+
+      
+      <rect x="40" y="160" width="110" height="46" rx="7" fill="#fff" stroke="#86BC25" stroke-width="1.4" /><text x="95" y="180" font-weight="700">Case created</text><text x="95" y="194" font-size="8" fill="#626679">entity mapped</text>
+      <rect x="380" y="160" width="120" height="46" rx="7" fill="#fff" stroke="#86BC25" stroke-width="1.4" /><text x="440" y="180" font-weight="700">Results on case</text><text x="440" y="194" font-size="8" fill="#626679">via webhook + upsert</text>
+      <polygon points="590,143 650,183 590,223 530,183" fill="#fff" stroke="#86BC25" stroke-width="1.4" /><text x="590" y="180" font-weight="700">Outcome?</text><text x="590" y="193" font-size="8" fill="#626679">risk + rules</text>
+
+      
+      <rect x="40" y="305" width="110" height="46" rx="7" fill="#0C1C2B" /><text x="95" y="325" fill="#fff" font-weight="700">KYIB + ownership</text><text x="95" y="339" font-size="8" fill="#AFC0D3">registry, UBOs</text>
+      <rect x="170" y="305" width="110" height="46" rx="7" fill="#0C1C2B" /><text x="225" y="325" fill="#fff" font-weight="700">KYC · IDV · fraud</text><text x="225" y="339" font-size="8" fill="#AFC0D3">each director / UBO</text>
+      <rect x="300" y="305" width="110" height="46" rx="7" fill="#0C1C2B" /><text x="355" y="325" fill="#fff" font-weight="700">AML screening</text><text x="355" y="339" font-size="8" fill="#AFC0D3">PEP, sanctions, media</text>
+      <rect x="440" y="305" width="110" height="46" rx="7" fill="#4284FB" /><text x="495" y="325" fill="#fff" font-weight="700">Risk score</text><text x="495" y="339" font-size="8" fill="#EBF2FE">workflow result</text>
+      <rect x="570" y="305" width="96" height="46" rx="7" fill="#fff" stroke="#8A6CF0" stroke-width="1.4" /><text x="618" y="325" font-weight="700" fill="#8A6CF0">Monitoring</text><text x="618" y="339" font-size="8" fill="#626679">ongoing</text>
+
+      
+      <rect x="300" y="450" width="150" height="64" rx="7" fill="#fff" stroke="#B8860B" stroke-width="1.4" /><text x="375" y="468" font-weight="700">Exception review</text><text x="375" y="481" font-size="8" fill="#626679">match triage · trust · EDD</text><text x="375" y="493" font-size="8" fill="#626679">client team or Deloitte, in the</text><text x="375" y="505" font-size="8" fill="#626679">client system or FrankieOne</text>
+      <rect x="490" y="455" width="170" height="44" rx="7" fill="#F4F9EA" stroke="#86BC25" /><text x="575" y="474" font-weight="700" fill="#4E7A0B">Deloitte managed service</text><text x="575" y="488" font-size="8" fill="#626679">optional, priced per case</text>
+    </g>
+
+    <g stroke="#0C1C2B" stroke-width="1.4" fill="none">
+      <path d="M 95.0 75.0 L 95.0 152.8" />
+      <path d="M 95.0 206.0 L 95.0 297.8" />
+      <path d="M 150.0 328.0 L 162.8 328.0" />
+      <path d="M 280.0 328.0 L 292.8 328.0" />
+      <path d="M 410.0 328.0 L 432.8 328.0" />
+      <path d="M 495.0 305.0 L 495.0 240.0 440.0 240.0 440.0 213.2" />
+      <path d="M 500.0 183.0 L 522.8 183.0" />
+      <path d="M 590.0 143.0 L 590.0 82.2" />
+      <path d="M 590.0 223.0 L 590.0 240.0 600.0 240.0 600.0 280.0 375.0 280.0 375.0 442.8" />
+      <path d="M 420.0 450.0 L 420.0 420.0 545.0 420.0 545.0 204.2" stroke-dasharray="4 3" />
+      <path d="M 590.0 75.0 C 640.0 110.0 645.5 261.7 623.5 294.7 L 620.9 298.7" stroke="#8A6CF0" />
+      <path d="M 618.0 351.0 L 618.0 447.8" stroke="#8A6CF0" stroke-dasharray="4 3" />
+      <path d="M 450.0 477.0 L 482.8 477.0" stroke="#86BC25" stroke-dasharray="3 3" />
+    </g>
+    <g font-size="8" font-weight="700">
+      <rect x="544" y="102" width="40" height="15" rx="7" fill="#44B988" /><text x="564" y="113" text-anchor="middle" fill="#fff">PASS</text>
+      <rect x="383" y="272" width="88" height="15" rx="7" fill="#FBB041" /><text x="427" y="283" text-anchor="middle" fill="#0C1C2B">REFER / FAIL</text>
+      <text x="430" y="414" fill="#B8860B">resolved → decision</text>
+      <text x="657" y="246" text-anchor="middle" fill="#8A6CF0">once</text><text x="657" y="256" text-anchor="middle" fill="#8A6CF0">approved</text>
+      <text x="624" y="400" fill="#8A6CF0">new alert</text><text x="624" y="410" fill="#8A6CF0">→ review</text>
+    </g>
+  <g><polygon points="95.0,158.0 91.9,150.5 98.1,150.5" fill="#0C1C2B" /><polygon points="95.0,303.0 91.9,295.5 98.1,295.5" fill="#0C1C2B" /><polygon points="168.0,328.0 160.5,331.1 160.5,324.9" fill="#0C1C2B" /><polygon points="298.0,328.0 290.5,331.1 290.5,324.9" fill="#0C1C2B" /><polygon points="438.0,328.0 430.5,331.1 430.5,324.9" fill="#0C1C2B" /><polygon points="440.0,208.0 443.1,215.5 436.9,215.5" fill="#0C1C2B" /><polygon points="528.0,183.0 520.5,186.1 520.5,179.9" fill="#0C1C2B" /><polygon points="590.0,77.0 593.1,84.5 586.9,84.5" fill="#0C1C2B" /><polygon points="375.0,448.0 371.9,440.5 378.1,440.5" fill="#0C1C2B" /><polygon points="545.0,199.0 548.1,206.5 541.9,206.5" fill="#0C1C2B" /><polygon points="618.0,303.0 619.5,295.1 624.7,298.5" fill="#0C1C2B" /><polygon points="618.0,453.0 614.9,445.5 621.1,445.5" fill="#0C1C2B" /><polygon points="488.0,477.0 480.5,480.1 480.5,473.9" fill="#0C1C2B" /></g></svg>
+  <div class="figcap">Figure 4 — Swimlane view of a case. Dashed lines are exception and re-review paths.</div>
+  </div>
+
+  <div class="grid3">
+    <div class="card tint"><h4>Straight-through</h4><p style="margin:0">Clean entities with verified people and no screening hits are auto-passed to the delegate with full evidence attached.</p></div>
+    <div class="card tint"><h4>Refer</h4><p style="margin:0">Potential matches, unresolved owners or trusts go to review. Each reviewer decision is written back to FrankieOne for audit.</p></div>
+    <div class="card tint"><h4>Monitor</h4><p style="margin:0">Approved entities stay under monitoring. A new sanction, PEP or registry change raises an alert for review and re-opens the case in the client's system.</p></div>
+  </div>
+  <div class="callout" style="margin-top:4mm"><b>FrankieOne case management is built in.</b> Reviewers can work exceptions and alerts in FrankieOne instead of building review screens in the client's system, with the outcome sent back by webhook.</div>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">7</span></div>
+</section>
+
+<!-- ============================ PAGE 8 — ROADMAP + NEXT STEPS ============================ -->
+<section class="page">
+  <div class="runner"><span><b>Deloitte × FrankieOne</b> · Partnership proposal</span><span>Roadmap and next steps</span></div>
+
+  <span class="eyebrow">07 · Working together</span>
+  <h2>From a first client to many</h2>
+  <p class="lede">Every client's system is different, so each integration is its own piece of work. FrankieOne's side doesn't change: the same API, data model and workflows, so each implementation gets faster as Deloitte builds experience.</p>
+
+  <svg viewBox="0 0 680 120" width="100%" class="fig">
+    <line x1="40" y1="30" x2="640" y2="30" stroke="#DDE2EA" stroke-width="3" />
+    <g font-size="9" text-anchor="middle">
+      <circle cx="113" cy="30" r="13" fill="#4284FB" /><text x="113" y="34" fill="#fff" font-weight="800">1</text>
+      <circle cx="340" cy="30" r="13" fill="#fff" stroke="#4284FB" stroke-width="2" /><text x="340" y="34" fill="#4284FB" font-weight="800">2</text>
+      <circle cx="567" cy="30" r="13" fill="#fff" stroke="#4284FB" stroke-width="2" /><text x="567" y="34" fill="#4284FB" font-weight="800">3</text>
+    </g>
+    <g font-size="9.6" text-anchor="middle" fill="#0C1C2B">
+      <text x="113" y="62" font-weight="700">First client</text>
+      <text x="113" y="77" font-size="8.4" fill="#626679">Dynamics integration,</text>
+      <text x="113" y="90" font-size="8.4" fill="#626679">UAT sandbox, KYIB + AML</text>
+      <text x="340" y="62" font-weight="700">Repeat</text>
+      <text x="340" y="77" font-size="8.4" fill="#626679">add KYC, IDV, fraud, trusts;</text>
+      <text x="340" y="90" font-size="8.4" fill="#626679">implementation playbook</text>
+      <text x="567" y="62" font-weight="700">Extend</text>
+      <text x="567" y="77" font-size="8.4" fill="#626679">for Tranche 2 and government</text>
+      <text x="567" y="90" font-size="8.4" fill="#626679">clients; extend to other platforms</text>
+    </g>
+  <g /></svg>
+
+  <h3>Who does what in the ongoing relationship</h3>
+  <div class="grid2" style="margin-bottom:6mm">
+    <div class="card" style="border-color:#86BC25">
+      <span class="tag t-dl">Deloitte</span>
+      <ul class="tick">
+        <li>Integrates FrankieOne into each client's Dynamics or other CRM</li>
+        <li>Sets up and manages the Dynamics (or other CRM) side for each client</li>
+        <li>Option to own the commercial relationship and manage commercials with the end customer</li>
+        <li>Optional managed service: trusts, complex decisions, no-decisions and enhanced due diligence</li>
+        <li>First-line support for its clients</li>
+      </ul>
+    </div>
+    <div class="card" style="border-color:var(--blue)">
+      <span class="tag t-blue">FrankieOne</span>
+      <ul class="tick">
+        <li>Runs the verification platform, headless, in AWS Sydney</li>
+        <li>Holds every provider contract and bills on a single invoice</li>
+        <li>Routing between KYIB sources and other providers</li>
+        <li>Sets up a FrankieOne account and workflows for each new client</li>
+        <li>Platform support, and keeps sources and screening lists current</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Proposed next steps</h3>
+  <ol style="padding-left:4.5mm">
+    <li style="margin-bottom:1.5mm"><b>Architecture workshop</b> with Deloitte Digital and a Dynamics lead to validate figures 2 to 4.</li>
+    <li style="margin-bottom:1.5mm"><b>Sandbox access</b>: FrankieOne UAT accounts so Deloitte can build and test the first integration.</li>
+    <li style="margin-bottom:1.5mm"><b>Commercial term sheet</b>: partner rates, managed-service scope, co-sell and referral rules.</li>
+    <li><b>Target client list</b>: identify the first Deloitte clients to start with.</li>
+  </ol>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">8</span></div>
+</section>
+
+</body>
+</html>

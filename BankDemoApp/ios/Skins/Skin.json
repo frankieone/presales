@@ -1,0 +1,11 @@
+{
+  "bankName": "Harbour Bank",
+  "tagline": "Banking that's on your side",
+  "primaryHex": "#0B3D5C",
+  "accentHex": "#2BB5A8",
+  "backgroundHex": "#F4F7F9",
+  "logoSymbol": "water.waves",
+  "logoImage": null,
+  "productName": "Everyday Account",
+  "serverURL": "http://192.168.0.162:4580"
+}

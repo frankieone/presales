@@ -1,0 +1,47 @@
+{
+ "asOf": "2026-11-27T06:20:44.208Z",
+ "runs": 187,
+ "failedRuns": 68,
+ "rows": [
+  [
+   "Not found in the data source",
+   "KYC, NOT_FOUND",
+   63
+  ],
+  [
+   "Name didn't match",
+   "KYC, NO_NAME_MATCH",
+   63
+  ],
+  [
+   "Date of birth didn't match",
+   "KYC, NO_DOB_MATCH",
+   63
+  ],
+  [
+   "Government ID didn't match",
+   "KYC, NO_GOVID_MATCH",
+   62
+  ],
+  [
+   "Address didn't match",
+   "KYC, NO_ADDRESS_MATCH",
+   31
+  ],
+  [
+   "ID details incomplete",
+   "BAD_DATA, BAD_DATA_ID",
+   14
+  ],
+  [
+   "Risk score too high",
+   "RISK, RISK_THRESHOLD_HIGH",
+   13
+  ],
+  [
+   "Document looked tampered with",
+   "DOCUMENT, VISUAL_AUTHENTICITY",
+   6
+  ]
+ ]
+}

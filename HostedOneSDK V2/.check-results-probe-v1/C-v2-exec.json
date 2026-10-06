@@ -1,0 +1,13 @@
+{
+  "status": 404,
+  "data": {
+    "details": [
+      {
+        "issue": "entity with ID 'a754fefe-b34d-7fab-cde5-a58a2bf3e72d' does not exist"
+      }
+    ],
+    "errorCode": "VAL-404",
+    "errorMsg": "Not Found",
+    "requestId": "01M1JY45V2WCVXRFR77SK37KV1"
+  }
+}

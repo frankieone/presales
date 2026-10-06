@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Verify</title>
+  <!-- Embedded OneSDK split flow: Daon document capture, then Daon selfie.
+       The app has already shown the bank's own consent and document choice screens. -->
+  <script src="https://assets.frankiefinancial.io/one-sdk/v1/oneSdk.umd.js"></script>
+  <style>
+    html, body { margin: 0; height: 100%; background: #fff; font-family: -apple-system, system-ui, sans-serif; }
+    #app { position: fixed; inset: 0; }
+    #status { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+              gap: 14px; color: #0B3D5C; text-align: center; padding: 24px; }
+    .spinner { width: 36px; height: 36px; border: 4px solid #d8e6ee; border-top-color: #0B3D5C; border-radius: 50%;
+               animation: spin 0.9s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div id="status"><div class="spinner"></div><div id="statusText">Getting the camera ready…</div></div>
+  <div id="app"></div>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const entityId = params.get('entity');
+    // Optional: when the app passes a document, Daon skips its own picker (needs a bypass PD).
+    const docType = params.get('doc');
+    const country = params.get('country') || 'AUS';
+
+    // Messages back to the native app (falls back to console in a desktop browser).
+    const toApp = (msg) => {
+      console.log('[toApp]', msg);
+      try { window.webkit.messageHandlers.onesdk.postMessage(msg); } catch (e) {}
+    };
+    const status = (text, spinning = true) => {
+      document.getElementById('status').style.display = text ? 'flex' : 'none';
+      document.getElementById('statusText').textContent = text || '';
+      document.querySelector('.spinner').style.display = spinning ? 'block' : 'none';
+    };
+
+    async function start() {
+      const res = await fetch(`/api/applicants/${entityId}/session`, { method: 'POST' });
+      const session = await res.json();
+      if (!res.ok || !session.token) throw new Error(session.error || 'Could not start a session');
+
+      const describe = (e) => { try { return e?.message || JSON.stringify(e).slice(0, 200); } catch (x) { return String(e); } };
+
+      // Combined Daon IDV flow (document picker, document capture, selfie) — the same flow the
+      // hosted link runs. With ?doc=… the split flow below is used instead so Daon can skip
+      // its picker (needs a bypass process definition on the account).
+      if (!docType) {
+        const oneSdk = await OneSdk({
+          session,
+          mode: 'development',
+          recipe: { form: { provider: { name: 'react' } }, idv: { provider: { name: 'daon' } } },
+        });
+        oneSdk.on('*', (e) => console.log('[sdk]', JSON.stringify(e).slice(0, 300)));
+        const idv = oneSdk.flow('idv');
+        idv.on('*', (e) => console.log('[idv]', JSON.stringify(e).slice(0, 300)));
+        idv.on('ready', () => status(''));
+        idv.on('detection_complete', () => status('Checking your photos…'));
+        idv.on('error', (e) => { status('Something went wrong: ' + describe(e), false); toApp('error'); console.error('idv error', describe(e)); });
+        idv.on('results', () => { status('All done', false); toApp('result'); });
+        idv.mount('#app');
+        return;
+      }
+
+      // Westpac pattern (FDEL-40785, QA-confirmed 5 Feb 2026): the bank's own document screen
+      // passes ONE type + ONE country in the recipe's ocr section, and the account's OCR process
+      // definition is a camera-only "bypass" PD that reads it and skips Daon's picker.
+      const theme = params.get('theme') || 'HarbourBank';
+      const themeVersion = params.get('themeVersion') || '1';
+      const oneSdk = await OneSdk({
+        session,
+        mode: 'development',
+        recipe: {
+          form: { provider: { name: 'react' } },
+          ocr: {
+            provideReviewScreen: false,
+            provider: {
+              name: 'daon',
+              processInstanceParameters: [
+                { name: 'themeName', mandatory: false, minimumLength: 3, maximumLength: 300, default: theme },
+                { name: 'themeVersion', mandatory: false, minimumLength: 1, maximumLength: 300, default: themeVersion },
+              ],
+              products: ['ocr_set_document_theme'],
+            },
+            documents: [{ type: docType, countries: [country] }],
+          },
+          biometrics: { provider: { name: 'daon' } },
+        },
+      });
+      oneSdk.on('*', (e) => console.log('[sdk]', JSON.stringify(e).slice(0, 300)));
+
+      const ocr = oneSdk.component('ocr');
+      ocr.on('*', (e) => console.log('[ocr]', JSON.stringify(e).slice(0, 300)));
+      ocr.on('ready', () => status(''));
+      ocr.on('error', (e) => { status('We couldn’t read your document: ' + describe(e), false); toApp('error'); console.error('ocr error', describe(e)); });
+      ocr.on('results', () => {
+        ocr.unmount();
+        status('Now a quick selfie…');
+        const bio = oneSdk.component('biometrics');
+        bio.on('*', (e) => console.log('[bio]', JSON.stringify(e).slice(0, 300)));
+        bio.on('ready', () => status(''));
+        bio.on('error', (e) => { status('Something went wrong with the selfie: ' + describe(e), false); toApp('error'); console.error('bio error', describe(e)); });
+        bio.on('processing', () => status('Checking your photos…'));
+        bio.on('results', () => { status('All done', false); toApp('result'); });
+        bio.mount('#app');
+      });
+      ocr.mount('#app');
+    }
+
+    start().catch((e) => { console.error(e); status(e.message, false); toApp('error'); });
+  </script>
+</body>
+</html>

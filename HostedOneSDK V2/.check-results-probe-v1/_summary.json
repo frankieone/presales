@@ -1,0 +1,38 @@
+{
+  "A": {
+    "status": 200,
+    "entityId": "a754fefe-b34d-7fab-cde5-a58a2bf3e72d",
+    "converted": true,
+    "convertedOnRead": true
+  },
+  "B": {
+    "status": 422,
+    "rejected": true,
+    "errorMsg": "The check results import details are not valid"
+  },
+  "C": {
+    "v1SourcesEchoed": []
+  },
+  "D": [
+    {
+      "label": "2-malformed-check-results",
+      "status": 404,
+      "kvpKeys": []
+    },
+    {
+      "label": "3-single-kvp-identity",
+      "status": 404,
+      "kvpKeys": []
+    },
+    {
+      "label": "4-multi-kvp-identity",
+      "status": 404,
+      "kvpKeys": []
+    },
+    {
+      "label": "5-single-kvp-other",
+      "status": 404,
+      "kvpKeys": []
+    }
+  ]
+}

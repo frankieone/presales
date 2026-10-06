@@ -1,0 +1,1103 @@
+{
+  "organization": {
+    "addresses": [
+      {
+        "addressId": "01a03cba-92ce-70f9-af7b-025553048f49",
+        "country": "AUS",
+        "postalCode": "6152",
+        "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+        "status": "CURRENT",
+        "subdivision": "WA",
+        "type": "BUSINESS",
+        "updatedAt": "2026-08-26T06:20:55.373602Z",
+        "validFrom": {
+          "day": "22",
+          "month": "09",
+          "normalized": "2014-09-22",
+          "type": "GREGORIAN",
+          "unstructured": "2014-09-22",
+          "year": "2014"
+        }
+      },
+      {
+        "addressId": "01a03cba-92ce-7105-bf93-732fec93eb3e",
+        "country": "AUS",
+        "postalCode": "6152",
+        "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+        "status": "CURRENT",
+        "subdivision": "WA",
+        "type": "BUSINESS",
+        "updatedAt": "2026-08-26T06:20:55.373602Z",
+        "validFrom": {
+          "day": "16",
+          "month": "01",
+          "normalized": "2014-01-16",
+          "type": "GREGORIAN",
+          "unstructured": "2014-01-16",
+          "year": "2014"
+        },
+        "validTo": {
+          "day": "22",
+          "month": "09",
+          "normalized": "2014-09-22",
+          "type": "GREGORIAN",
+          "unstructured": "2014-09-22",
+          "year": "2014"
+        }
+      },
+      {
+        "addressId": "01a03cba-92ce-7109-bebd-bfd2d6c6191b",
+        "country": "AUS",
+        "postalCode": "6152",
+        "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+        "status": "CURRENT",
+        "subdivision": "WA",
+        "type": "BUSINESS",
+        "updatedAt": "2026-08-26T06:20:55.373602Z",
+        "validFrom": {
+          "day": "01",
+          "month": "10",
+          "normalized": "2005-10-01",
+          "type": "GREGORIAN",
+          "unstructured": "2005-10-01",
+          "year": "2005"
+        },
+        "validTo": {
+          "day": "16",
+          "month": "01",
+          "normalized": "2014-01-16",
+          "type": "GREGORIAN",
+          "unstructured": "2014-01-16",
+          "year": "2014"
+        }
+      },
+      {
+        "addressId": "01a03cba-92ce-710d-9bc7-12bcca5bf4a7",
+        "country": "AUS",
+        "postalCode": "6164",
+        "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+        "status": "CURRENT",
+        "subdivision": "WA",
+        "type": "BUSINESS",
+        "updatedAt": "2026-08-26T06:20:55.373602Z",
+        "validFrom": {
+          "day": "09",
+          "month": "08",
+          "normalized": "2000-08-09",
+          "type": "GREGORIAN",
+          "unstructured": "2000-08-09",
+          "year": "2000"
+        },
+        "validTo": {
+          "day": "01",
+          "month": "10",
+          "normalized": "2005-10-01",
+          "type": "GREGORIAN",
+          "unstructured": "2005-10-01",
+          "year": "2005"
+        }
+      },
+      {
+        "addressId": "01a03cba-92ce-7110-b6ef-8c86a1b6df20",
+        "country": "AUS",
+        "locality": "TABILK",
+        "postalCode": "3607",
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+        "status": "CURRENT",
+        "streetName": "300 COLLINS ROAD",
+        "subdivision": "VIC",
+        "type": "REGISTERED_OFFICE",
+        "updatedAt": "2026-08-26T06:20:55.373602Z",
+        "validFrom": {
+          "day": "05",
+          "month": "08",
+          "normalized": "2009-08-05",
+          "type": "GREGORIAN",
+          "unstructured": "2009-08-05",
+          "year": "2009"
+        }
+      },
+      {
+        "addressId": "01a03cba-92ce-7113-bbf1-6e4b34aa41ee",
+        "country": "AUS",
+        "locality": "TABILK",
+        "postalCode": "3607",
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+        "status": "CURRENT",
+        "streetName": "300 COLLINS ROAD",
+        "subdivision": "VIC",
+        "type": "PLACE_OF_BUSINESS",
+        "updatedAt": "2026-08-26T06:20:55.373602Z",
+        "validFrom": {
+          "day": "10",
+          "month": "07",
+          "normalized": "2009-07-10",
+          "type": "GREGORIAN",
+          "unstructured": "2009-07-10",
+          "year": "2009"
+        }
+      }
+    ],
+    "createdAt": "2026-08-26T06:20:53Z",
+    "details": {
+      "alternateNames": [
+        {
+          "name": "BOOTH CORPORATION P/L",
+          "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+          "type": "REGISTERED_NAME",
+          "validFrom": {
+            "day": "23",
+            "month": "05",
+            "normalized": "2000-05-23",
+            "type": "GREGORIAN",
+            "unstructured": "2000-05-23",
+            "year": "2000"
+          },
+          "validTo": {
+            "day": "08",
+            "month": "08",
+            "normalized": "2000-08-08",
+            "type": "GREGORIAN",
+            "unstructured": "2000-08-08",
+            "year": "2000"
+          }
+        }
+      ],
+      "class": {
+        "code": "LMSG",
+        "description": "Limited By Shares & Guarantee",
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+      },
+      "jurisdiction": {
+        "country": "AUS",
+        "registry": "ASIC",
+        "registryDescription": "Australian Securities & Investments Commission"
+      },
+      "name": {
+        "name": "BOOTH CORPORATION PTY LTD",
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+      },
+      "registrationDetails": [
+        {
+          "extractedDate": {
+            "day": "30",
+            "month": "04",
+            "normalized": "2015-04-30",
+            "type": "GREGORIAN",
+            "unstructured": "2015-04-30",
+            "year": "2015"
+          },
+          "isCurrent": true,
+          "registeredCountry": "AUS",
+          "registeredName": {
+            "name": "BOOTH CORPORATION PTY LTD",
+            "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+            "validFrom": {
+              "day": "08",
+              "month": "08",
+              "normalized": "2000-08-08",
+              "type": "GREGORIAN",
+              "unstructured": "2000-08-08",
+              "year": "2000"
+            }
+          },
+          "registrationNumber": "89060748156",
+          "registrationNumberDescription": "Australian Business Number",
+          "registrationNumberType": "ABN",
+          "registrationStatus": {
+            "normalized": {
+              "code": "ACTV",
+              "description": "ACTIVE"
+            },
+            "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+            "unstructured": {
+              "description": "Active"
+            }
+          },
+          "registry": "ABR",
+          "registryDescription": "Australian Business Register",
+          "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+          "type": {
+            "code": "PRV",
+            "description": "Australian Private Company",
+            "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477"
+          },
+          "updatedDate": {
+            "day": "30",
+            "month": "04",
+            "normalized": "2015-04-30",
+            "type": "GREGORIAN",
+            "unstructured": "2015-04-30",
+            "year": "2015"
+          },
+          "validFrom": {
+            "day": "23",
+            "month": "05",
+            "normalized": "2000-05-23",
+            "type": "GREGORIAN",
+            "unstructured": "2000-05-23",
+            "year": "2000"
+          }
+        },
+        {
+          "isCurrent": true,
+          "registeredCountry": "AUS",
+          "registeredName": {
+            "name": "BOOTH CORPORATION PTY LTD",
+            "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477"
+          },
+          "registrationNumber": "060748156",
+          "registrationNumberDescription": "Australian Company Number",
+          "registrationNumberType": "ACN",
+          "registrationStatus": {
+            "normalized": {
+              "code": "ACTV",
+              "description": "ACTIVE"
+            },
+            "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+            "unstructured": {
+              "description": "Active"
+            }
+          },
+          "registry": "ASIC",
+          "registryDescription": "Australian Securities and Investments Commission",
+          "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+          "status": {
+            "normalized": {
+              "code": "ACTV",
+              "description": "ACTIVE"
+            },
+            "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+            "unstructured": {
+              "description": "Active"
+            }
+          },
+          "type": {
+            "code": "PRV",
+            "description": "Australian Private Company",
+            "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477"
+          }
+        },
+        {
+          "registeredCountry": "AUS",
+          "registrationNumber": "89060748156",
+          "registrationNumberDescription": "Australian Business Number",
+          "registrationNumberType": "ABN",
+          "registrationStatus": {
+            "normalized": {
+              "code": "ACTV",
+              "description": "ACTIVE"
+            },
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "unstructured": {
+              "code": "REGD",
+              "description": "Registered"
+            }
+          },
+          "registry": "ABR",
+          "registryDescription": "Australian Business Register",
+          "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+        },
+        {
+          "class": {
+            "code": "LMSG",
+            "description": "Limited By Shares & Guarantee",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+          },
+          "isCurrent": true,
+          "registeredCountry": "AUS",
+          "registeredDate": {
+            "day": "06",
+            "month": "10",
+            "normalized": "1975-10-06",
+            "type": "GREGORIAN",
+            "unstructured": "1975-10-06",
+            "year": "1975"
+          },
+          "registeredName": {
+            "name": "BOOTH CORPORATION PTY LTD",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+          },
+          "registeredSubdivision": "VIC",
+          "registrationNumber": "060748156",
+          "registrationNumberDescription": "Australian Company Number",
+          "registrationNumberType": "ACN",
+          "registrationStatus": {
+            "normalized": {
+              "code": "ACTV",
+              "description": "ACTIVE"
+            },
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "unstructured": {
+              "code": "REGD",
+              "description": "Registered"
+            }
+          },
+          "registry": "ASIC",
+          "registryDescription": "Australian Securities and Investments Commission",
+          "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+          "status": {
+            "normalized": {
+              "code": "ACTV",
+              "description": "ACTIVE"
+            },
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "unstructured": {
+              "code": "REGD",
+              "description": "Registered"
+            }
+          },
+          "subClass": {
+            "code": "PROP",
+            "description": "Private Company",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+          },
+          "type": {
+            "code": "APTY",
+            "description": "Australian Private Company",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+          },
+          "validFrom": {
+            "day": "27",
+            "month": "06",
+            "normalized": "2008-06-27",
+            "type": "GREGORIAN",
+            "unstructured": "2008-06-27",
+            "year": "2008"
+          }
+        },
+        {
+          "registrationNumber": "C0113194F",
+          "registrationNumberDescription": "Previous State Number",
+          "registrationNumberType": "PREVIOUS_STATE_NUMBER",
+          "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+        }
+      ],
+      "status": {
+        "normalized": {
+          "code": "ACTV",
+          "description": "ACTIVE"
+        },
+        "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+        "unstructured": {
+          "code": "REGD",
+          "description": "Registered"
+        }
+      },
+      "subClass": {
+        "code": "PROP",
+        "description": "Private Company",
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+      },
+      "type": {
+        "code": "APTY",
+        "description": "Australian Private Company",
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+      }
+    },
+    "entityId": "01a03cba-84ae-7540-b341-e0b16029bb65",
+    "entityType": "ORGANIZATION",
+    "informationSources": {
+      "01a03cba-87cd-79a2-bfae-974dbccbf18f": {
+        "createdAt": "2026-08-26T06:20:52Z",
+        "provider": "MANUAL",
+        "sourceId": "01a03cba-87cd-79a2-bfae-974dbccbf18f"
+      },
+      "3bdc6667-5ec8-4da2-bf58-82c7261edae0": {
+        "createdAt": "2026-08-26T06:20:53.779816Z",
+        "isAuthoritative": false,
+        "provider": "CREDITOR_WATCH",
+        "providerReference": "1f6fc8d9-45ff-4924-a21d-40464d56a51a",
+        "requestedAt": "2026-08-26T06:20:53Z",
+        "retrievedAt": "2026-08-26T06:20:53Z",
+        "source": "ASIC",
+        "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0"
+      },
+      "64d0e37b-e6a0-41c7-9eab-aa2032976818": {
+        "createdAt": "2026-08-26T06:20:53.687179Z",
+        "isAuthoritative": true,
+        "provider": "CREDITOR_WATCH",
+        "providerReference": "1f6fc8d9-45ff-4924-a21d-40464d56a51a",
+        "requestedAt": "2026-08-26T06:20:53Z",
+        "retrievedAt": "2026-08-26T06:20:53Z",
+        "source": "ASIC",
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+        "sourceNormalized": "ASIC"
+      },
+      "d59f32b7-cfa7-4da3-9311-8e810a870477": {
+        "createdAt": "2026-08-26T06:20:53.607249Z",
+        "isAuthoritative": true,
+        "provider": "ABR",
+        "requestedAt": "2026-08-26T06:20:53Z",
+        "retrievedAt": "2026-08-26T00:00:00Z",
+        "source": "ABR",
+        "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+        "sourceNormalized": "ABR"
+      }
+    },
+    "linkedIndividuals": {
+      "0eb4cbe0-95ad-4c53-b4d4-04ed19980b8f": {
+        "addresses": [
+          {
+            "addressId": "5bb53a28-a319-4eec-aa73-f575f6de2c96",
+            "country": "AUS",
+            "locality": "Docklands",
+            "longForm": "710 Collins Street, Docklands, VIC 3008",
+            "postalCode": "3008",
+            "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0",
+            "status": "CURRENT",
+            "streetName": "Collins",
+            "streetNumber": "710",
+            "streetType": "Street",
+            "subdivision": "VIC",
+            "type": "RESIDENTIAL",
+            "updatedAt": "2026-08-26T06:20:54.820942Z"
+          },
+          {
+            "addressId": "f296b669-6b68-48f4-aeb4-d0950f3906d6",
+            "country": "AUS",
+            "locality": "Docklands",
+            "longForm": "710 Collins Street, Docklands, VIC 3008",
+            "postalCode": "3008",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "status": "CURRENT",
+            "streetName": "Collins",
+            "streetNumber": "710",
+            "streetType": "Street",
+            "subdivision": "VIC",
+            "type": "AUTHORITATIVE_RESIDENTIAL",
+            "updatedAt": "2026-08-26T06:20:54.81778Z"
+          }
+        ],
+        "alternateDatesOfBirth": [
+          {
+            "dateOfBirthId": "260d9cac-d456-4796-a60c-2bf464740517",
+            "day": "01",
+            "month": "01",
+            "normalized": "1990-01-01",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "type": "GREGORIAN",
+            "unstructured": "1990-01-01",
+            "updatedAt": "2026-08-26T06:20:54.823564Z",
+            "year": "1990"
+          }
+        ],
+        "alternateNames": [
+          {
+            "displayName": "DIANE NICHOLSON",
+            "familyName": "NICHOLSON",
+            "givenName": "DIANE",
+            "language": "ENG",
+            "nameId": "63296911-33a2-4e98-8896-54df011cc489",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "type": "OTHER",
+            "updatedAt": "2026-08-26T06:20:54.822263Z"
+          }
+        ],
+        "createdAt": "2026-08-26T06:20:54.80463Z",
+        "dateOfBirth": {
+          "dateOfBirthId": "0f976db3-9c85-4a0f-995d-30d1c66c5243",
+          "day": "01",
+          "month": "01",
+          "normalized": "1990-01-01",
+          "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0",
+          "type": "GREGORIAN",
+          "unstructured": "1990-01-01",
+          "updatedAt": "2026-08-26T06:20:54.807981Z",
+          "year": "1990"
+        },
+        "entityId": "0eb4cbe0-95ad-4c53-b4d4-04ed19980b8f",
+        "entityType": "INDIVIDUAL",
+        "name": {
+          "displayName": "DIANE NICHOLSON",
+          "familyName": "NICHOLSON",
+          "givenName": "DIANE",
+          "language": "ENG",
+          "nameId": "d297b42c-c620-498e-ba66-1b2ae0e4c0eb",
+          "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0",
+          "updatedAt": "2026-08-26T06:20:54.80463Z"
+        },
+        "schemaVersion": 2
+      },
+      "1869b0e5-9089-40f6-b12e-70636bdf5a4a": {
+        "addresses": [
+          {
+            "addressId": "65d75877-4d9e-420b-a805-a54f333a7cf0",
+            "country": "AUS",
+            "locality": "Docklands",
+            "longForm": "710 Collins Street, Docklands, VIC 3008",
+            "postalCode": "3008",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "status": "CURRENT",
+            "streetName": "Collins",
+            "streetNumber": "710",
+            "streetType": "Street",
+            "subdivision": "VIC",
+            "type": "AUTHORITATIVE_RESIDENTIAL",
+            "updatedAt": "2026-08-26T06:20:54.803067Z"
+          },
+          {
+            "addressId": "d0145e33-5d44-4373-8443-d6bfbeeed5dc",
+            "country": "AUS",
+            "locality": "Docklands",
+            "longForm": "710 Collins Street, Docklands, VIC 3008",
+            "postalCode": "3008",
+            "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0",
+            "status": "CURRENT",
+            "streetName": "Collins",
+            "streetNumber": "710",
+            "streetType": "Street",
+            "subdivision": "VIC",
+            "type": "RESIDENTIAL",
+            "updatedAt": "2026-08-26T06:20:54.784543Z"
+          }
+        ],
+        "alternateDatesOfBirth": [
+          {
+            "dateOfBirthId": "5360dca3-e2f4-4fff-8f5e-d3eac9a44b15",
+            "day": "01",
+            "month": "01",
+            "normalized": "1990-01-01",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "type": "GREGORIAN",
+            "unstructured": "1990-01-01",
+            "updatedAt": "2026-08-26T06:20:54.799994Z",
+            "year": "1990"
+          }
+        ],
+        "alternateNames": [
+          {
+            "displayName": "JANE CHOPPER",
+            "familyName": "CHOPPER",
+            "givenName": "JANE",
+            "language": "ENG",
+            "nameId": "6f006dcf-d2ac-4b58-8fc7-f247ee5dfafd",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "type": "OTHER",
+            "updatedAt": "2026-08-26T06:20:54.803647Z"
+          }
+        ],
+        "createdAt": "2026-08-26T06:20:36.955272Z",
+        "dateOfBirth": {
+          "dateOfBirthId": "ab15e4e8-4ef7-4cb7-b685-72cde39b9a45",
+          "day": "01",
+          "month": "01",
+          "normalized": "1990-01-01",
+          "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0",
+          "type": "GREGORIAN",
+          "unstructured": "1990-01-01",
+          "updatedAt": "2026-08-26T06:20:54.800816Z",
+          "year": "1990"
+        },
+        "entityId": "1869b0e5-9089-40f6-b12e-70636bdf5a4a",
+        "entityType": "INDIVIDUAL",
+        "name": {
+          "displayName": "JANE CHOPPER",
+          "familyName": "CHOPPER",
+          "givenName": "JANE",
+          "language": "ENG",
+          "nameId": "b27c49ea-ec84-4948-b6f5-f4c2b20ec7b0",
+          "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0",
+          "updatedAt": "2026-08-26T06:20:54.780279Z"
+        },
+        "schemaVersion": 2
+      },
+      "19b6abe8-91f2-4f4e-a378-148512a3be32": {
+        "consents": [
+          {
+            "type": "GENERAL"
+          },
+          {
+            "type": "DOCS"
+          },
+          {
+            "type": "CREDITHEADER"
+          }
+        ],
+        "createdAt": "2026-08-26T06:20:52.378489Z",
+        "dateOfBirth": {
+          "dateOfBirthId": "69badd67-af66-40e3-bcd2-a4ae92b784b7",
+          "day": "01",
+          "month": "01",
+          "normalized": "1980-01-01",
+          "type": "GREGORIAN",
+          "updatedAt": "2026-08-26T06:20:52.380003Z",
+          "year": "1980"
+        },
+        "entityId": "19b6abe8-91f2-4f4e-a378-148512a3be32",
+        "entityType": "INDIVIDUAL",
+        "name": {
+          "displayName": "Rowan Testcontrol",
+          "familyName": "Testcontrol",
+          "givenName": "Rowan",
+          "language": "ENG",
+          "nameId": "a6c903f6-fbbb-4a66-b47e-7904829c4935",
+          "updatedAt": "2026-08-26T06:20:52.378489Z"
+        },
+        "schemaVersion": 2
+      },
+      "1e5440d8-2ce2-4140-9907-39e52bc3a3b0": {
+        "consents": [
+          {
+            "type": "GENERAL"
+          },
+          {
+            "type": "DOCS"
+          },
+          {
+            "type": "CREDITHEADER"
+          }
+        ],
+        "createdAt": "2026-08-26T06:20:52.235012Z",
+        "dateOfBirth": {
+          "dateOfBirthId": "3daf1c6d-210c-409c-bcf2-950be2328630",
+          "day": "01",
+          "month": "01",
+          "normalized": "1990-01-01",
+          "type": "GREGORIAN",
+          "updatedAt": "2026-08-26T06:20:52.238806Z",
+          "year": "1990"
+        },
+        "entityId": "1e5440d8-2ce2-4140-9907-39e52bc3a3b0",
+        "entityType": "INDIVIDUAL",
+        "name": {
+          "displayName": "JANE CHOPPER",
+          "familyName": "CHOPPER",
+          "givenName": "JANE",
+          "language": "ENG",
+          "nameId": "b11cbbf4-a8e2-4fb8-874d-ebb3a489ed56",
+          "updatedAt": "2026-08-26T06:20:52.235012Z"
+        },
+        "schemaVersion": 2
+      },
+      "d4b2eb4f-f8dc-403c-8e2b-e0af78c57585": {
+        "addresses": [
+          {
+            "addressId": "df8534c1-8339-40e1-97d7-301a56bfa724",
+            "country": "AUS",
+            "locality": "SOUTH BRISBANE",
+            "longForm": "48 MONTAGUE ROAD, SOUTH BRISBANE, QLD 4101",
+            "postalCode": "4101",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "status": "CURRENT",
+            "streetName": "MONTAGUE",
+            "streetNumber": "48",
+            "streetType": "ROAD",
+            "subdivision": "QLD",
+            "type": "AUTHORITATIVE_RESIDENTIAL",
+            "updatedAt": "2026-08-26T06:20:54.812917Z"
+          },
+          {
+            "addressId": "e465212f-1ca9-4783-a984-d1e028fdef51",
+            "country": "AUS",
+            "locality": "SOUTH BRISBANE",
+            "longForm": "48 MONTAGUE ROAD, SOUTH BRISBANE, QLD 4101",
+            "postalCode": "4101",
+            "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0",
+            "status": "CURRENT",
+            "streetName": "MONTAGUE",
+            "streetNumber": "48",
+            "streetType": "ROAD",
+            "subdivision": "QLD",
+            "type": "RESIDENTIAL",
+            "updatedAt": "2026-08-26T06:20:54.817215Z"
+          }
+        ],
+        "alternateDatesOfBirth": [
+          {
+            "dateOfBirthId": "34cf9474-e309-4741-8ebd-d6cd4c6ae8e9",
+            "day": "06",
+            "month": "04",
+            "normalized": "1976-04-06",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "type": "GREGORIAN",
+            "unstructured": "1976-04-06",
+            "updatedAt": "2026-08-26T06:20:54.820494Z",
+            "year": "1976"
+          }
+        ],
+        "alternateNames": [
+          {
+            "displayName": "SARAH SPENCER",
+            "familyName": "SPENCER",
+            "givenName": "SARAH",
+            "language": "ENG",
+            "nameId": "103c43ca-e976-40ae-91da-aa3dddfed326",
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "type": "OTHER",
+            "updatedAt": "2026-08-26T06:20:54.819033Z"
+          }
+        ],
+        "createdAt": "2026-08-26T06:20:54.799118Z",
+        "dateOfBirth": {
+          "dateOfBirthId": "bdf30475-3ab6-42ab-9145-014c118c58f4",
+          "day": "06",
+          "month": "04",
+          "normalized": "1976-04-06",
+          "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0",
+          "type": "GREGORIAN",
+          "unstructured": "1976-04-06",
+          "updatedAt": "2026-08-26T06:20:54.803511Z",
+          "year": "1976"
+        },
+        "entityId": "d4b2eb4f-f8dc-403c-8e2b-e0af78c57585",
+        "entityType": "INDIVIDUAL",
+        "name": {
+          "displayName": "SARAH SPENCER",
+          "familyName": "SPENCER",
+          "givenName": "SARAH",
+          "language": "ENG",
+          "nameId": "cbaa782e-a251-4d24-b5b3-78d0c195a115",
+          "sourceId": "3bdc6667-5ec8-4da2-bf58-82c7261edae0",
+          "updatedAt": "2026-08-26T06:20:54.799118Z"
+        },
+        "schemaVersion": 2
+      }
+    },
+    "officials": [
+      {
+        "appointmentDate": {
+          "day": "06",
+          "month": "10",
+          "normalized": "1975-10-06",
+          "type": "GREGORIAN",
+          "unstructured": "1975-10-06",
+          "year": "1975"
+        },
+        "entityId": "d4b2eb4f-f8dc-403c-8e2b-e0af78c57585",
+        "entityType": "INDIVIDUAL",
+        "role": {
+          "code": "DR",
+          "description": "Director"
+        },
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+        "status": {
+          "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+          "unstructured": {
+            "description": "Current"
+          }
+        }
+      },
+      {
+        "entityId": "19b6abe8-91f2-4f4e-a378-148512a3be32",
+        "entityType": "INDIVIDUAL",
+        "isFromRelationship": true,
+        "officialType": "OFFICIAL",
+        "role": {
+          "code": "UBO",
+          "description": "Ultimate Beneficial Owner"
+        },
+        "sourceId": "01a03cba-87cd-79a2-bfae-974dbccbf18f"
+      },
+      {
+        "entityId": "1e5440d8-2ce2-4140-9907-39e52bc3a3b0",
+        "entityType": "INDIVIDUAL",
+        "isFromRelationship": true,
+        "officialType": "OFFICIAL",
+        "role": {
+          "code": "SH",
+          "description": "Shareholder"
+        },
+        "sourceId": "01a03cba-87cd-79a2-bfae-974dbccbf18f"
+      }
+    ],
+    "ownershipPolicy": {
+      "blockingDefinitions": [
+        "CIRCULAR_REFERENCE",
+        "COUNTRY_NOT_SUPPORTED",
+        "ENTITY_TYPE_UNKNOWN",
+        "INACTIVE_ORGANIZATION",
+        "INSUFFICIENT_MAX_CREDIT_COST",
+        "NON_BENEFICIAL_INDIVIDUAL",
+        "NON_BENEFICIAL_ORGANIZATION",
+        "NON_BENEFICIAL_UNKNOWN",
+        "NO_SHAREHOLDERS_FOUND",
+        "ORGANIZATION_NOT_FOUND",
+        "OTHER"
+      ],
+      "blockingThreshold": 25,
+      "uboThreshold": 25
+    },
+    "schemaVersion": 2,
+    "shareCapital": {
+      "shareStructure": [
+        {
+          "class": "ORD",
+          "classDescription": "ORDINARY SHARES",
+          "shares": 1,
+          "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+          "status": {
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "unstructured": {
+              "description": "Current"
+            }
+          }
+        },
+        {
+          "class": "ORD",
+          "classDescription": "ORDINARY SHARES",
+          "shares": 1,
+          "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+          "status": {
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+            "unstructured": {
+              "description": "Current"
+            }
+          }
+        }
+      ],
+      "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818",
+      "totalShareCount": 2
+    },
+    "shareInterests": [
+      {
+        "class": "ORD",
+        "isFullyPaid": false,
+        "members": [
+          {
+            "entityId": "0eb4cbe0-95ad-4c53-b4d4-04ed19980b8f",
+            "entityType": "INDIVIDUAL"
+          }
+        ],
+        "shares": 1,
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+      },
+      {
+        "class": "ORD",
+        "isFullyPaid": false,
+        "members": [
+          {
+            "entityId": "1869b0e5-9089-40f6-b12e-70636bdf5a4a",
+            "entityType": "INDIVIDUAL"
+          }
+        ],
+        "shares": 1,
+        "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+      }
+    ],
+    "shareholders": [
+      {
+        "entityId": "0eb4cbe0-95ad-4c53-b4d4-04ed19980b8f",
+        "entityType": "INDIVIDUAL",
+        "shareholdings": [
+          {
+            "class": "ORD",
+            "isFullyPaid": false,
+            "shares": 1,
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+          }
+        ],
+        "totalShares": 1
+      },
+      {
+        "entityId": "1869b0e5-9089-40f6-b12e-70636bdf5a4a",
+        "entityType": "INDIVIDUAL",
+        "shareholdings": [
+          {
+            "class": "ORD",
+            "isFullyPaid": false,
+            "shares": 1,
+            "sourceId": "64d0e37b-e6a0-41c7-9eab-aa2032976818"
+          }
+        ],
+        "totalShares": 1
+      }
+    ],
+    "sourceId": "d59f32b7-cfa7-4da3-9311-8e810a870477",
+    "ultimateBeneficialOwners": [
+      {
+        "entityId": "1869b0e5-9089-40f6-b12e-70636bdf5a4a",
+        "entityType": "INDIVIDUAL",
+        "percentageOwned": {
+          "beneficially": 50,
+          "nonBeneficially": 0,
+          "total": 50
+        }
+      },
+      {
+        "entityId": "0eb4cbe0-95ad-4c53-b4d4-04ed19980b8f",
+        "entityType": "INDIVIDUAL",
+        "percentageOwned": {
+          "beneficially": 50,
+          "nonBeneficially": 0,
+          "total": 50
+        }
+      }
+    ],
+    "updatedAt": "2026-08-26T06:20:51Z"
+  },
+  "requestId": "01M0YBND1B7K9P3JWRP8ZN82S5",
+  "serviceProfiles": [
+    {
+      "country": "AUS",
+      "createdAt": "2026-08-26T06:20:51.804356Z",
+      "createdBy": "",
+      "createdRequestId": "01M0YBN14V0JWES3D44MEZNS6H",
+      "currentWorkflowId": "46941cc1-264b-42e5-b4eb-577111927ba8",
+      "currentWorkflowName": "GLB-Organization-Ownership",
+      "entityId": "01a03cba-84ae-7540-b341-e0b16029bb65",
+      "entityName": "BOOTH CORPORATION PTY LTD",
+      "entityType": "ORGANIZATION",
+      "latestRiskAssessmentId": "a01153c3-22b5-4bca-ba47-1729cab8ff1b",
+      "latestWorkflowExecutionId": "01M0YBN2B2SM8JPVRSZKF9WJFV",
+      "schemaVersion": 0,
+      "serviceName": "DEFAULT",
+      "serviceProfileId": "593252a3-36f0-4f47-9cf1-855dcf3ae6af",
+      "state": "ACTIVE",
+      "subscriptions": [
+        {
+          "enabledAt": "2026-08-26T06:21:02.361318Z",
+          "enabledRequestId": "01M0YBN245XRAPAPQBCPWXYGFW",
+          "serviceProfileId": "593252a3-36f0-4f47-9cf1-855dcf3ae6af",
+          "status": "ENABLED",
+          "type": "AML"
+        }
+      ],
+      "updatedAt": "2026-08-26T06:21:02.727371Z",
+      "updatedRequestId": "01M0YBN245XRAPAPQBCPWXYGFW",
+      "workflowSummaries": [
+        {
+          "endedAt": "2026-08-26T06:21:02.727371Z",
+          "issues": [],
+          "lifecyclePhase": "ONBOARDING",
+          "monitoringTypes": [],
+          "riskAssessment": {
+            "createdAt": "2026-08-26T06:20:52.969944Z",
+            "entityId": "01a03cba-84ae-7540-b341-e0b16029bb65",
+            "riskAssessmentId": "a01153c3-22b5-4bca-ba47-1729cab8ff1b",
+            "riskFactors": [
+              {
+                "createdAt": "2026-08-26T06:20:53.035094Z",
+                "createdServiceProfileId": "593252a3-36f0-4f47-9cf1-855dcf3ae6af",
+                "createdStepResultId": "01M0YBN2CC9PSV7KJPXCYBYZV8",
+                "createdWorkflowExecutionId": "01M0YBN2B2SM8JPVRSZKF9WJFV",
+                "description": "Entity Type",
+                "factor": "entity_type",
+                "riskFactorId": "5a181dd4-fe5e-47b3-ada0-87157b3b7be9",
+                "score": 5,
+                "status": "VALID",
+                "updatedAt": "2026-08-26T06:20:53.035094Z",
+                "updatedRequestId": "01M0YBN245XRAPAPQBCPWXYGFW",
+                "value": "ORGANIZATION"
+              },
+              {
+                "createdAt": "2026-08-26T06:20:53.060898Z",
+                "createdServiceProfileId": "593252a3-36f0-4f47-9cf1-855dcf3ae6af",
+                "createdStepResultId": "01M0YBN2CC9PSV7KJPXCYBYZV8",
+                "createdWorkflowExecutionId": "01M0YBN2B2SM8JPVRSZKF9WJFV",
+                "description": "ID Document Type",
+                "factor": "document_type",
+                "riskFactorId": "dc234f09-401b-4fa4-9473-a935bbd2f2cd",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-08-26T06:20:53.060898Z",
+                "updatedRequestId": "01M0YBN245XRAPAPQBCPWXYGFW",
+                "value": "other"
+              },
+              {
+                "createdAt": "2026-08-26T06:20:53.086221Z",
+                "createdServiceProfileId": "593252a3-36f0-4f47-9cf1-855dcf3ae6af",
+                "createdStepResultId": "01M0YBN2CC9PSV7KJPXCYBYZV8",
+                "createdWorkflowExecutionId": "01M0YBN2B2SM8JPVRSZKF9WJFV",
+                "description": "Sanctions list origin country",
+                "factor": "sanction_watchlist_country",
+                "riskFactorId": "5dfba6b3-4392-4e08-aaa8-5d36e437cc20",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-08-26T06:20:53.086221Z",
+                "updatedRequestId": "01M0YBN245XRAPAPQBCPWXYGFW",
+                "value": ""
+              },
+              {
+                "createdAt": "2026-08-26T06:20:53.109617Z",
+                "createdServiceProfileId": "593252a3-36f0-4f47-9cf1-855dcf3ae6af",
+                "createdStepResultId": "01M0YBN2CC9PSV7KJPXCYBYZV8",
+                "createdWorkflowExecutionId": "01M0YBN2B2SM8JPVRSZKF9WJFV",
+                "description": "Terror watchlist origin country",
+                "factor": "terror_watchlist_country",
+                "riskFactorId": "5c6b1dee-4a94-4311-82f5-cb23aa1e9aaf",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-08-26T06:20:53.109617Z",
+                "updatedRequestId": "01M0YBN245XRAPAPQBCPWXYGFW",
+                "value": ""
+              },
+              {
+                "createdAt": "2026-08-26T06:20:53.129813Z",
+                "createdServiceProfileId": "593252a3-36f0-4f47-9cf1-855dcf3ae6af",
+                "createdStepResultId": "01M0YBN2CC9PSV7KJPXCYBYZV8",
+                "createdWorkflowExecutionId": "01M0YBN2B2SM8JPVRSZKF9WJFV",
+                "description": "PEP origin country",
+                "factor": "pep_origin",
+                "riskFactorId": "ed86071f-42a9-42a0-a947-cfc45543e22c",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-08-26T06:20:53.129813Z",
+                "updatedRequestId": "01M0YBN245XRAPAPQBCPWXYGFW",
+                "value": ""
+              },
+              {
+                "createdAt": "2026-08-26T06:20:53.136263Z",
+                "createdServiceProfileId": "593252a3-36f0-4f47-9cf1-855dcf3ae6af",
+                "createdStepResultId": "01M0YBN2CC9PSV7KJPXCYBYZV8",
+                "createdWorkflowExecutionId": "01M0YBN2B2SM8JPVRSZKF9WJFV",
+                "description": "PEP level classification",
+                "factor": "pep_level",
+                "riskFactorId": "839edf47-3b89-42c4-80ba-d4e20660d50b",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-08-26T06:20:53.136263Z",
+                "updatedRequestId": "01M0YBN245XRAPAPQBCPWXYGFW",
+                "value": ""
+              }
+            ],
+            "riskLevel": "LOW",
+            "riskScore": 10,
+            "schemaVersion": 2,
+            "serviceProfileId": "593252a3-36f0-4f47-9cf1-855dcf3ae6af",
+            "updatedAt": "2026-08-26T06:21:02.863926Z",
+            "updatedBy": "",
+            "updatedRequestId": "01M0YBN245XRAPAPQBCPWXYGFW",
+            "workflowExecutionId": "01M0YBN2B2SM8JPVRSZKF9WJFV",
+            "workflowId": "46941cc1-264b-42e5-b4eb-577111927ba8",
+            "workflowRiskLevel": "LOW",
+            "workflowRiskScore": 10
+          },
+          "schemaVersion": 2,
+          "startedAt": "2026-08-26T06:20:52.961476Z",
+          "status": "IN_PROGRESS",
+          "steps": {
+            "failed": [],
+            "incomplete": [],
+            "notApplicable": [],
+            "order": [
+              "START",
+              "ORGANIZATION_DATA_FETCH",
+              "ORGANIZATIONPERSIST",
+              "REPORT",
+              "AML",
+              "TOGGLE_MONITORING",
+              "ASSOCIATED_ENTITIES_RISK",
+              "DECISION",
+              "FINISH"
+            ],
+            "passed": [
+              "START",
+              "ORGANIZATION_DATA_FETCH",
+              "ORGANIZATIONPERSIST",
+              "REPORT",
+              "AML",
+              "TOGGLE_MONITORING",
+              "ASSOCIATED_ENTITIES_RISK",
+              "DECISION",
+              "FINISH"
+            ]
+          },
+          "workflowExecutionId": "01M0YBN2B2SM8JPVRSZKF9WJFV",
+          "workflowExecutionState": "COMPLETED",
+          "workflowName": "GLB-Organization-Ownership"
+        }
+      ]
+    }
+  ]
+}

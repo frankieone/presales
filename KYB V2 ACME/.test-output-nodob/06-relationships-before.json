@@ -1,0 +1,37 @@
+{
+  "entityRelationships": [
+    {
+      "entity": {
+        "entityId": "08e20636-8766-4f0e-897a-3487d20b90fd",
+        "entityType": "INDIVIDUAL"
+      },
+      "relationships": [
+        {
+          "role": {
+            "code": "SH",
+            "description": "Shareholder"
+          },
+          "sourceId": "01a03cc8-9e81-7ea9-96c9-e6b62954c181",
+          "type": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "entity": {
+        "entityId": "6bc28fde-6a54-4c35-8d06-2141eff4dc5a",
+        "entityType": "INDIVIDUAL"
+      },
+      "relationships": [
+        {
+          "role": {
+            "code": "UBO",
+            "description": "Ultimate Beneficial Owner"
+          },
+          "sourceId": "01a03cc8-9e81-7ea9-96c9-e6b62954c181",
+          "type": "OFFICIAL"
+        }
+      ]
+    }
+  ],
+  "requestId": "01M0YCH7Q3YXTCN2Q193RN9SRB"
+}

@@ -1,0 +1,15 @@
+{
+  "status": 404,
+  "data": {
+    "errorCode": "ENT-1010",
+    "errorMsg": "Unable to retrieve requested entity",
+    "httpStatusCode": 404,
+    "issues": [
+      {
+        "issue": "entityId",
+        "issueLocation": "Cannot retrieve entityId (5bafa462-506c-4b38-ae24-9f1f07f70147)"
+      }
+    ],
+    "requestId": "01M1JY4KAJC1DDVWP92KK1JH95"
+  }
+}

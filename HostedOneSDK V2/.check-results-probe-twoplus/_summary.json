@@ -1,0 +1,24 @@
+{
+  "control": {
+    "label": "CONTROL: two_plus, NO imported results",
+    "entityId": "9d10ded3-f14f-c990-ff47-93bc10f444b2",
+    "verifyStatus": 200,
+    "checkResult": "UNCHECKED",
+    "kycCounts": {},
+    "importedMarkers": [],
+    "sources": [
+      "various:undefined"
+    ]
+  },
+  "imported": {
+    "label": "IMPORTED: two_plus, WITH imported CHECK_RESULTS",
+    "entityId": "0f67ef2e-ad4d-9bd6-4684-ce779f6c4614",
+    "verifyStatus": 200,
+    "checkResult": "UNCHECKED",
+    "kycCounts": {},
+    "importedMarkers": [],
+    "sources": [
+      "various:undefined"
+    ]
+  }
+}

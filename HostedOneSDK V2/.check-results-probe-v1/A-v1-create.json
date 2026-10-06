@@ -1,0 +1,133 @@
+{
+  "status": 200,
+  "data": {
+    "entity": {
+      "addresses": [
+        {
+          "addressId": "faa10271-3b81-9491-3971-0fbad92a7a84",
+          "addressType": "RESIDENTIAL",
+          "country": "AUS",
+          "endDate": "0001-01-01",
+          "postalCode": "3143",
+          "startDate": "0001-01-01",
+          "state": "VIC",
+          "streetName": "Wattletree",
+          "streetNumber": "19",
+          "streetType": "Road",
+          "town": "Armadale"
+        }
+      ],
+      "dateOfBirth": {
+        "dateOfBirth": "1974-03-14",
+        "yearOfBirth": "1974"
+      },
+      "entityId": "a754fefe-b34d-7fab-cde5-a58a2bf3e72d",
+      "entityType": "INDIVIDUAL",
+      "identityDocs": [
+        {
+          "country": "AUS",
+          "documentId": "c55c7620-169c-4a8a-98e8-cdcfca02a04e",
+          "extraData": [
+            {
+              "kvpKey": "check.0.type",
+              "kvpValue": "name"
+            },
+            {
+              "kvpKey": "check.0.source",
+              "kvpValue": "LegacyVendorAlpha"
+            },
+            {
+              "kvpKey": "check.0.result",
+              "kvpValue": "PASS"
+            },
+            {
+              "kvpKey": "check.0.date",
+              "kvpValue": "2024-06-01T00:00:00.000Z"
+            },
+            {
+              "kvpKey": "check.0.service",
+              "kvpValue": "alpha-idv"
+            },
+            {
+              "kvpKey": "check.1.type",
+              "kvpValue": "dob"
+            },
+            {
+              "kvpKey": "check.1.source",
+              "kvpValue": "LegacyVendorAlpha"
+            },
+            {
+              "kvpKey": "check.1.result",
+              "kvpValue": "PASS"
+            },
+            {
+              "kvpKey": "check.1.date",
+              "kvpValue": "2024-06-01T00:00:00.000Z"
+            },
+            {
+              "kvpKey": "check.1.service",
+              "kvpValue": "alpha-idv"
+            },
+            {
+              "kvpKey": "check.2.type",
+              "kvpValue": "address"
+            },
+            {
+              "kvpKey": "check.2.source",
+              "kvpValue": "LegacyVendorBeta"
+            },
+            {
+              "kvpKey": "check.2.result",
+              "kvpValue": "PASS"
+            },
+            {
+              "kvpKey": "check.2.id",
+              "kvpValue": "faa10271-3b81-9491-3971-0fbad92a7a84"
+            },
+            {
+              "kvpKey": "check.2.date",
+              "kvpValue": "2024-06-01T00:00:00.000Z"
+            },
+            {
+              "kvpKey": "check.2.service",
+              "kvpValue": "beta-idv"
+            },
+            {
+              "kvpKey": "check.3.type",
+              "kvpValue": "name"
+            },
+            {
+              "kvpKey": "check.3.source",
+              "kvpValue": "LegacyVendorBeta"
+            },
+            {
+              "kvpKey": "check.3.result",
+              "kvpValue": "PASS"
+            },
+            {
+              "kvpKey": "check.3.date",
+              "kvpValue": "2024-06-01T00:00:00.000Z"
+            },
+            {
+              "kvpKey": "check.3.service",
+              "kvpValue": "beta-idv"
+            },
+            {
+              "kvpKey": "checks",
+              "kvpType": "raw.json.base64",
+              "kvpValue": "W3sidHlwZSI6Im5hbWUiLCJyZXN1bHQiOiJQQVNTIiwiZGF0ZSI6IjIwMjQtMDYtMDFUMDA6MDA6MDAuMDAwWiIsInNvdXJjZSI6IkxlZ2FjeVZlbmRvckFscGhhIiwic2VydmljZSI6ImFscGhhLWlkdiJ9LHsidHlwZSI6ImRvYiIsInJlc3VsdCI6IlBBU1MiLCJkYXRlIjoiMjAyNC0wNi0wMVQwMDowMDowMC4wMDBaIiwic291cmNlIjoiTGVnYWN5VmVuZG9yQWxwaGEiLCJzZXJ2aWNlIjoiYWxwaGEtaWR2In0seyJ0eXBlIjoiYWRkcmVzcyIsInJlc3VsdCI6IlBBU1MiLCJkYXRlIjoiMjAyNC0wNi0wMVQwMDowMDowMC4wMDBaIiwic291cmNlIjoiTGVnYWN5VmVuZG9yQmV0YSIsInNlcnZpY2UiOiJiZXRhLWlkdiIsImlkIjoiZmFhMTAyNzEtM2I4MS05NDkxLTM5NzEtMGZiYWQ5MmE3YTg0In0seyJ0eXBlIjoibmFtZSIsInJlc3VsdCI6IlBBU1MiLCJkYXRlIjoiMjAyNC0wNi0wMVQwMDowMDowMC4wMDBaIiwic291cmNlIjoiTGVnYWN5VmVuZG9yQmV0YSIsInNlcnZpY2UiOiJiZXRhLWlkdiJ9XQ=="
+            }
+          ],
+          "idExpiry": "0001-01-01",
+          "idIssued": "0001-01-01",
+          "idType": "CHECK_RESULTS"
+        }
+      ],
+      "name": {
+        "familyName": "Braxmoor39608833",
+        "givenName": "Quillon"
+      }
+    },
+    "requestId": "01M1JY4328AZZQ300G1691B3BF"
+  }
+}

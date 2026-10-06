@@ -33,3 +33,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# internal-presales-tune-up clone (private repo, customer data) - never commit
+/Tune Up Monitoring/

@@ -1,0 +1,67 @@
+{
+  "status": 201,
+  "data": {
+    "individual": {
+      "addresses": [
+        {
+          "addressId": "7e0c33d0-df20-45d3-a376-83b45084f289",
+          "country": "AUS",
+          "locality": "Armadale",
+          "postalCode": "3143",
+          "status": "CURRENT",
+          "streetName": "Wattletree",
+          "streetNumber": "19",
+          "streetType": "Road",
+          "subdivision": "VIC",
+          "type": "RESIDENTIAL",
+          "updatedAt": "2026-09-03T06:06:11.503482Z"
+        }
+      ],
+      "consents": [
+        {
+          "type": "GENERAL"
+        },
+        {
+          "type": "DOCS"
+        }
+      ],
+      "createdAt": "2026-09-03T06:06:11.493985Z",
+      "dateOfBirth": {
+        "dateOfBirthId": "b6fcc2a3-66e9-4e01-8b9d-91daeaef6c9b",
+        "day": "14",
+        "month": "03",
+        "normalized": "1974-03-14",
+        "type": "GREGORIAN",
+        "updatedAt": "2026-09-03T06:06:11.497634Z",
+        "year": "1974"
+      },
+      "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+      "entityType": "INDIVIDUAL",
+      "name": {
+        "displayName": "Quillon Braxmoor63013041",
+        "familyName": "Braxmoor63013041",
+        "givenName": "Quillon",
+        "language": "ENG",
+        "nameId": "572ef3ed-73b3-478f-b188-873b1924446f",
+        "updatedAt": "2026-09-03T06:06:11.493986Z"
+      },
+      "schemaVersion": 2
+    },
+    "requestId": "01M1JXZXFJRAWTNZHXF5GH35TQ",
+    "serviceProfiles": [
+      {
+        "createdAt": "2026-09-03T06:06:11.543592Z",
+        "createdBy": "",
+        "createdRequestId": "01M1JXZXFJRAWTNZHXF5GH35TQ",
+        "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+        "entityName": "Quillon Braxmoor63013041",
+        "entityType": "INDIVIDUAL",
+        "serviceName": "DEFAULT",
+        "serviceProfileId": "87a5f3f5-7d65-461c-934c-bd1029246511",
+        "state": "INIT",
+        "subscriptions": [],
+        "updatedAt": "2026-09-03T06:06:11.543592Z"
+      }
+    ]
+  }
+}

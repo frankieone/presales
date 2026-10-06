@@ -1,0 +1,15 @@
+{
+  "status": 400,
+  "data": {
+    "errorCode": "API-0400",
+    "errorMsg": "Multiple Errors: See Issues list",
+    "httpStatusCode": 400,
+    "issues": [
+      {
+        "issue": "entity in body is required",
+        "issueLocation": "VALIDATE-entity"
+      }
+    ],
+    "requestId": "01M1JY4JC47DCDH4NRT6VF6VJ5"
+  }
+}

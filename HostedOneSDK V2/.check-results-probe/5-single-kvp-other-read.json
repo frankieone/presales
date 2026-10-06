@@ -1,0 +1,87 @@
+{
+  "status": 200,
+  "data": {
+    "individual": {
+      "addresses": [
+        {
+          "addressId": "4274cc21-d9e4-496b-be82-91fa73a4164a",
+          "country": "AUS",
+          "locality": "Armadale",
+          "postalCode": "3143",
+          "status": "CURRENT",
+          "streetName": "Wattletree",
+          "streetNumber": "19",
+          "streetType": "Road",
+          "subdivision": "VIC",
+          "type": "RESIDENTIAL",
+          "updatedAt": "2026-09-03T06:06:59.090141Z"
+        }
+      ],
+      "consents": [
+        {
+          "type": "GENERAL"
+        },
+        {
+          "type": "DOCS"
+        }
+      ],
+      "createdAt": "2026-09-03T06:06:59.0802Z",
+      "dateOfBirth": {
+        "dateOfBirthId": "f31e7760-d9d3-4a3f-9b47-acde0058f8d9",
+        "day": "14",
+        "month": "03",
+        "normalized": "1974-03-14",
+        "type": "GREGORIAN",
+        "updatedAt": "2026-09-03T06:06:59.083312Z",
+        "year": "1974"
+      },
+      "documents": {
+        "OTHER": [
+          {
+            "class": "OTHER",
+            "country": "AUS",
+            "createdAt": "2026-09-03T06:06:59.121839Z",
+            "customAttributes": {
+              "checks": {
+                "type": "raw.json.base64",
+                "value": "W3sidHlwZSI6Im5hbWUiLCJzb3VyY2UiOiJMZWdhY3lLWUNWZW5kb3IiLCJyZXN1bHQiOiJQQVNTIiwiZGF0ZSI6IjIwMjQtMDYtMDFUMDA6MDA6MDAuMDAwWiIsInNlcnZpY2UiOiJsZWdhY3ktaWR2In0seyJ0eXBlIjoiZG9iIiwic291cmNlIjoiTGVnYWN5S1lDVmVuZG9yIiwicmVzdWx0IjoiUEFTUyIsImRhdGUiOiIyMDI0LTA2LTAxVDAwOjAwOjAwLjAwMFoiLCJzZXJ2aWNlIjoibGVnYWN5LWlkdiJ9LHsidHlwZSI6ImFkZHJlc3MiLCJzb3VyY2UiOiJMZWdhY3lLWUNWZW5kb3IiLCJyZXN1bHQiOiJQQVNTIiwiaW5kZXgiOjAsImRhdGUiOiIyMDI0LTA2LTAxVDAwOjAwOjAwLjAwMFoiLCJzZXJ2aWNlIjoibGVnYWN5LWlkdiJ9XQ=="
+              }
+            },
+            "documentId": "12ae5361-acca-4983-8489-63a22b682926",
+            "entityId": "5244592a-e7cc-4e04-a8f5-5273c2858e2b",
+            "type": "CHECK_RESULTS"
+          }
+        ]
+      },
+      "entityId": "5244592a-e7cc-4e04-a8f5-5273c2858e2b",
+      "entityType": "INDIVIDUAL",
+      "name": {
+        "displayName": "Quillon Braxmoor63013041",
+        "familyName": "Braxmoor63013041",
+        "givenName": "Quillon",
+        "language": "ENG",
+        "nameId": "6b31d5e1-ee1e-4968-b2f5-e5c62e262a71",
+        "updatedAt": "2026-09-03T06:06:59.0802Z"
+      },
+      "schemaVersion": 2
+    },
+    "requestId": "01M1JY1CHB1D7B5NG35QFCSH48",
+    "serviceProfiles": [
+      {
+        "country": "AUS",
+        "createdAt": "2026-09-03T06:06:59.120506Z",
+        "createdBy": "",
+        "createdRequestId": "01M1JY1BZDF793NVW732PJN7F7",
+        "entityId": "5244592a-e7cc-4e04-a8f5-5273c2858e2b",
+        "entityName": "Quillon Braxmoor63013041",
+        "entityType": "INDIVIDUAL",
+        "schemaVersion": 0,
+        "serviceName": "DEFAULT",
+        "serviceProfileId": "eec6a413-0edd-46e8-b00c-dc306ef11f4e",
+        "state": "INIT",
+        "subscriptions": [],
+        "updatedAt": "2026-09-03T06:06:59.120506Z"
+      }
+    ]
+  }
+}

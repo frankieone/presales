@@ -1,0 +1,33 @@
+{
+  "noFlag": {
+    "label": "BASELINE: no isExternallyVerified",
+    "entityId": "71ccd2a3-2b15-4144-8bdc-0556cc2ed1a3",
+    "persisted": [
+      {
+        "type": "DRIVERS_LICENSE"
+      }
+    ],
+    "state": "COMPLETED",
+    "status": "FAIL",
+    "risk": "LOW",
+    "issues": [
+      "NOT_FOUND"
+    ]
+  },
+  "flagged": {
+    "label": "FLAGGED: isExternallyVerified = true",
+    "entityId": "743c1c0b-fee6-46b5-a5e1-9fde73c1e9cb",
+    "persisted": [
+      {
+        "type": "DRIVERS_LICENSE",
+        "isExternallyVerified": true
+      }
+    ],
+    "state": "COMPLETED",
+    "status": "FAIL",
+    "risk": "LOW",
+    "issues": [
+      "NOT_FOUND"
+    ]
+  }
+}

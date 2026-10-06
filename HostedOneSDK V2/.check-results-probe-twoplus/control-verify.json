@@ -1,0 +1,141 @@
+{
+  "status": 200,
+  "data": {
+    "checkRisk": {
+      "checkDate": "2026-09-03T06:11:39.997Z",
+      "checkId": "1f1349c0-ab50-ed35-fefa-7b67934a79a9",
+      "checkPerformedBy": "builtin-risk",
+      "checkSource": "various",
+      "checkType": "two_plus",
+      "resultNotes": [
+        {
+          "kvpKey": "risk_factor.confidence.value",
+          "kvpType": "general.integer",
+          "kvpValue": "0"
+        },
+        {
+          "kvpKey": "risk_factor.confidence.score",
+          "kvpType": "general.integer",
+          "kvpValue": "15"
+        },
+        {
+          "kvpKey": "risk_factor.no_match.value",
+          "kvpType": "general.string",
+          "kvpValue": "true"
+        },
+        {
+          "kvpKey": "risk_factor.no_match.score",
+          "kvpType": "general.integer",
+          "kvpValue": "15"
+        },
+        {
+          "kvpKey": "Risk.Level",
+          "kvpType": "general.string",
+          "kvpValue": "LOW"
+        },
+        {
+          "kvpKey": "Risk.Bracket",
+          "kvpType": "general.integer",
+          "kvpValue": "1"
+        },
+        {
+          "kvpKey": "Risk.Scorecard",
+          "kvpType": "general.string",
+          "kvpValue": "default"
+        },
+        {
+          "kvpKey": "Confidence.Level",
+          "kvpType": "general.string",
+          "kvpValue": "VERY_LOW"
+        }
+      ],
+      "resultState": "CHECKED_SUCCESS_CLEAR",
+      "riskLevel": 30
+    },
+    "checkSummary": {
+      "checkDate": "2026-09-03T06:11:39.991Z",
+      "checkId": "1f1349c0-ab50-ed35-fefa-7b67934a79a9",
+      "checkPerformedBy": "various",
+      "checkSource": "various",
+      "checkType": "two_plus",
+      "confidenceLevel": 0,
+      "providerCheckID": "1f1349c0-ab50-ed35-fefa-7b67934a79a9",
+      "resultNotes": [
+        {
+          "kvpKey": "portal.transactions.fraudRiskLevel",
+          "kvpType": "general.string",
+          "kvpValue": "NONE"
+        },
+        {
+          "kvpKey": "portal.transactions.amlRiskLevel",
+          "kvpType": "general.string",
+          "kvpValue": "NONE"
+        },
+        {
+          "kvpKey": "Info.MissingChecks",
+          "kvpType": "general.string",
+          "kvpValue": "two_plus"
+        },
+        {
+          "kvpKey": "Action.Recommended",
+          "kvpType": "general.string",
+          "kvpValue": "UNCHECKED"
+        },
+        {
+          "kvpKey": "NoChecks",
+          "kvpType": "general.string",
+          "kvpValue": "No checks run"
+        },
+        {
+          "kvpKey": "Risk.Level",
+          "kvpType": "general.string",
+          "kvpValue": "LOW"
+        },
+        {
+          "kvpKey": "Risk.Bracket",
+          "kvpType": "general.integer",
+          "kvpValue": "1"
+        },
+        {
+          "kvpKey": "Confidence.Level",
+          "kvpType": "general.string",
+          "kvpValue": "VERY_LOW"
+        },
+        {
+          "kvpKey": "Issue.SysErrInVerifyClass",
+          "kvpType": "general.string",
+          "kvpValue": "ent"
+        },
+        {
+          "kvpKey": "portal.issue.summary",
+          "kvpType": "general.string",
+          "kvpValue": "500"
+        },
+        {
+          "kvpKey": "Risk.ResultID",
+          "kvpType": "result.id",
+          "kvpValue": "0ae92ca9-cfc5-33a4-6e70-e6f326fb5841"
+        }
+      ],
+      "resultState": "UNCHECKED",
+      "riskLevel": 30
+    },
+    "entityResult": {
+      "dateOfBirthCheck": {
+        "dob": {
+          "dateOfBirth": "1974-03-14",
+          "yearOfBirth": "1974"
+        }
+      },
+      "entityId": "9d10ded3-f14f-c990-ff47-93bc10f444b2",
+      "genderCheck": {},
+      "nameCheck": {
+        "name": {
+          "familyName": "Braxmoor02917041C",
+          "givenName": "Quillon"
+        }
+      }
+    },
+    "requestId": "01M1JY9Y2WV8E4CPK0EKS0653F"
+  }
+}

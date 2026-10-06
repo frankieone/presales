@@ -1,0 +1,18 @@
+{
+  "savedAt": "2026-11-25T09:38:21.377Z",
+  "entityId": "df741b58-22c9-4e84-b6ae-2faf9358ecb0",
+  "addresses": [
+    "0068675d-4b11-4e2d-a13f-7e84f025e4c7",
+    "d3559539-c96f-4e62-8f84-b2a03f5662d7",
+    "fcc0bc04-53b6-4508-bf82-b17a78821aa4"
+  ],
+  "documents": {
+    "baab9a77-2927-482c-8dab-90e301bf6b97": [
+      "fb21a274-dada-4e16-b298-5e23b723b27f",
+      "8d1bbae1-e421-4220-9a73-0127d1faaf97"
+    ],
+    "c119ed5a-3eca-4d03-94fa-392591343b0a": [
+      "d1eacb72-01d1-418d-943b-bf9018eb8a54"
+    ]
+  }
+}

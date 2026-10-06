@@ -1,0 +1,33 @@
+name: BankDemo
+options:
+  bundleIdPrefix: com.frankieone.presales
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  BankDemo:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Skins
+        type: folder
+        buildPhase: resources
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: Bank Demo
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCameraUsageDescription: Used to capture your ID document and selfie to confirm your identity.
+        NSMicrophoneUsageDescription: Some liveness checks request microphone access.
+        NSLocalNetworkUsageDescription: Connects to the demo server on this network.
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.frankieone.presales.bankdemo
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: WU3Q7V3BLT
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO

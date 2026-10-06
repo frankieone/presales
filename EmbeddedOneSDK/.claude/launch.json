@@ -1,0 +1,35 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "embedded-dev",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "5174", "--strictPort"],
+      "port": 5174
+    },
+    {
+      "name": "tune-up-dev",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "set -a; . \"$HOME/.config/frankiebrain/env\"; set +a; FRANKIE_BRAIN_BASE_URL=https://brain.frankie.one FRANKIE_BRAIN_API_TOKEN=\"$FRANKIEBRAIN_API_KEY\" FRANKIE_BRAIN_API_USERNAME=\"$FRANKIEBRAIN_USERNAME\" DB_HOST=127.0.0.1 DB_PORT=55432 DB_USERNAME=postgres DB_PASSWORD=localdev DB_NAME=presales_tuneup exec npm --prefix \"/Users/frankieone/Presales Git/presales/Tune Up Monitoring\" run dev -- -p 3010"],
+      "port": 3010
+    },
+    {
+      "name": "embedded-test",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["/Users/frankieone/Presales Git/presales/V2 Account Tester/embedded-test/server.mjs", "sales-demo-v2", "5199"],
+      "port": 5199
+    },
+    {
+      "name": "p1-hunter-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "/Users/frankieone/Presales Git/internal-p1-hunter", "run", "dev", "--", "-p", "3001"],
+      "port": 3001
+    },
+    {
+      "name": "cs-investigator-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "/Users/frankieone/Presales Git/cs-api-investigator", "run", "dev", "--", "-p", "3020"],
+      "port": 3020
+    }
+  ]
+}

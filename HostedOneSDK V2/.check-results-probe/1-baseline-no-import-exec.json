@@ -1,0 +1,994 @@
+{
+  "status": 200,
+  "data": {
+    "individual": {
+      "addresses": [
+        {
+          "addressId": "7e0c33d0-df20-45d3-a376-83b45084f289",
+          "country": "AUS",
+          "locality": "Armadale",
+          "postalCode": "3143",
+          "status": "CURRENT",
+          "streetName": "Wattletree",
+          "streetNumber": "19",
+          "streetType": "Road",
+          "subdivision": "VIC",
+          "type": "RESIDENTIAL",
+          "updatedAt": "2026-09-03T06:06:11.503482Z"
+        }
+      ],
+      "consents": [
+        {
+          "type": "GENERAL"
+        },
+        {
+          "type": "DOCS"
+        }
+      ],
+      "createdAt": "2026-09-03T06:06:11.493985Z",
+      "dateOfBirth": {
+        "dateOfBirthId": "b6fcc2a3-66e9-4e01-8b9d-91daeaef6c9b",
+        "day": "14",
+        "month": "03",
+        "normalized": "1974-03-14",
+        "type": "GREGORIAN",
+        "updatedAt": "2026-09-03T06:06:11.497634Z",
+        "year": "1974"
+      },
+      "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+      "entityType": "INDIVIDUAL",
+      "name": {
+        "displayName": "Quillon Braxmoor63013041",
+        "familyName": "Braxmoor63013041",
+        "givenName": "Quillon",
+        "language": "ENG",
+        "nameId": "572ef3ed-73b3-478f-b188-873b1924446f",
+        "updatedAt": "2026-09-03T06:06:11.493986Z"
+      },
+      "schemaVersion": 2
+    },
+    "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+    "serviceProfile": {
+      "country": "AUS",
+      "createdAt": "2026-09-03T06:06:11.543592Z",
+      "createdBy": "",
+      "createdRequestId": "01M1JXZXFJRAWTNZHXF5GH35TQ",
+      "currentWorkflowId": "334d3da9-fe8b-4ca8-abdf-7b38cc31cfa3",
+      "currentWorkflowName": "AUS-Basic2V-TwoPlus",
+      "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+      "entityName": "Quillon Braxmoor63013041",
+      "entityType": "INDIVIDUAL",
+      "latestRiskAssessmentId": "2713afbf-10fd-4f5a-8fd1-68a2f6f3aba0",
+      "latestWorkflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB",
+      "serviceName": "DEFAULT",
+      "serviceProfileId": "87a5f3f5-7d65-461c-934c-bd1029246511",
+      "state": "ACTIVE",
+      "subscriptions": [
+        {
+          "disabledAt": "2026-09-03T06:06:14.050026Z",
+          "disabledRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+          "serviceProfileId": "87a5f3f5-7d65-461c-934c-bd1029246511",
+          "status": "DISABLED",
+          "type": "AML"
+        }
+      ],
+      "updatedAt": "2026-09-03T06:06:14.244269Z",
+      "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+      "workflowSummaries": [
+        {
+          "endedAt": "2026-09-03T06:06:14.244269Z",
+          "issues": [
+            {
+              "category": "KYC",
+              "createdAt": "2026-09-03T06:06:13.053808Z",
+              "issue": "NOT_FOUND",
+              "issueId": "0971f2b0-f215-4b98-859a-ebf785e125a8",
+              "severity": "WARNING",
+              "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+            }
+          ],
+          "lifecyclePhase": "ONBOARDING",
+          "monitoringTypes": [],
+          "riskAssessment": {
+            "createdAt": "2026-09-03T06:06:12.540891Z",
+            "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+            "riskAssessmentId": "2713afbf-10fd-4f5a-8fd1-68a2f6f3aba0",
+            "riskFactors": [
+              {
+                "createdAt": "2026-09-03T06:06:12.615237Z",
+                "description": "Entity Type",
+                "factor": "entity_type",
+                "riskFactorId": "4bef1762-1c68-4370-9d45-ccfc079cbcb1",
+                "score": 2,
+                "status": "VALID",
+                "updatedAt": "2026-09-03T06:06:12.615237Z",
+                "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+                "value": "INDIVIDUAL"
+              },
+              {
+                "createdAt": "2026-09-03T06:06:12.622634Z",
+                "description": "Age of Entity",
+                "factor": "entity_age",
+                "riskFactorId": "e32b7535-4b28-4ced-91b2-ed827e5670aa",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-09-03T06:06:12.622634Z",
+                "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+                "value": "52"
+              },
+              {
+                "createdAt": "2026-09-03T06:06:12.630127Z",
+                "description": "Workflow attempts",
+                "factor": "workflow_attempts",
+                "riskFactorId": "765a505e-8c54-4c77-8eb2-42a78a25cf29",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-09-03T06:06:12.630127Z",
+                "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+                "value": "0"
+              },
+              {
+                "createdAt": "2026-09-03T06:06:12.637594Z",
+                "description": "ID Document Type",
+                "factor": "document_type",
+                "riskFactorId": "51fc8248-6348-4726-a439-833675950d51",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-09-03T06:06:12.637594Z",
+                "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+                "value": "other"
+              },
+              {
+                "createdAt": "2026-09-03T06:06:12.645633Z",
+                "description": "Residential address country",
+                "factor": "address_country_risk",
+                "riskFactorId": "aef90915-2e83-4fe7-9c2a-481fb31621d6",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-09-03T06:06:12.645633Z",
+                "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+                "value": "AUS"
+              },
+              {
+                "createdAt": "2026-09-03T06:06:12.652546Z",
+                "description": "Sanctions list origin country",
+                "factor": "sanction_watchlist_country",
+                "riskFactorId": "3251afe3-b955-4f55-88c6-cc4cd4509f0f",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-09-03T06:06:12.652546Z",
+                "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+                "value": ""
+              },
+              {
+                "createdAt": "2026-09-03T06:06:12.659946Z",
+                "description": "Terror watchlist origin country",
+                "factor": "terror_watchlist_country",
+                "riskFactorId": "f3c05de3-c2b5-469b-95a5-da56fdbcb032",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-09-03T06:06:12.659946Z",
+                "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+                "value": ""
+              },
+              {
+                "createdAt": "2026-09-03T06:06:12.66798Z",
+                "description": "PEP origin country",
+                "factor": "pep_origin",
+                "riskFactorId": "b30b180d-ea5f-46fd-a0b6-88a8a72bcfb8",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-09-03T06:06:12.66798Z",
+                "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+                "value": ""
+              },
+              {
+                "createdAt": "2026-09-03T06:06:12.674917Z",
+                "description": "PEP level classification",
+                "factor": "pep_level",
+                "riskFactorId": "6ae812a4-2ec9-4093-bc2f-220206538654",
+                "score": 1,
+                "status": "VALID",
+                "updatedAt": "2026-09-03T06:06:12.674917Z",
+                "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+                "value": ""
+              }
+            ],
+            "riskLevel": "LOW",
+            "riskScore": 10,
+            "serviceProfileId": "87a5f3f5-7d65-461c-934c-bd1029246511",
+            "updatedAt": "2026-09-03T06:06:14.369577Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB",
+            "workflowId": "334d3da9-fe8b-4ca8-abdf-7b38cc31cfa3",
+            "workflowRiskLevel": "LOW",
+            "workflowRiskScore": 10
+          },
+          "schemaVersion": 2,
+          "startedAt": "2026-09-03T06:06:12.524961Z",
+          "status": "FAIL",
+          "steps": {
+            "failed": [
+              "KYC",
+              "IDV"
+            ],
+            "incomplete": [],
+            "notApplicable": [],
+            "order": [
+              "START",
+              "MATCHLIST",
+              "KYC",
+              "IDV",
+              "TOGGLE_MONITORING",
+              "DECISION",
+              "FINISH"
+            ],
+            "passed": [
+              "START",
+              "MATCHLIST",
+              "TOGGLE_MONITORING",
+              "DECISION",
+              "FINISH"
+            ]
+          },
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB",
+          "workflowExecutionState": "COMPLETED",
+          "workflowName": "AUS-Basic2V-TwoPlus"
+        }
+      ]
+    },
+    "workflowResult": {
+      "createdAt": "2026-09-03T06:06:12.524961Z",
+      "endedAt": "2026-09-03T06:06:14.244269Z",
+      "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+      "entityType": "INDIVIDUAL",
+      "issues": [
+        {
+          "category": "KYC",
+          "createdAt": "2026-09-03T06:06:13.053808Z",
+          "issue": "NOT_FOUND",
+          "issueId": "0971f2b0-f215-4b98-859a-ebf785e125a8",
+          "severity": "WARNING",
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+        }
+      ],
+      "lifecyclePhase": "ONBOARDING",
+      "monitoringTypes": [],
+      "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+      "result": "FAIL",
+      "riskAssessment": {
+        "createdAt": "2026-09-03T06:06:12.540891Z",
+        "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+        "riskAssessmentId": "2713afbf-10fd-4f5a-8fd1-68a2f6f3aba0",
+        "riskFactors": [
+          {
+            "createdAt": "2026-09-03T06:06:12.615237Z",
+            "description": "Entity Type",
+            "factor": "entity_type",
+            "riskFactorId": "4bef1762-1c68-4370-9d45-ccfc079cbcb1",
+            "score": 2,
+            "status": "VALID",
+            "updatedAt": "2026-09-03T06:06:12.615237Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "value": "INDIVIDUAL"
+          },
+          {
+            "createdAt": "2026-09-03T06:06:12.622634Z",
+            "description": "Age of Entity",
+            "factor": "entity_age",
+            "riskFactorId": "e32b7535-4b28-4ced-91b2-ed827e5670aa",
+            "score": 1,
+            "status": "VALID",
+            "updatedAt": "2026-09-03T06:06:12.622634Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "value": "52"
+          },
+          {
+            "createdAt": "2026-09-03T06:06:12.630127Z",
+            "description": "Workflow attempts",
+            "factor": "workflow_attempts",
+            "riskFactorId": "765a505e-8c54-4c77-8eb2-42a78a25cf29",
+            "score": 1,
+            "status": "VALID",
+            "updatedAt": "2026-09-03T06:06:12.630127Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "value": "0"
+          },
+          {
+            "createdAt": "2026-09-03T06:06:12.637594Z",
+            "description": "ID Document Type",
+            "factor": "document_type",
+            "riskFactorId": "51fc8248-6348-4726-a439-833675950d51",
+            "score": 1,
+            "status": "VALID",
+            "updatedAt": "2026-09-03T06:06:12.637594Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "value": "other"
+          },
+          {
+            "createdAt": "2026-09-03T06:06:12.645633Z",
+            "description": "Residential address country",
+            "factor": "address_country_risk",
+            "riskFactorId": "aef90915-2e83-4fe7-9c2a-481fb31621d6",
+            "score": 1,
+            "status": "VALID",
+            "updatedAt": "2026-09-03T06:06:12.645633Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "value": "AUS"
+          },
+          {
+            "createdAt": "2026-09-03T06:06:12.652546Z",
+            "description": "Sanctions list origin country",
+            "factor": "sanction_watchlist_country",
+            "riskFactorId": "3251afe3-b955-4f55-88c6-cc4cd4509f0f",
+            "score": 1,
+            "status": "VALID",
+            "updatedAt": "2026-09-03T06:06:12.652546Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "value": ""
+          },
+          {
+            "createdAt": "2026-09-03T06:06:12.659946Z",
+            "description": "Terror watchlist origin country",
+            "factor": "terror_watchlist_country",
+            "riskFactorId": "f3c05de3-c2b5-469b-95a5-da56fdbcb032",
+            "score": 1,
+            "status": "VALID",
+            "updatedAt": "2026-09-03T06:06:12.659946Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "value": ""
+          },
+          {
+            "createdAt": "2026-09-03T06:06:12.66798Z",
+            "description": "PEP origin country",
+            "factor": "pep_origin",
+            "riskFactorId": "b30b180d-ea5f-46fd-a0b6-88a8a72bcfb8",
+            "score": 1,
+            "status": "VALID",
+            "updatedAt": "2026-09-03T06:06:12.66798Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "value": ""
+          },
+          {
+            "createdAt": "2026-09-03T06:06:12.674917Z",
+            "description": "PEP level classification",
+            "factor": "pep_level",
+            "riskFactorId": "6ae812a4-2ec9-4093-bc2f-220206538654",
+            "score": 1,
+            "status": "VALID",
+            "updatedAt": "2026-09-03T06:06:12.674917Z",
+            "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+            "value": ""
+          }
+        ],
+        "riskLevel": "LOW",
+        "riskScore": 10,
+        "serviceProfileId": "87a5f3f5-7d65-461c-934c-bd1029246511",
+        "updatedAt": "2026-09-03T06:06:14.369577Z",
+        "updatedRequestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+        "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB",
+        "workflowId": "334d3da9-fe8b-4ca8-abdf-7b38cc31cfa3",
+        "workflowRiskLevel": "LOW",
+        "workflowRiskScore": 10
+      },
+      "schemaVersion": 2,
+      "serviceProfileId": "87a5f3f5-7d65-461c-934c-bd1029246511",
+      "startedAt": "2026-09-03T06:06:12.524961Z",
+      "status": "FAIL",
+      "steps": {
+        "failed": [
+          "KYC",
+          "IDV"
+        ],
+        "incomplete": [],
+        "notApplicable": [],
+        "order": [
+          "START",
+          "MATCHLIST",
+          "KYC",
+          "IDV",
+          "TOGGLE_MONITORING",
+          "DECISION",
+          "FINISH"
+        ],
+        "passed": [
+          "START",
+          "MATCHLIST",
+          "TOGGLE_MONITORING",
+          "DECISION",
+          "FINISH"
+        ]
+      },
+      "updatedAt": "2026-09-03T06:06:14.395025Z",
+      "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB",
+      "workflowExecutionState": "COMPLETED",
+      "workflowExecutionType": "EXECUTE",
+      "workflowId": "334d3da9-fe8b-4ca8-abdf-7b38cc31cfa3",
+      "workflowName": "AUS-Basic2V-TwoPlus",
+      "workflowStepResults": [
+        {
+          "createdAt": "2026-09-03T06:06:14.240292Z",
+          "endedAt": "2026-09-03T06:06:14.244269Z",
+          "objectId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+          "objectType": "INDIVIDUAL",
+          "processResults": [],
+          "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+          "result": "COMPLETE",
+          "risk": {
+            "contributedScore": 0,
+            "level": "LOW",
+            "overallScore": 10
+          },
+          "schemaVersion": 2,
+          "startedAt": "2026-09-03T06:06:14.237679Z",
+          "stepName": "FINISH",
+          "stepResultId": "01M1JY0070R154KXWASXE4FAN9",
+          "summary": {
+            "stepName": "FINISH",
+            "workflowContextId": "027a143e-be9c-4041-bba2-a3dc4a605dcf"
+          },
+          "updatedAt": "2026-09-03T06:06:14.387444Z",
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+        },
+        {
+          "createdAt": "2026-09-03T06:06:14.165862Z",
+          "endedAt": "2026-09-03T06:06:14.170361Z",
+          "objectId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+          "objectType": "INDIVIDUAL",
+          "processResults": [],
+          "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+          "result": "COMPLETE",
+          "schemaVersion": 2,
+          "startedAt": "2026-09-03T06:06:14.163238Z",
+          "stepName": "DECISION",
+          "stepResultId": "01M1JY004NWB8DHAMQHY79D7GT",
+          "summary": {
+            "stepName": "DECISION",
+            "workflowExecutionResult": "FAIL"
+          },
+          "updatedAt": "2026-09-03T06:06:14.190624Z",
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+        },
+        {
+          "createdAt": "2026-09-03T06:06:13.973441Z",
+          "endedAt": "2026-09-03T06:06:14.105522Z",
+          "objectId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+          "objectType": "INDIVIDUAL",
+          "processResults": [],
+          "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+          "result": "COMPLETE",
+          "schemaVersion": 2,
+          "startedAt": "2026-09-03T06:06:13.968228Z",
+          "stepName": "TOGGLE_MONITORING",
+          "stepResultId": "01M1JXZZYNQMA4KRA584H25AX1",
+          "summary": {
+            "actionOutcome": "DISABLED",
+            "actionRequested": "DISABLED",
+            "monitoringType": "AML",
+            "stepName": "TOGGLE_MONITORING"
+          },
+          "updatedAt": "2026-09-03T06:06:14.126873Z",
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+        },
+        {
+          "createdAt": "2026-09-03T06:06:12.970678Z",
+          "endedAt": "2026-09-03T06:06:13.854453Z",
+          "objectId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+          "objectType": "INDIVIDUAL",
+          "processResults": [
+            {
+              "class": "KYC",
+              "createdAt": "2026-09-03T06:06:13.365909Z",
+              "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+              "errors": [
+                {
+                  "code": "VAL-0500",
+                  "description": "unable to process request",
+                  "location": "testbed-docs"
+                }
+              ],
+              "objectId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+              "objectType": "INDIVIDUAL",
+              "processResultId": "01M1JXZZBNVSCCPEDK87VSP6RJ",
+              "providerResult": {
+                "name": "testbed-docs"
+              },
+              "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+              "result": "FAIL",
+              "schemaVersion": 2,
+              "state": "ERROR",
+              "stepName": "KYC",
+              "systemStatus": "VALID",
+              "updatedAt": "2026-09-03T06:06:13.365909Z"
+            },
+            {
+              "class": "KYC",
+              "createdAt": "2026-09-03T06:06:13.618447Z",
+              "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+              "groupId": "e3e9a1fb-e814-4e3f-ae45-02e57fdecd2e",
+              "notes": {
+                "nameCheckFailed": {
+                  "type": "general.string",
+                  "value": "CMM1"
+                }
+              },
+              "objectId": "572ef3ed-73b3-478f-b188-873b1924446f",
+              "objectType": "NAME",
+              "processResultId": "01M1JXZZKJMRFSMA24AQVX2NZR",
+              "providerResult": {
+                "confidence": {
+                  "actual": "85"
+                },
+                "name": "con_testbed",
+                "reference": "dl5gescppeeg",
+                "riskScore": 0,
+                "source": "CMM1",
+                "sourceNormalized": "au-gdc-commercial1"
+              },
+              "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+              "result": "NO_MATCH",
+              "schemaVersion": 2,
+              "state": "COMPLETED",
+              "stepName": "KYC",
+              "supplementaryData": {
+                "matchStrengths": {
+                  "familyName": 85,
+                  "firstInitialFamilyName": 85,
+                  "fullName": 85,
+                  "givenName": 85,
+                  "otherNames": 85
+                },
+                "type": "KYC_NAME"
+              },
+              "systemStatus": "VALID",
+              "updatedAt": "2026-09-03T06:06:13.618447Z"
+            },
+            {
+              "class": "KYC",
+              "createdAt": "2026-09-03T06:06:13.622552Z",
+              "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+              "groupId": "e3e9a1fb-e814-4e3f-ae45-02e57fdecd2e",
+              "notes": {
+                "dobCheckFailed": {
+                  "type": "general.string",
+                  "value": "COM2"
+                }
+              },
+              "objectId": "b6fcc2a3-66e9-4e01-8b9d-91daeaef6c9b",
+              "objectType": "DATE_OF_BIRTH",
+              "processResultId": "01M1JXZZKPSPXH8WCRK6ZC19BQ",
+              "providerResult": {
+                "confidence": {
+                  "actual": "73"
+                },
+                "name": "con_testbed",
+                "reference": "dl5gescppykz",
+                "riskScore": 0,
+                "source": "COM2",
+                "sourceNormalized": "au-gdc-commercial2"
+              },
+              "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+              "result": "NO_MATCH",
+              "schemaVersion": 2,
+              "state": "COMPLETED",
+              "stepName": "KYC",
+              "supplementaryData": {
+                "matchStrengths": {
+                  "day": 73,
+                  "fullDateOfBirth": 73,
+                  "month": 73,
+                  "year": 73
+                },
+                "type": "KYC_DOB"
+              },
+              "systemStatus": "VALID",
+              "updatedAt": "2026-09-03T06:06:13.622552Z"
+            },
+            {
+              "class": "KYC",
+              "createdAt": "2026-09-03T06:06:13.623856Z",
+              "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+              "groupId": "e3e9a1fb-e814-4e3f-ae45-02e57fdecd2e",
+              "notes": {
+                "addressCheckFailed": {
+                  "type": "general.string",
+                  "value": "CRD7"
+                },
+                "addressId": {
+                  "type": "general.string",
+                  "value": "7e0c33d0-df20-45d3-a376-83b45084f289"
+                }
+              },
+              "objectId": "7e0c33d0-df20-45d3-a376-83b45084f289",
+              "objectType": "ADDRESS",
+              "processResultId": "01M1JXZZKQWYHHTXS9J4P4JMXV",
+              "providerResult": {
+                "confidence": {
+                  "actual": "96"
+                },
+                "name": "con_testbed",
+                "reference": "dl5gescpqiob",
+                "riskScore": 0,
+                "source": "CRD7",
+                "sourceNormalized": "au-efax-cdh-pub"
+              },
+              "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+              "result": "NO_MATCH",
+              "schemaVersion": 2,
+              "state": "COMPLETED",
+              "stepName": "KYC",
+              "systemStatus": "VALID",
+              "updatedAt": "2026-09-03T06:06:13.623856Z"
+            },
+            {
+              "class": "KYC",
+              "createdAt": "2026-09-03T06:06:13.849416Z",
+              "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+              "groupId": "0b8451fc-c4ca-471f-9027-527f2d70aa9f",
+              "notes": {
+                "addressCheckFailed": {
+                  "type": "general.string",
+                  "value": "COM4"
+                },
+                "addressId": {
+                  "type": "general.string",
+                  "value": "7e0c33d0-df20-45d3-a376-83b45084f289"
+                }
+              },
+              "objectId": "7e0c33d0-df20-45d3-a376-83b45084f289",
+              "objectType": "ADDRESS",
+              "processResultId": "01M1JXZZTSNY89CPVD5XXG9CQS",
+              "providerResult": {
+                "confidence": {
+                  "actual": "91"
+                },
+                "name": "con_testbed-db2",
+                "reference": "dl5gesgmgepa",
+                "riskScore": 0,
+                "source": "COM4",
+                "sourceNormalized": "au-ntd"
+              },
+              "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+              "result": "NO_MATCH",
+              "schemaVersion": 2,
+              "state": "COMPLETED",
+              "stepName": "KYC",
+              "systemStatus": "VALID",
+              "updatedAt": "2026-09-03T06:06:13.849416Z"
+            },
+            {
+              "class": "KYC",
+              "createdAt": "2026-09-03T06:06:13.849413Z",
+              "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+              "groupId": "0b8451fc-c4ca-471f-9027-527f2d70aa9f",
+              "notes": {
+                "nameCheckFailed": {
+                  "type": "general.string",
+                  "value": "CMM1"
+                }
+              },
+              "objectId": "572ef3ed-73b3-478f-b188-873b1924446f",
+              "objectType": "NAME",
+              "processResultId": "01M1JXZZTS7FXN9BFFEVB9CTBD",
+              "providerResult": {
+                "confidence": {
+                  "actual": "81"
+                },
+                "name": "con_testbed-db2",
+                "reference": "dl5gesgmdnei",
+                "riskScore": 0,
+                "source": "CMM1",
+                "sourceNormalized": "au-gdc-commercial1"
+              },
+              "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+              "result": "NO_MATCH",
+              "schemaVersion": 2,
+              "state": "COMPLETED",
+              "stepName": "KYC",
+              "supplementaryData": {
+                "matchStrengths": {
+                  "familyName": 81,
+                  "firstInitialFamilyName": 81,
+                  "fullName": 81,
+                  "givenName": 81,
+                  "otherNames": 81
+                },
+                "type": "KYC_NAME"
+              },
+              "systemStatus": "VALID",
+              "updatedAt": "2026-09-03T06:06:13.849414Z"
+            },
+            {
+              "class": "KYC",
+              "createdAt": "2026-09-03T06:06:13.850208Z",
+              "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+              "groupId": "0b8451fc-c4ca-471f-9027-527f2d70aa9f",
+              "notes": {
+                "dobCheckFailed": {
+                  "type": "general.string",
+                  "value": "COM2"
+                }
+              },
+              "objectId": "b6fcc2a3-66e9-4e01-8b9d-91daeaef6c9b",
+              "objectType": "DATE_OF_BIRTH",
+              "processResultId": "01M1JXZZTTDG9QQ4101AHDDN6W",
+              "providerResult": {
+                "confidence": {
+                  "actual": "75"
+                },
+                "name": "con_testbed-db2",
+                "reference": "dl5gesgmf2yf",
+                "riskScore": 0,
+                "source": "COM2",
+                "sourceNormalized": "au-gdc-commercial2"
+              },
+              "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+              "result": "NO_MATCH",
+              "schemaVersion": 2,
+              "state": "COMPLETED",
+              "stepName": "KYC",
+              "supplementaryData": {
+                "matchStrengths": {
+                  "day": 75,
+                  "fullDateOfBirth": 75,
+                  "month": 75,
+                  "year": 75
+                },
+                "type": "KYC_DOB"
+              },
+              "systemStatus": "VALID",
+              "updatedAt": "2026-09-03T06:06:13.850208Z"
+            }
+          ],
+          "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+          "result": "NO_MATCH",
+          "risk": {
+            "contributedScore": 0,
+            "level": "LOW",
+            "overallScore": 10
+          },
+          "schemaVersion": 2,
+          "serviceProviders": [
+            {
+              "endedAt": "2026-09-03T06:06:12.982193999Z",
+              "provider": "manual",
+              "result": "UNCHECKED",
+              "startedAt": "2026-09-03T06:06:12.968219Z"
+            },
+            {
+              "endedAt": "2026-09-03T06:06:13.369616807Z",
+              "provider": "testbed-docs",
+              "result": "UNCHECKED",
+              "startedAt": "2026-09-03T06:06:12.968219Z"
+            },
+            {
+              "endedAt": "2026-09-03T06:06:13.628606568Z",
+              "provider": "testbed",
+              "result": "FAIL",
+              "startedAt": "2026-09-03T06:06:12.968219Z"
+            },
+            {
+              "endedAt": "2026-09-03T06:06:13.853763639Z",
+              "provider": "testbed-2",
+              "result": "FAIL",
+              "startedAt": "2026-09-03T06:06:12.968219Z"
+            }
+          ],
+          "startedAt": "2026-09-03T06:06:12.968219Z",
+          "stepName": "KYC",
+          "stepResultId": "01M1JXZYZA8YP6JV0FVP4X77J1",
+          "summary": {
+            "stepName": "KYC",
+            "unmatchedRules": [
+              {
+                "ruleMatches": [
+                  {
+                    "isVerified": false,
+                    "matchCount": 0,
+                    "matchCountRequired": 4,
+                    "matchDetails": [],
+                    "matchTypes": {
+                      "address": {
+                        "isChecked": true,
+                        "isVerified": false,
+                        "matchCount": 0,
+                        "nonMatchSources": [
+                          "au-efax-cdh-pub",
+                          "au-ntd"
+                        ]
+                      },
+                      "dateOfBirth": {
+                        "isChecked": true,
+                        "isVerified": false,
+                        "matchCount": 0,
+                        "nonMatchSources": [
+                          "au-gdc-commercial2"
+                        ]
+                      },
+                      "name": {
+                        "isChecked": true,
+                        "isVerified": false,
+                        "matchCount": 0,
+                        "nonMatchSources": [
+                          "au-gdc-commercial1"
+                        ]
+                      }
+                    },
+                    "nonMatchDetails": [
+                      {
+                        "provider": "con_testbed",
+                        "source": "au-efax-cdh-pub"
+                      },
+                      {
+                        "provider": "con_testbed",
+                        "source": "au-gdc-commercial2"
+                      },
+                      {
+                        "provider": "con_testbed",
+                        "source": "au-gdc-commercial1"
+                      },
+                      {
+                        "provider": "testbed-docs"
+                      },
+                      {
+                        "provider": "con_testbed-db2",
+                        "source": "au-ntd"
+                      },
+                      {
+                        "provider": "con_testbed-db2",
+                        "source": "au-gdc-commercial2"
+                      },
+                      {
+                        "provider": "con_testbed-db2",
+                        "source": "au-gdc-commercial1"
+                      }
+                    ]
+                  }
+                ],
+                "ruleName": "two_plus",
+                "ruleOrder": 1
+              }
+            ]
+          },
+          "updatedAt": "2026-09-03T06:06:13.924436Z",
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+        },
+        {
+          "createdAt": "2026-09-03T06:06:13.102852Z",
+          "endedAt": "2026-09-03T06:06:13.112459Z",
+          "objectId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+          "objectType": "INDIVIDUAL",
+          "processResults": [],
+          "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+          "result": "UNCHECKED",
+          "risk": {
+            "contributedScore": 0,
+            "level": "LOW",
+            "overallScore": 10
+          },
+          "schemaVersion": 2,
+          "startedAt": "2026-09-03T06:06:13.096789Z",
+          "stepName": "IDV",
+          "stepResultId": "01M1JXZZ3EF91G5EBGNZF2SKCC",
+          "updatedAt": "2026-09-03T06:06:13.183038Z",
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+        },
+        {
+          "createdAt": "2026-09-03T06:06:12.784783Z",
+          "endedAt": "2026-09-03T06:06:12.870766Z",
+          "objectId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+          "objectType": "INDIVIDUAL",
+          "processResults": [
+            {
+              "class": "MATCHLIST",
+              "createdAt": "2026-09-03T06:06:12.831124Z",
+              "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+              "processResultId": "01M1JXZYTZQ6C5SYVKMGJK023Y",
+              "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+              "result": "CLEAR",
+              "schemaVersion": 2,
+              "state": "COMPLETED",
+              "stepName": "MATCHLIST",
+              "stepType": "BLOCKLIST",
+              "systemStatus": "VALID",
+              "updatedAt": "2026-09-03T06:06:12.831124Z"
+            }
+          ],
+          "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+          "result": "CLEAR",
+          "risk": {
+            "contributedScore": 0,
+            "level": "LOW",
+            "overallScore": 10
+          },
+          "schemaVersion": 2,
+          "startedAt": "2026-09-03T06:06:12.782008Z",
+          "stepName": "MATCHLIST",
+          "stepResultId": "01M1JXZYSGDW4JZNA9N2NXZ2MG",
+          "summary": {
+            "stepName": "MATCHLIST",
+            "totalFalsePositives": 0,
+            "totalHits": 0,
+            "totalResolved": 0,
+            "totalTruePositives": 0,
+            "totalUnresolved": 0
+          },
+          "updatedAt": "2026-09-03T06:06:12.934401Z",
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+        },
+        {
+          "createdAt": "2026-09-03T06:06:12.581435Z",
+          "endedAt": "2026-09-03T06:06:12.586203Z",
+          "objectId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+          "objectType": "INDIVIDUAL",
+          "processResults": [],
+          "requestId": "01M1JXZY5Y29NVD2S9S9HXXJ5H",
+          "result": "COMPLETE",
+          "risk": {
+            "contributedScore": 10,
+            "factors": [
+              {
+                "factor": "sanction_watchlist_country",
+                "score": 1,
+                "value": ""
+              },
+              {
+                "factor": "entity_type",
+                "score": 2,
+                "value": "INDIVIDUAL"
+              },
+              {
+                "factor": "document_type",
+                "score": 1,
+                "value": "other"
+              },
+              {
+                "factor": "pep_level",
+                "score": 1,
+                "value": ""
+              },
+              {
+                "factor": "workflow_attempts",
+                "score": 1,
+                "value": "0"
+              },
+              {
+                "factor": "address_country_risk",
+                "score": 1,
+                "value": "AUS"
+              },
+              {
+                "factor": "pep_origin",
+                "score": 1,
+                "value": ""
+              },
+              {
+                "factor": "entity_age",
+                "score": 1,
+                "value": "52"
+              },
+              {
+                "factor": "terror_watchlist_country",
+                "score": 1,
+                "value": ""
+              }
+            ],
+            "level": "LOW",
+            "overallScore": 10
+          },
+          "schemaVersion": 2,
+          "startedAt": "2026-09-03T06:06:12.578587Z",
+          "stepName": "START",
+          "stepResultId": "01M1JXZYK5X9E2KWVQJV3WKQDB",
+          "summary": {
+            "stepName": "START",
+            "workflowContextId": "027a143e-be9c-4041-bba2-a3dc4a605dcf",
+            "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+          },
+          "updatedAt": "2026-09-03T06:06:12.73422Z",
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+        }
+      ]
+    }
+  }
+}

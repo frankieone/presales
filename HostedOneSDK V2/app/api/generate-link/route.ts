@@ -3,8 +3,11 @@ import { v4 as uuidv4 } from 'uuid';
 import { generateHostedOnboardingUrl, getMissingCredentials } from '@/lib/frankieone';
 import { createSession } from '@/lib/sessions';
 
-export async function POST(_req: NextRequest) {
+export async function POST(req: NextRequest) {
   try {
+    const body = await req.json().catch(() => ({}));
+    const flowId: string = body?.flowId || process.env.FRANKIE_ONESDK_FLOW_ID || 'idv';
+
     const missing = getMissingCredentials();
     if (missing.length > 0) {
       return NextResponse.json(
@@ -18,7 +21,7 @@ export async function POST(_req: NextRequest) {
     }
 
     const result = await generateHostedOnboardingUrl({
-      flowId: 'idv',
+      flowId,
     });
 
     if (result.status !== 200 && result.status !== 201) {
@@ -47,6 +50,7 @@ export async function POST(_req: NextRequest) {
       hostedUrl: result.data.url,
       urlExpiry: result.data.urlExpiry,
       entityId: result.data.entityId,
+      flowId,
     });
   } catch (error) {
     console.error('Generate link error:', error);

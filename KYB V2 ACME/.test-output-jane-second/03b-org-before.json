@@ -1,0 +1,61 @@
+{
+  "organization": {
+    "createdAt": "2026-08-26T02:10:25Z",
+    "details": {
+      "jurisdiction": {
+        "country": "AUS"
+      },
+      "name": {
+        "name": "BOOTH CORPORATION PTY LTD",
+        "sourceId": "5b0774a8-6f06-4089-b3ec-5b055f2ac712"
+      },
+      "registrationDetails": [
+        {
+          "registeredCountry": "AUS",
+          "registrationNumber": "89060748156",
+          "registrationNumberType": "ABN",
+          "sourceId": "5b0774a8-6f06-4089-b3ec-5b055f2ac712"
+        },
+        {
+          "registeredCountry": "AUS",
+          "registrationNumber": "060748156",
+          "registrationNumberType": "ACN",
+          "sourceId": "5b0774a8-6f06-4089-b3ec-5b055f2ac712"
+        }
+      ]
+    },
+    "entityId": "01a03bd5-3c4c-7c82-9e37-e4b35009a353",
+    "entityType": "ORGANIZATION",
+    "informationSources": {
+      "5b0774a8-6f06-4089-b3ec-5b055f2ac712": {
+        "createdAt": "2026-08-26T02:10:25.471878Z",
+        "isAuthoritative": true,
+        "provider": "CREDITOR_WATCH",
+        "requestedAt": "2026-08-26T02:10:25Z",
+        "source": "ASIC",
+        "sourceId": "5b0774a8-6f06-4089-b3ec-5b055f2ac712"
+      }
+    },
+    "schemaVersion": 2,
+    "sourceId": "5b0774a8-6f06-4089-b3ec-5b055f2ac712",
+    "updatedAt": "2026-08-26T02:10:25Z"
+  },
+  "requestId": "01M0XXAFEXJYFKM9T81YRS02QW",
+  "serviceProfiles": [
+    {
+      "country": "AUS",
+      "createdAt": "2026-08-26T02:10:25.52614Z",
+      "createdBy": "",
+      "createdRequestId": "01M0XXAF1N9GJF75VD1QV8KTH6",
+      "entityId": "01a03bd5-3c4c-7c82-9e37-e4b35009a353",
+      "entityName": "BOOTH CORPORATION PTY LTD",
+      "entityType": "ORGANIZATION",
+      "schemaVersion": 0,
+      "serviceName": "DEFAULT",
+      "serviceProfileId": "afd19299-8c67-43f7-ba8b-16d44eebc9e2",
+      "state": "INIT",
+      "subscriptions": [],
+      "updatedAt": "2026-08-26T02:10:25.52614Z"
+    }
+  ]
+}

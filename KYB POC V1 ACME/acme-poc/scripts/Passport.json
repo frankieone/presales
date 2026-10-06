@@ -1,0 +1,773 @@
+{
+  "entity": {
+    "addresses": [
+      {
+        "addressId": "905ee5ba-2ea6-6625-b71e-99d798515897",
+        "country": "AUS",
+        "endDate": "0001-01-01",
+        "startDate": "0001-01-01"
+      }
+    ],
+    "dateOfBirth": {
+      "dateOfBirth": "1991-05-04",
+      "yearOfBirth": "1991"
+    },
+    "entityId": "9d40aff1-66c5-2eff-1448-885b93d5d2fc",
+    "entityProfile": "safe_harbour_id",
+    "entityType": "INDIVIDUAL",
+    "extraData": [
+      {
+        "kvpKey": "kyc.method",
+        "kvpValue": "electronic"
+      },
+      {
+        "kvpKey": "check_type.alias",
+        "kvpValue": "safe_harbour_id"
+      },
+      {
+        "kvpKey": "age_group",
+        "kvpValue": "over18"
+      },
+      {
+        "kvpKey": "customer_reference",
+        "kvpType": "id.external"
+      },
+      {
+        "kvpKey": "dob.Buddhist"
+      },
+      {
+        "kvpKey": "flowId",
+        "kvpValue": "idv_incode"
+      },
+      {
+        "kvpKey": "consent.creditheader",
+        "kvpValue": "true"
+      },
+      {
+        "kvpKey": "consent.general",
+        "kvpValue": "true"
+      },
+      {
+        "kvpKey": "consent.docs",
+        "kvpValue": "true"
+      },
+      {
+        "kvpKey": "applicantId",
+        "kvpValue": "69fc16f22d5d4345eff2de29"
+      },
+      {
+        "kvpKey": "biometric_check_last_initiated",
+        "kvpValue": "2026-05-07T04:38:31"
+      },
+      {
+        "kvpKey": "docs_uploaded",
+        "kvpValue": "2026-05-07T04:38:31.643Z"
+      },
+      {
+        "kvpKey": "manually_modified_from_scan.25e0b6f4-f92b-726c-201b-d97d31270c3d",
+        "kvpValue": "SUSPECTED"
+      },
+      {
+        "kvpKey": "dvs_document_verified",
+        "kvpType": "general.bool",
+        "kvpValue": "true"
+      },
+      {
+        "kvpKey": "con_equifax.enquiry_id",
+        "kvpValue": "220718-D339D-D4140"
+      },
+      {
+        "kvpKey": "con_equifax.enquiry_datetime",
+        "kvpValue": "2026-05-07T04:38:34Z"
+      }
+    ],
+    "flags": [
+      {
+        "flag": "verification_runs",
+        "value": 2
+      },
+      {
+        "flag": "change_count",
+        "value": 2
+      }
+    ],
+    "identityDocs": [
+      {
+        "country": "AUS",
+        "createdFromScan": true,
+        "documentId": "1e32ec64-ec38-1812-8e80-078029eb5fe7",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "id_provider_id",
+            "kvpType": "general.string",
+            "kvpValue": "69fc16f22d5d4345eff2de29"
+          },
+          {
+            "kvpKey": "idv_check_id",
+            "kvpType": "general.string",
+            "kvpValue": "69fc16f22d5d4345eff2de29"
+          },
+          {
+            "kvpKey": "idv_webcapture_check_id",
+            "kvpType": "general.string",
+            "kvpValue": "69fc16f22d5d4345eff2de29"
+          },
+          {
+            "kvpKey": "idv_reports_count",
+            "kvpType": "general.integer",
+            "kvpValue": "1"
+          },
+          {
+            "kvpKey": "id_validation_result",
+            "kvpType": "general.string",
+            "kvpValue": "REJECTED"
+          },
+          {
+            "kvpKey": "report.scores",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.scores.overall",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.scores.overall.score",
+            "kvpType": "general.string",
+            "kvpValue": "24.0"
+          },
+          {
+            "kvpKey": "report.scores.id_validation",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.scores.id_validation.score",
+            "kvpType": "general.string",
+            "kvpValue": "24.0"
+          },
+          {
+            "kvpKey": "report.scores.OCR_confidence",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.scores.OCR_confidence.score",
+            "kvpType": "general.string",
+            "kvpValue": "100.0"
+          },
+          {
+            "kvpKey": "report.status",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.status.status_overall",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.status.status_overall.score",
+            "kvpType": "general.string",
+            "kvpValue": "FAIL"
+          },
+          {
+            "kvpKey": "report.status.status_reason",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.status.status_reason.score",
+            "kvpType": "general.string",
+            "kvpValue": "This session failed because of ID Verification"
+          },
+          {
+            "kvpKey": "id_reference_document_id",
+            "kvpType": "general.string",
+            "kvpValue": "25e0b6f4-f92b-726c-201b-d97d31270c3d"
+          },
+          {
+            "kvpKey": "id_create_date",
+            "kvpType": "general.datetime",
+            "kvpValue": "2026-05-07T04:38:31Z"
+          },
+          {
+            "kvpKey": "report.overall",
+            "kvpType": "general.string",
+            "kvpValue": "REJECTED"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.tamper_check",
+            "kvpType": "general.string",
+            "kvpValue": "false"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.id_alteration_check",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.alignment",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.screen_id_liveness",
+            "kvpType": "general.string",
+            "kvpValue": "false"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.paper_id_liveness",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.balanced_light_front",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.sharpness_front",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.fake_browser_check",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.punched_holes",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.font_alteration_check",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.fake_id_check",
+            "kvpType": "general.string",
+            "kvpValue": "false"
+          },
+          {
+            "kvpKey": "report.photo_security_and_quality.visible_id_characteristics_front",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.id_specific.visible_photo_features",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.expiration_date_validity",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.sex_crosscheck",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.mrz_line_format_check",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.document_number_check_digit",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.document_number_crosscheck",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.issue_date_validity",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.underage_check",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.birth_date_crosscheck",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.mrz_parsable_check",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.expiration_date_crosscheck",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.document_classification",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.birth_date_check_digit",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.document_series_expired",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.birth_date_validity",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.full_name_crosscheck",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.composite_check_digit",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.expiration_date_check_digit",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.id_specific.document_expired",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          }
+        ],
+        "idExpiry": "0001-01-01",
+        "idIssued": "0001-01-01",
+        "idSubType": "ID Validation",
+        "idType": "ATTESTATION"
+      },
+      {
+        "country": "AUS",
+        "documentId": "4155b0c4-9e32-baab-1d84-f4d56f854771",
+        "idExpiry": "0001-01-01",
+        "idIssued": "0001-01-01",
+        "idNumber": "+610403589591",
+        "idType": "MSISDN"
+      },
+      {
+        "country": "AUS",
+        "createdFromScan": true,
+        "docScan": [
+          {
+            "scanCreated": "2026-05-07T04:38:31.517Z",
+            "scanDataRetrievalState": "EXCLUDED",
+            "scanDocId": "d57c8533-5540-9532-072b-aec07733b871",
+            "scanFilename": "croppedselfieimage.jpeg",
+            "scanMIME": "image/jpeg",
+            "scanType": "PHOTO"
+          },
+          {
+            "scanCreated": "2026-05-07T04:38:31.517Z",
+            "scanDataRetrievalState": "EXCLUDED",
+            "scanDocId": "04220202-c459-7bfd-9d65-07568ab71000",
+            "scanFilename": "selfieimage.jpeg",
+            "scanMIME": "image/jpeg",
+            "scanType": "PHOTO"
+          }
+        ],
+        "documentId": "708dc4ea-c37b-70f0-1f29-ca7c8c66d129",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "id_provider_id",
+            "kvpType": "general.string",
+            "kvpValue": "69fc16f22d5d4345eff2de29"
+          },
+          {
+            "kvpKey": "idv_check_id",
+            "kvpType": "general.string",
+            "kvpValue": "69fc16f22d5d4345eff2de29"
+          },
+          {
+            "kvpKey": "idv_webcapture_check_id",
+            "kvpType": "general.string",
+            "kvpValue": "69fc16f22d5d4345eff2de29"
+          },
+          {
+            "kvpKey": "idv_reports_count",
+            "kvpType": "general.integer",
+            "kvpValue": "1"
+          },
+          {
+            "kvpKey": "id_validation_result",
+            "kvpType": "general.string",
+            "kvpValue": "CLEAR"
+          },
+          {
+            "kvpKey": "id_reference_document_id",
+            "kvpType": "general.string",
+            "kvpValue": "25e0b6f4-f92b-726c-201b-d97d31270c3d"
+          },
+          {
+            "kvpKey": "id_create_date",
+            "kvpType": "general.datetime",
+            "kvpValue": "2026-05-07T04:38:31Z"
+          },
+          {
+            "kvpKey": "report.scores",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.scores.face_recognition_overall",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.scores.face_recognition_overall.score",
+            "kvpType": "general.string",
+            "kvpValue": "87.8"
+          },
+          {
+            "kvpKey": "report.scores.liveness_overall.",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.scores.liveness_overall.score",
+            "kvpType": "general.string",
+            "kvpValue": "100.0"
+          },
+          {
+            "kvpKey": "report.scores.liveness",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.scores.liveness.score",
+            "kvpType": "general.string",
+            "kvpValue": "100.0"
+          },
+          {
+            "kvpKey": "report.overall",
+            "kvpType": "general.string",
+            "kvpValue": "CLEAR"
+          },
+          {
+            "kvpKey": "id_face_similarity_score",
+            "kvpType": "general.float",
+            "kvpValue": "1.0"
+          },
+          {
+            "kvpKey": "report.face_checks",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.face_checks.name_match",
+            "kvpType": "general.string",
+            "kvpValue": "false"
+          },
+          {
+            "kvpKey": "report.face_checks.lenses_check",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.face_checks.face_brightness",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.face_checks.lenses_check",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "report.face_checks.face_brightness",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          },
+          {
+            "kvpKey": "raw.report.face_checks.face_brightness.value",
+            "kvpType": "general.string"
+          },
+          {
+            "kvpKey": "report.liveness",
+            "kvpType": "general.string",
+            "kvpValue": "clear"
+          }
+        ],
+        "idExpiry": "0001-01-01",
+        "idIssued": "0001-01-01",
+        "idSubType": "Photo Comparison",
+        "idType": "ATTESTATION"
+      },
+      {
+        "country": "AUS",
+        "createdFromScan": true,
+        "docScan": [
+          {
+            "scanCreated": "2026-05-07T04:38:32.517Z",
+            "scanDataRetrievalState": "EXCLUDED",
+            "scanDocId": "51672af7-1799-ac3e-e325-0a1ca40a7e9d",
+            "scanFilename": "originalfrontimage.jpeg",
+            "scanMIME": "image/jpeg",
+            "scanSide": "F",
+            "scanType": "PHOTO"
+          },
+          {
+            "scanCreated": "2026-05-07T04:38:31.517Z",
+            "scanDataRetrievalState": "EXCLUDED",
+            "scanDocId": "7038750f-9439-294e-aa7a-38c1d29eb0e9",
+            "scanFilename": "croppedfrontimage.jpeg",
+            "scanMIME": "image/jpeg",
+            "scanSide": "F",
+            "scanType": "PHOTO"
+          }
+        ],
+        "documentId": "25e0b6f4-f92b-726c-201b-d97d31270c3d",
+        "documentStatus": "DOC_SCANNED",
+        "extraData": [
+          {
+            "kvpKey": "idv_webcapture_doc_type",
+            "kvpValue": "id"
+          },
+          {
+            "kvpKey": "idv_check_id",
+            "kvpValue": "69fc16f22d5d4345eff2de29"
+          },
+          {
+            "kvpKey": "idv_webcapture_check_id",
+            "kvpValue": "69fc16f22d5d4345eff2de29"
+          },
+          {
+            "kvpKey": "ocr_scanned_mismatch",
+            "kvpValue": "document_type"
+          },
+          {
+            "kvpKey": "idv_reports_count",
+            "kvpValue": "1"
+          },
+          {
+            "kvpKey": "ocr_scanned_full_name",
+            "kvpValue": "JANE CITIZEN"
+          },
+          {
+            "kvpKey": "ocr_scanned_middle_name"
+          },
+          {
+            "kvpKey": "ocr_scanned_first_name",
+            "kvpValue": "JANE"
+          },
+          {
+            "kvpKey": "ocr_scanned_last_name",
+            "kvpValue": "CITIZEN"
+          },
+          {
+            "kvpKey": "ocr_scanned_paternal_last_name",
+            "kvpValue": "CITIZEN"
+          },
+          {
+            "kvpKey": "ocr_scanned_given_name",
+            "kvpValue": "JANE"
+          },
+          {
+            "kvpKey": "ocr_scanned_full_name_mrz",
+            "kvpValue": "JANE CITIZEN"
+          },
+          {
+            "kvpKey": "ocr_scanned_given_name_nrz",
+            "kvpValue": "JANE"
+          },
+          {
+            "kvpKey": "ocr_scanned_last_name_mrz",
+            "kvpValue": "CITIZEN"
+          },
+          {
+            "kvpKey": "ocr_scanned_address"
+          },
+          {
+            "kvpKey": "ocr_scanned_document_type",
+            "kvpValue": "Passport"
+          },
+          {
+            "kvpKey": "ocr_scanned_date_of_birth",
+            "kvpValue": "1991-05-04"
+          },
+          {
+            "kvpKey": "ocr_scanned_gender",
+            "kvpValue": "female"
+          },
+          {
+            "kvpKey": "ocr_scanned_document_number",
+            "kvpValue": "RA0123456"
+          },
+          {
+            "kvpKey": "ocr_scanned_personal_number",
+            "kvpValue": "99999000T"
+          },
+          {
+            "kvpKey": "ocr_scanned_issue_date",
+            "kvpValue": "2022-08-01"
+          },
+          {
+            "kvpKey": "ocr_scanned_date_of_issue",
+            "kvpValue": "2022-08-01"
+          },
+          {
+            "kvpKey": "ocr_scanned_expiry_date",
+            "kvpValue": "2032-08-01"
+          },
+          {
+            "kvpKey": "ocr_scanned_date_of_expiry",
+            "kvpValue": "2032-08-01"
+          },
+          {
+            "kvpKey": "ocr_scanned_document_issue_year",
+            "kvpValue": "2022"
+          },
+          {
+            "kvpKey": "ocr_scanned_document_expiry_year",
+            "kvpValue": "2032"
+          },
+          {
+            "kvpKey": "ocr_scanned_issuing_country",
+            "kvpValue": "AUS"
+          },
+          {
+            "kvpKey": "ocr_scanned_birth_place",
+            "kvpValue": "CANBERRA"
+          },
+          {
+            "kvpKey": "ocr_scanned_issuing_authority",
+            "kvpValue": "AUSTRALIA"
+          },
+          {
+            "kvpKey": "ocr_scanned_nationality",
+            "kvpValue": "AUSTRALIAN"
+          },
+          {
+            "kvpKey": "kyc_document_category",
+            "kvpValue": "primary_photographic"
+          },
+          {
+            "kvpKey": "gender_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "issued_at_ocr_data_confidence",
+            "kvpValue": "0.9900000"
+          },
+          {
+            "kvpKey": "mrz_2_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "mrz_full_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "back_number_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "nationality_mrz_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "first_name_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "fathers_surname_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "country_code_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "issuing_authority_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "birth_place_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "issue_date_ocr_data_confidence",
+            "kvpValue": "0.9900000"
+          },
+          {
+            "kvpKey": "expiration_date_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "document_number_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "nationality_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "nationality_alpha_3_ocr_data_confidence",
+            "kvpValue": "0.9383720"
+          },
+          {
+            "kvpKey": "birth_date_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "given_name_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "expire_at_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "mrz_1_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "personal_number_ocr_data_confidence",
+            "kvpValue": "1.0000000"
+          },
+          {
+            "kvpKey": "ocr_process_status",
+            "kvpValue": "COMPLETE_OCR"
+          },
+          {
+            "kvpKey": "ocr_process_run_date",
+            "kvpValue": "2026-05-07T04:38:32Z"
+          },
+          {
+            "kvpKey": "id_create_date",
+            "kvpValue": "2026-05-07T04:38:31Z"
+          }
+        ],
+        "idExpiry": "2032-08-01",
+        "idIssued": "2022-08-01",
+        "idNumber": "RA0123456",
+        "idType": "PASSPORT"
+      }
+    ],
+    "name": {
+      "familyName": "CITIZEN",
+      "givenName": "Diane"
+    }
+  },
+  "requestId": "01KR0C755NDA4QAS8TJBTMR7TK"
+}

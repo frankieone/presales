@@ -1,0 +1,19 @@
+{
+  "status": 400,
+  "data": {
+    "errorCode": "ENT-1066",
+    "errorMsg": "Entity has no assigned profile",
+    "httpStatusCode": 400,
+    "issues": [
+      {
+        "issue": "EntityID",
+        "issueLocation": "05d5ac96-fb13-66e4-5234-43c32978e9fd"
+      },
+      {
+        "issue": "Country",
+        "issueLocation": "AUS"
+      }
+    ],
+    "requestId": "01M1JY8DC3ZXE54EE2SGP1ZXC6"
+  }
+}

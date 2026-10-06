@@ -1,0 +1,48 @@
+{
+  "control": {
+    "error": {
+      "errorCode": "ENT-1066",
+      "errorMsg": "Entity has no assigned profile",
+      "httpStatusCode": 400,
+      "issues": [
+        {
+          "issue": "EntityID",
+          "issueLocation": "25c200c3-2a26-a598-aca9-36679cfa6146"
+        },
+        {
+          "issue": "Country",
+          "issueLocation": "AUS"
+        }
+      ],
+      "requestId": "01M1JY8C7ZJR4C6V9HBV0BFX0Q"
+    }
+  },
+  "imported": {
+    "error": {
+      "errorCode": "ENT-1066",
+      "errorMsg": "Entity has no assigned profile",
+      "httpStatusCode": 400,
+      "issues": [
+        {
+          "issue": "EntityID",
+          "issueLocation": "05d5ac96-fb13-66e4-5234-43c32978e9fd"
+        },
+        {
+          "issue": "Country",
+          "issueLocation": "AUS"
+        }
+      ],
+      "requestId": "01M1JY8DC3ZXE54EE2SGP1ZXC6"
+    }
+  },
+  "lockAfterCheck": {
+    "status": 405,
+    "errorMsg": "Entity mismatch: Cannot merge entity [8274bc09-ff96-b527-c220-9bd4df280d82] into [05d5ac96-fb13-66e4-5234-43c32978e9fd] to update"
+  },
+  "crossSurface": {
+    "v1EntityId": "05d5ac96-fb13-66e4-5234-43c32978e9fd",
+    "v2EntityId": "695e0ed2-c7c7-4a4a-9a4d-3f8d22addfe8",
+    "v2SeesV1": 404,
+    "v1SeesV2": 404
+  }
+}

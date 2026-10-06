@@ -1,0 +1,81 @@
+{
+  "status": 201,
+  "data": {
+    "individual": {
+      "addresses": [
+        {
+          "addressId": "d5c65d0c-b485-4147-906f-f1141b62cde3",
+          "country": "AUS",
+          "locality": "Armadale",
+          "postalCode": "3143",
+          "status": "CURRENT",
+          "streetName": "Wattletree",
+          "streetNumber": "19",
+          "streetType": "Road",
+          "subdivision": "VIC",
+          "type": "RESIDENTIAL",
+          "updatedAt": "2026-09-03T06:12:35.337786Z"
+        }
+      ],
+      "consents": [
+        {
+          "type": "GENERAL"
+        },
+        {
+          "type": "DOCS"
+        }
+      ],
+      "createdAt": "2026-09-03T06:12:35.327577Z",
+      "dateOfBirth": {
+        "dateOfBirthId": "eb35c2d3-c29c-4d75-8fc0-307ecafcb638",
+        "day": "14",
+        "month": "03",
+        "normalized": "1974-03-14",
+        "type": "GREGORIAN",
+        "updatedAt": "2026-09-03T06:12:35.331122Z",
+        "year": "1974"
+      },
+      "documents": {
+        "IDENTITY": [
+          {
+            "class": "IDENTITY",
+            "country": "AUS",
+            "createdAt": "2026-09-03T06:12:35.367796Z",
+            "documentId": "16a9a046-388c-4732-9338-ad5bd3a3d458",
+            "entityId": "71ccd2a3-2b15-4144-8bdc-0556cc2ed1a3",
+            "primaryIdentifier": "0123456789",
+            "subdivision": "VIC",
+            "type": "DRIVERS_LICENSE"
+          }
+        ]
+      },
+      "entityId": "71ccd2a3-2b15-4144-8bdc-0556cc2ed1a3",
+      "entityType": "INDIVIDUAL",
+      "name": {
+        "displayName": "Quillon Braxmoor31036125N",
+        "familyName": "Braxmoor31036125N",
+        "givenName": "Quillon",
+        "language": "ENG",
+        "nameId": "d1a18335-19c7-46e2-b1b0-07c08ffd353b",
+        "updatedAt": "2026-09-03T06:12:35.327577Z"
+      },
+      "schemaVersion": 2
+    },
+    "requestId": "01M1JYBMB3XK3DJDZ1M9D71HGK",
+    "serviceProfiles": [
+      {
+        "createdAt": "2026-09-03T06:12:35.366657Z",
+        "createdBy": "",
+        "createdRequestId": "01M1JYBMB3XK3DJDZ1M9D71HGK",
+        "entityId": "71ccd2a3-2b15-4144-8bdc-0556cc2ed1a3",
+        "entityName": "Quillon Braxmoor31036125N",
+        "entityType": "INDIVIDUAL",
+        "serviceName": "DEFAULT",
+        "serviceProfileId": "d812e0b9-c7a9-482a-bf5b-f821d3c6c7d9",
+        "state": "INIT",
+        "subscriptions": [],
+        "updatedAt": "2026-09-03T06:12:35.366657Z"
+      }
+    ]
+  }
+}

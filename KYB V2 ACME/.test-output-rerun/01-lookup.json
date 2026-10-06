@@ -1,0 +1,57 @@
+{
+  "matchedOrganizations": [
+    {
+      "addresses": [
+        {
+          "country": "AUS",
+          "postalCode": "3134",
+          "subdivision": "VIC",
+          "type": "OFFICE_LOCALITY",
+          "unstructuredLongForm": "VIC 3134"
+        }
+      ],
+      "alternateNames": [
+        {
+          "name": "BOOTH CORPORATION PTY LTD",
+          "type": "Trading name"
+        }
+      ],
+      "country": "AUS",
+      "name": {
+        "name": "BOOTH CORPORATION PTY LTD"
+      },
+      "organizationToken": "eyJ2ZXIiOiIxLjAiLCJ0cyI6IjIwMjYtMDgtMjZUMDY6MTY6NDEuMTM3NTgyOTRaIiwib24iOlt7InJuIjoiODkwNjA3NDgxNTYiLCJyYSI6IkFCTiJ9LHsicm4iOiIwNjA3NDgxNTYiLCJyYSI6IkFDTiJ9XSwib25hIjoiQk9PVEggQ09SUE9SQVRJT04gUFRZIExURCIsInByb3YiOiJjcmVkaXRvcndhdGNoIiwiY28iOiJBVVMifQ==",
+      "registrationDetails": [
+        {
+          "registrationNumber": "89060748156",
+          "registrationNumberType": "ABN"
+        },
+        {
+          "registrationNumber": "060748156",
+          "registrationNumberType": "ACN"
+        }
+      ],
+      "status": {
+        "normalized": {
+          "code": "ACTV"
+        },
+        "unstructured": {
+          "description": "Registered"
+        }
+      },
+      "type": {
+        "code": "PRV",
+        "description": "Australian Private Company"
+      }
+    }
+  ],
+  "queryDetails": {
+    "organizationNumber": {
+      "registrationNumber": "89060748156"
+    },
+    "region": {
+      "country": "AUS"
+    }
+  },
+  "requestId": "01M0YBDBVP5GAFQDZXJ2TS5PJJ"
+}

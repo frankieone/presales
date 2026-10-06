@@ -1,0 +1,8 @@
+ios/build/
+ios/*.xcodeproj/
+# Prospect branding stays local: the repo is public.
+ios/Skins/Skin.local.json
+ios/Skins/*.png
+ios/Skins/*.jpg
+ios/Skins/*.svg
+server/certs/

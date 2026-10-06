@@ -1,0 +1,87 @@
+[
+  {
+    "label": "1-baseline-no-import",
+    "createStatus": 201,
+    "accepted": true,
+    "entityId": "bdf3428d-d55e-4c55-a6a1-6fd320ead3e2",
+    "checkResultsDocsPersisted": 0,
+    "workflow": {
+      "name": "AUS-Basic2V-TwoPlus",
+      "state": "COMPLETED",
+      "status": "FAIL",
+      "risk": "LOW",
+      "issues": [
+        {
+          "category": "KYC",
+          "createdAt": "2026-09-03T06:06:13.053808Z",
+          "issue": "NOT_FOUND",
+          "issueId": "0971f2b0-f215-4b98-859a-ebf785e125a8",
+          "severity": "WARNING",
+          "workflowExecutionId": "01M1JXZYHF25TM0HXBNZS255BB"
+        }
+      ]
+    }
+  },
+  {
+    "label": "2-malformed-check-results",
+    "createStatus": 201,
+    "accepted": true,
+    "entityId": "80826a12-04a5-4a45-b62a-517b57242fbd",
+    "checkResultsDocsPersisted": 1,
+    "workflow": null
+  },
+  {
+    "label": "3-single-kvp-identity",
+    "createStatus": 201,
+    "accepted": true,
+    "entityId": "4fc3707f-1609-472f-ac44-bc9075ae0daa",
+    "checkResultsDocsPersisted": 1,
+    "workflow": {
+      "name": "AUS-Basic2V-TwoPlus",
+      "state": "COMPLETED",
+      "status": "FAIL",
+      "risk": "LOW",
+      "issues": [
+        {
+          "category": "KYC",
+          "createdAt": "2026-09-03T06:06:29.465254Z",
+          "issue": "NOT_FOUND",
+          "issueId": "2557dd49-b32d-4f87-9ba1-22e75d03fa79",
+          "severity": "WARNING",
+          "workflowExecutionId": "01M1JY0EHPHWBEWJWHHGRCDHGF"
+        }
+      ]
+    }
+  },
+  {
+    "label": "4-multi-kvp-identity",
+    "createStatus": 201,
+    "accepted": true,
+    "entityId": "5bafa462-506c-4b38-ae24-9f1f07f70147",
+    "checkResultsDocsPersisted": 1,
+    "workflow": {
+      "name": "AUS-Basic2V-TwoPlus",
+      "state": "COMPLETED",
+      "status": "FAIL",
+      "risk": "LOW",
+      "issues": [
+        {
+          "category": "KYC",
+          "createdAt": "2026-09-03T06:06:44.865111Z",
+          "issue": "NOT_FOUND",
+          "issueId": "219a1440-29e7-4b99-9cc6-4385acc3ba5a",
+          "severity": "WARNING",
+          "workflowExecutionId": "01M1JY0XN1PEBEWAQD4VT87KG6"
+        }
+      ]
+    }
+  },
+  {
+    "label": "5-single-kvp-other",
+    "createStatus": 201,
+    "accepted": true,
+    "entityId": "5244592a-e7cc-4e04-a8f5-5273c2858e2b",
+    "checkResultsDocsPersisted": 1,
+    "workflow": null
+  }
+]

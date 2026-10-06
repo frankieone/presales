@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "middleware-oaas",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "/Users/frankieone/Presales Git/presales-middleware/Middleware/Onboarding as a Service", "run", "dev"],
+      "port": 8101
+    }
+  ]
+}

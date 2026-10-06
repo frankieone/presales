@@ -1,0 +1,73 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "fraud-super",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/frankieone/Presales Git/presales-fraud/Fraud and Transaction Monitoring/app",
+        "run",
+        "super",
+        "--",
+        "--skip-checks"
+      ],
+      "port": 8094
+    },
+    {
+      "name": "fraud-banking",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/frankieone/Presales Git/presales-fraud/Fraud and Transaction Monitoring/app",
+        "run",
+        "banking",
+        "--",
+        "--skip-checks"
+      ],
+      "port": 8093
+    },
+    {
+      "name": "fraud-smsf",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/frankieone/Presales Git/presales-fraud/Fraud and Transaction Monitoring/app",
+        "run",
+        "smsf",
+        "--",
+        "--skip-checks"
+      ],
+      "port": 8095
+    },
+    {
+      "name": "leapfrog-shell",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "leapfrog-presenter/shell/serve-test.mjs",
+        "8765"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "followthebill",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/Users/frankieone/Ideas/followthebill/scripts/local-server.mjs",
+        "8792"
+      ],
+      "port": 8792
+    },
+    {
+      "name": "demo-builder",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/frankieone/Presales Git/internal-leapfrog-demo-builder",
+        "run",
+        "dev"
+      ],
+      "port": 3000
+    }
+  ]
+}

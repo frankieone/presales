@@ -1,0 +1,15 @@
+{
+  "status": 422,
+  "data": {
+    "errorCode": "DOC-1075",
+    "errorMsg": "The check results import details are not valid",
+    "httpStatusCode": 422,
+    "issues": [
+      {
+        "issue": "CheckResultsImportError",
+        "issueLocation": "Failed to decode check results for import: Unknown check type 'not_a_real_check_type'"
+      }
+    ],
+    "requestId": "01M1JY44KZF6Y9SZAPAYF3KQ6A"
+  }
+}

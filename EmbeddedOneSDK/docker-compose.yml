@@ -1,0 +1,13 @@
+services:
+  embedded-onesdk:
+    build:
+      context: .
+      args:
+        VITE_FRANKIE_CUSTOMER_ID: ${VITE_FRANKIE_CUSTOMER_ID}
+        VITE_FRANKIE_API_KEY: ${VITE_FRANKIE_API_KEY}
+        VITE_FRANKIE_CUSTOMER_CHILD_ID: ${VITE_FRANKIE_CUSTOMER_CHILD_ID}
+        VITE_FRANKIE_BFF_URL: ${VITE_FRANKIE_BFF_URL}
+        VITE_GOOGLE_PLACES_API_KEY: ${VITE_GOOGLE_PLACES_API_KEY}
+    ports:
+      - "5173:5173"
+    restart: unless-stopped

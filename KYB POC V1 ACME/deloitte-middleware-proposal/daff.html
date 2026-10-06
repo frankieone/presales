@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DAFF OTP Design Architecture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0C1C2B; --navy2:#13283D; --blue:#4284FB; --blue-l:#EBF2FE; --blue-m:#C9DCFE;
+    --grey:#626679; --line:#DDE2EA; --bg:#F6F8FB; --green:#44B988; --green-l:#E6F6EF;
+    --amber:#FBB041; --amber-t:#B8860B; --amber-l:#FEF5E4; --red:#F85655; --purple:#8A6CF0; --purple-l:#F0ECFE;
+    --dgreen:#86BC25; /* Deloitte green, used only to tag Deloitte-owned layers */
+  }
+  @page{ size:A4; margin:0 }
+  *{ box-sizing:border-box; margin:0; padding:0 }
+  html,body{ background:#fff }
+  body{ font-family:Figtree,"Helvetica Neue",Arial,sans-serif; color:var(--grey); font-size:9.6pt; line-height:1.45; -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  .page{ width:210mm; height:297mm; position:relative; overflow:hidden; page-break-after:always; padding:20mm 17mm 18mm }
+  .page:last-child{ page-break-after:auto }
+  h1,h2,h3,h4{ color:var(--navy); line-height:1.15 }
+  h2{ font-size:22pt; font-weight:800; letter-spacing:-.01em; margin-bottom:3mm }
+  h3{ font-size:11.5pt; font-weight:700; margin-bottom:1.5mm }
+  h4{ font-size:9.6pt; font-weight:700; margin-bottom:1mm }
+  p{ margin-bottom:2.5mm }
+  b,strong{ color:var(--navy); font-weight:700 }
+  .eyebrow{ display:inline-block; font-size:7.5pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--blue); margin-bottom:2.5mm }
+  .lede{ font-size:11pt; color:var(--navy); line-height:1.5; margin-bottom:5mm; max-width:160mm }
+  .runner{ position:absolute; top:9mm; left:17mm; right:17mm; display:flex; justify-content:space-between; font-size:7pt; letter-spacing:.08em; text-transform:uppercase; color:#9AA0B1; border-bottom:1px solid var(--line); padding-bottom:2mm }
+  .runner b{ color:var(--navy); font-weight:700 }
+  .foot{ position:absolute; bottom:8mm; left:17mm; right:17mm; display:flex; justify-content:space-between; font-size:7pt; color:#9AA0B1 }
+  .foot .pn{ color:var(--navy); font-weight:700 }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:5mm }
+  .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm }
+  .card{ border:1px solid var(--line); border-radius:3mm; padding:4mm; background:#fff }
+  .card.tint{ background:var(--bg); border-color:transparent }
+  .card .tag{ display:inline-block; font-size:6.8pt; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:.6mm 2mm; border-radius:10mm; margin-bottom:2mm }
+  .t-blue{ background:var(--blue-l); color:var(--blue) } .t-green{ background:var(--green-l); color:#2E8A63 }
+  .t-amber{ background:var(--amber-l); color:var(--amber-t) } .t-purple{ background:var(--purple-l); color:var(--purple) }
+  .t-dl{ background:#EEF6DD; color:#4E7A0B } .t-navy{ background:var(--navy); color:#fff }
+  ul.tick{ list-style:none } ul.tick li{ position:relative; padding-left:4.5mm; margin-bottom:1.3mm }
+  ul.tick li:before{ content:""; position:absolute; left:0; top:1.6mm; width:2mm; height:2mm; border-radius:50%; background:var(--blue) }
+  .callout{ background:var(--navy); color:#C8D3E0; border-radius:3mm; padding:5mm 6mm; }
+  .callout b{ color:#fff }
+  .stat{ font-size:20pt; font-weight:800; color:var(--blue); line-height:1 }
+  .mono{ font-family:"JetBrains Mono",Menlo,monospace; font-size:7.6pt }
+  table{ width:100%; border-collapse:collapse; font-size:8.3pt }
+  th{ background:var(--navy); color:#fff; text-align:left; font-weight:600; padding:2mm 2.5mm; font-size:7.6pt; letter-spacing:.03em }
+  th:first-child{ border-top-left-radius:2mm } th:last-child{ border-top-right-radius:2mm }
+  td{ padding:2mm 2.5mm; border-bottom:1px solid var(--line); vertical-align:top }
+  td.m{ font-family:"JetBrains Mono",Menlo,monospace; font-size:7.1pt; color:var(--navy); white-space:nowrap }
+  .verb{ display:inline-block; font-weight:700; font-size:6.6pt; padding:.3mm 1.4mm; border-radius:1mm; margin-right:1.2mm; color:#fff }
+  .post{ background:var(--blue) } .get{ background:var(--green) } .hook{ background:var(--purple) }
+  svg text{ font-family:Figtree,"Helvetica Neue",Arial,sans-serif }
+  .fig{ margin:2mm 0 4mm }
+  .inv h4{ font-size:8.6pt } .inv p{ font-size:7.9pt; line-height:1.38 }
+  .compact .card{ padding:3mm 3.5mm } .compact p{ font-size:8.7pt; line-height:1.4; margin-bottom:1.5mm } .compact h3{ font-size:10.5pt } .compact p.mono{ font-size:7.2pt; margin:0 }
+  .figcap{ font-size:7.5pt; color:#9AA0B1; margin-top:1.5mm }
+  .legend{ display:flex; gap:5mm; font-size:7.4pt; margin-top:2mm; flex-wrap:wrap }
+  .legend span{ display:inline-flex; align-items:center; gap:1.5mm }
+  .sw{ width:3mm; height:3mm; border-radius:.8mm; display:inline-block }
+
+  /* cover */
+  .cover{ background:#0D1923; color:#fff; padding:0 }
+  .cover .globe{ position:absolute; right:-38mm; top:-6mm; width:190mm; opacity:.95 }
+  .cover .logo{ position:absolute; left:17mm; top:18mm; width:48mm }
+  .cover .body{ position:absolute; left:17mm; right:17mm; top:128mm }
+  .cover h1{ color:#fff; font-size:34pt; font-weight:800; letter-spacing:-.02em; line-height:1.06; margin:4mm 0 6mm; max-width:165mm }
+  .cover h1 em{ font-style:normal; color:var(--blue) }
+  .cover .sub{ font-size:12.5pt; color:#AFC0D3; max-width:150mm; line-height:1.5 }
+  .cover .parties{ display:flex; gap:3mm; margin-top:12mm; align-items:center }
+  .cover .pill{ border:1px solid #2B4258; border-radius:20mm; padding:2.2mm 5mm; font-size:9pt; color:#DCE6F1; font-weight:600 }
+  .cover .pill.dl{ border-color:#86BC25 } .cover .pill.fo{ border-color:var(--blue) }
+  .cover .x{ color:#5D7690; font-weight:700 }
+  .cover .meta{ position:absolute; left:17mm; right:17mm; bottom:16mm; display:flex; justify-content:space-between; font-size:8pt; color:#7D93AA; border-top:1px solid #22364A; padding-top:4mm }
+  .cover .eyebrow{ color:#7FAAFC }
+  .hero{ background:#0D1923; color:#fff; margin:-20mm -17mm 7mm; padding:16mm 17mm 9mm; position:relative; overflow:hidden }
+  .hero .globe{ position:absolute; right:-40mm; top:-28mm; width:120mm; opacity:.55 }
+  .hero .logo{ width:36mm; margin-bottom:9mm; position:relative }
+  .hero h1{ color:#fff; font-size:26pt; font-weight:800; letter-spacing:-.02em; margin:2mm 0 3mm; position:relative }
+  .hero p{ color:#AFC0D3; font-size:10.5pt; max-width:140mm; position:relative; margin:0 }
+  .hero .eyebrow{ color:#7FAAFC; position:relative }
+  .num{ display:inline-flex; width:6mm; height:6mm; border-radius:50%; background:var(--blue); color:#fff; font-weight:800; font-size:8pt; align-items:center; justify-content:center; margin-right:2mm; flex:none }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<section class="page">
+  <div class="hero">
+    <img class="globe" src="assets/globe-network-graphic.png" alt="">
+    <img class="logo" src="assets/frankieone-logo-white.png" alt="FrankieOne"><br>
+    <span class="eyebrow">Deloitte × FrankieOne · Joint solution</span>
+    <h1>DAFF OTP: Design Architecture</h1>
+    <p>How the Department's ProviderHub, a Deloitte Dynamics case management solution and the FrankieOne verification engine fit together for the OTP submission.</p>
+  </div>
+
+  <span class="eyebrow">01 · Solution summary</span>
+  <h2 style="font-size:18pt">Each party does what it does best</h2>
+  <p class="lede">Deloitte integrates with the Department's OTP solution (ProviderHub) and runs case management, due diligence and formal delegate approval in Microsoft Dynamics. FrankieOne is the verification and orchestration engine behind it, running fully headless: officers never log in to a FrankieOne screen.</p>
+
+  <div class="grid2" style="margin-bottom:6mm">
+    <div class="card" style="border-color:#86BC25">
+      <span class="tag t-dl">Deloitte delivers</span>
+      <ul class="tick">
+        <li>Module that integrates with ProviderHub</li>
+        <li>Case management in Microsoft Dynamics: submissions, due diligence and formal delegate approval</li>
+        <li>One-time mapping of FrankieOne's common data model to the Dynamics data model</li>
+        <li>A single pane of glass across the whole OTP process</li>
+      </ul>
+    </div>
+    <div class="card" style="border-color:var(--blue)">
+      <span class="tag t-blue">FrankieOne delivers</span>
+      <ul class="tick">
+        <li>Registry checks, ownership and UBOs, screening of the people behind the business, and ongoing monitoring, covering KYIB-010 to KYIB-200</li>
+        <li>Routing between KYIB sources (Middesk, Trulioo, Kyckr) to resolve entities in harder jurisdictions</li>
+        <li>A headless feed into Dynamics through the API, with webhooks for events</li>
+        <li>Hosting in AWS Sydney, with backups in AWS Melbourne</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>What FrankieOne brings</h3>
+  <div class="grid3">
+    <div class="card tint"><h4><span class="num">1</span>The verification engine</h4><p style="margin:0">Registry checks, ownership structure and UBOs, screening of the people behind the business and ongoing monitoring: a compliant solution for KYIB-010 through KYIB-200.</p></div>
+    <div class="card tint"><h4><span class="num">2</span>A headless feed into Dynamics</h4><p style="margin:0">Results stream into Dynamics through the API, and webhooks push events as they happen, such as a completed check or a monitoring alert. Dynamics stays current without polling.</p></div>
+    <div class="card tint"><h4><span class="num">3</span>An orchestration layer</h4><p style="margin:0">Dynamics integrates once. The Department can add sources, checks or screening later without rewriting the Dynamics integration.</p></div>
+  </div>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">1</span></div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <div class="runner"><span><b>DAFF OTP</b> · Design architecture</span><span>Architecture</span></div>
+  <span class="eyebrow">02 · DAFF design architecture</span>
+  <h2>One API between ProviderHub, FrankieOne and Dynamics</h2>
+  <p class="lede">A connection is created from ProviderHub to the FrankieOne API to provide the registry record, ownership, screening matches and documents. The decision is passed back to the Dynamics model and updates the applicant file.</p>
+
+  <div class="fig">
+  <svg viewBox="0 0 680 430" width="100%">
+    <defs>
+      </defs>
+    
+    <rect x="0" y="0" width="300" height="430" rx="12" fill="#F6F8FB" stroke="#DDE2EA" />
+    <text x="16" y="22" font-size="8.6" font-weight="700" fill="#9AA0B1" letter-spacing="1.2">DEPARTMENT ENVIRONMENT</text>
+
+    
+    <rect x="20" y="40" width="120" height="44" rx="22" fill="#0C1C2B" /><text x="80" y="60" text-anchor="middle" font-size="9.6" font-weight="700" fill="#fff">OTP applicant</text><text x="80" y="74" text-anchor="middle" font-size="8" fill="#AFC0D3">submits application</text>
+    <path d="M 140.0 62.0 L 162.4 62.0" stroke="#4284FB" stroke-width="1.8" />
+
+    
+    <rect x="170" y="36" width="114" height="104" rx="9" fill="#fff" stroke="#0C1C2B" stroke-width="1.4" />
+    <text x="227" y="58" text-anchor="middle" font-size="10" font-weight="700" fill="#0C1C2B">ProviderHub</text>
+    <text x="227" y="72" text-anchor="middle" font-size="8" fill="#626679">Department OTP solution</text>
+    <rect x="180" y="84" width="94" height="46" rx="6" fill="#F4F9EA" stroke="#86BC25" />
+    <text x="227" y="103" text-anchor="middle" font-size="8.6" font-weight="700" fill="#4E7A0B">Deloitte module</text>
+    <text x="227" y="117" text-anchor="middle" font-size="7.8" fill="#626679">ProviderHub integration</text>
+
+    
+    <rect x="20" y="200" width="264" height="214" rx="10" fill="#fff" stroke="#86BC25" stroke-width="2" />
+    <rect x="20" y="200" width="264" height="30" rx="10" fill="#86BC25" /><rect x="20" y="218" width="264" height="12" fill="#86BC25" />
+    <text x="152" y="220" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Microsoft Dynamics · Deloitte case management</text>
+    <g font-size="9" fill="#0C1C2B" text-anchor="middle">
+      <rect x="34" y="244" width="236" height="34" rx="6" fill="#F4F9EA" /><text x="152" y="259" font-weight="700">Applicant file</text><text x="152" y="271" font-size="7.8" fill="#626679">registry record · ownership · matches · documents</text>
+      <rect x="34" y="286" width="114" height="44" rx="6" fill="#F4F9EA" /><text x="91" y="304" font-weight="700">Due diligence</text><text x="91" y="318" font-size="7.8" fill="#626679">case officer review</text>
+      <rect x="156" y="286" width="114" height="44" rx="6" fill="#F4F9EA" /><text x="213" y="304" font-weight="700">Delegate approval</text><text x="213" y="318" font-size="7.8" fill="#626679">formal decision</text>
+      <rect x="34" y="338" width="236" height="62" rx="6" fill="#0C1C2B" /><text x="152" y="358" font-weight="700" fill="#fff">Decision updates the applicant file</text><text x="152" y="373" font-size="7.8" fill="#AFC0D3">every officer decision stored with its source and time,</text><text x="152" y="386" font-size="7.8" fill="#AFC0D3">giving a complete audit trail</text>
+    </g>
+    <path d="M 148.0 308.0 L 149.0 308.0" stroke="#0C1C2B" stroke-width="1.2" />
+
+    
+    <rect x="400" y="36" width="150" height="378" rx="12" fill="#0C1C2B" />
+    <text x="475" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">FrankieOne</text>
+    <text x="475" y="72" text-anchor="middle" font-size="7.6" fill="#7FAAFC">AWS Sydney · backups Melbourne</text>
+    <g font-size="9" fill="#fff" text-anchor="middle">
+      <rect x="410" y="86" width="130" height="34" rx="6" fill="#4284FB" /><text x="475" y="100" font-weight="700">V2 API</text><text x="475" y="112" font-size="7.6" fill="#EBF2FE">organisations · individuals</text>
+      <rect x="410" y="128" width="130" height="34" rx="6" fill="#1D3550" /><text x="475" y="149">Registry routing</text>
+      <rect x="410" y="170" width="130" height="34" rx="6" fill="#1D3550" /><text x="475" y="191">Ownership and UBOs</text>
+      <rect x="410" y="212" width="130" height="34" rx="6" fill="#1D3550" /><text x="475" y="226">Screening of people</text><text x="475" y="238" font-size="7.6" fill="#AFC0D3">PEP · sanctions · media</text>
+      <rect x="410" y="254" width="130" height="34" rx="6" fill="#1D3550" /><text x="475" y="275">Common data model</text>
+      <rect x="410" y="296" width="130" height="34" rx="6" fill="#1D3550" /><text x="475" y="317">Ongoing monitoring</text>
+      <rect x="410" y="338" width="130" height="62" rx="6" fill="#fff" fill-opacity=".08" stroke="#2B4258" /><text x="475" y="358" font-weight="700">Audit record</text><text x="475" y="372" font-size="7.6" fill="#AFC0D3">results, decisions,</text><text x="475" y="384" font-size="7.6" fill="#AFC0D3">source and timestamp</text>
+    </g>
+
+    
+    <g font-size="8.8" fill="#0C1C2B" font-weight="600" text-anchor="middle">
+      <rect x="580" y="110" width="96" height="30" rx="7" fill="#EBF2FE" /><text x="628" y="129">Middesk</text>
+      <rect x="580" y="148" width="96" height="30" rx="7" fill="#EBF2FE" /><text x="628" y="167">Trulioo</text>
+      <rect x="580" y="186" width="96" height="30" rx="7" fill="#EBF2FE" /><text x="628" y="205">Kyckr</text>
+      <rect x="580" y="224" width="96" height="30" rx="7" fill="#EBF2FE" /><text x="628" y="243">AU registries</text>
+      <rect x="580" y="262" width="96" height="30" rx="7" fill="#EBF2FE" /><text x="628" y="281">Screening lists</text>
+    </g>
+    <text x="628" y="100" text-anchor="middle" font-size="8" font-weight="700" fill="#9AA0B1" letter-spacing="1">SOURCES</text>
+    <g stroke="#4284FB" stroke-width="1.3" fill="none">
+      <path d="M 540.0 145.0 C 560.0 145.0 550.0 125.0 568.0 125.0 L 572.9 125.0" /><path d="M 540.0 145.0 L 573.4 160.8" /><path d="M 540.0 145.0 C 560.0 145.0 550.0 201.0 568.0 201.0 L 572.9 201.0" />
+      <path d="M 540.0 145.0 C 560.0 145.0 550.0 239.0 568.0 239.0 L 572.9 239.0" /><path d="M 540.0 229.0 C 560.0 229.0 550.0 277.0 568.0 277.0 L 572.9 277.0" />
+    </g>
+
+    
+    <path d="M 284.0 103.0 L 401.8 103.0" stroke="#4284FB" stroke-width="2.4" />
+    <circle cx="318" cy="90" r="8" fill="#4284FB" /><text x="318" y="93" text-anchor="middle" font-size="8.5" font-weight="800" fill="#fff">1</text>
+    <text x="330" y="93" font-size="8.2" fill="#4284FB" font-weight="700">details + app ID</text>
+
+    
+    <path d="M 410.0 261.0 L 292.2 261.0" stroke="#8A6CF0" stroke-width="2.4" />
+    <circle cx="318" cy="248" r="8" fill="#8A6CF0" /><text x="318" y="251" text-anchor="middle" font-size="8.5" font-weight="800" fill="#fff">2</text>
+    <text x="330" y="251" font-size="8.2" fill="#8A6CF0" font-weight="700">full results</text>
+
+    
+    <path d="M 286.0 369.0 L 402.2 369.0" stroke="#44B988" stroke-width="2" stroke-dasharray="5 3" />
+    <circle cx="318" cy="356" r="8" fill="#44B988" /><text x="318" y="359" text-anchor="middle" font-size="8.5" font-weight="800" fill="#fff">3</text>
+    <text x="330" y="359" font-size="8.2" fill="#2E8A63" font-weight="700">decisions</text>
+
+    
+    <path d="M 410.0 313.0 L 291.4 313.0" stroke="#8A6CF0" stroke-width="1.6" stroke-dasharray="4 3" />
+    <text x="312" y="306" font-size="8" fill="#8A6CF0">monitoring alerts</text>
+
+    
+    <path d="M 227.0 140.0 L 227.0 192.8" stroke="#0C1C2B" stroke-width="1.4" style="stroke:#9AA0B1" />
+    <text x="235" y="172" font-size="8" fill="#626679">submission</text>
+    <text x="235" y="183" font-size="8" fill="#626679">opens case</text>
+  <g><polygon points="168.0,62.0 160.0,65.4 160.0,58.6" fill="#4284FB" /><polygon points="154.0,308.0 146.8,311.0 146.8,305.0" fill="#4284FB" /><polygon points="578.0,125.0 570.7,128.1 570.7,121.9" fill="#4284FB" /><polygon points="578.0,163.0 570.1,162.6 572.7,157.1" fill="#4284FB" /><polygon points="578.0,201.0 570.7,204.1 570.7,197.9" fill="#4284FB" /><polygon points="578.0,239.0 570.7,242.1 570.7,235.9" fill="#4284FB" /><polygon points="578.0,277.0 570.7,280.1 570.7,273.9" fill="#4284FB" /><polygon points="408.0,103.0 399.1,106.7 399.1,99.3" fill="#4284FB" /><polygon points="286.0,261.0 294.9,257.3 294.9,264.7" fill="#8A6CF0" /><polygon points="408.0,369.0 399.7,372.5 399.7,365.5" fill="#44B988" /><polygon points="286.0,313.0 293.7,309.7 293.7,316.3" fill="#8A6CF0" /><polygon points="227.0,198.0 223.9,190.5 230.1,190.5" fill="#4284FB" /></g></svg>
+  <div class="figcap">Figure 1 — DAFF design architecture. Blue: applicant data in. Purple: results and events out. Green dashed: officer decisions written back for audit.</div>
+  </div>
+
+  <div class="grid3">
+    <div class="card tint"><h4><span class="num">1</span>In once</h4><p style="margin:0">ProviderHub sends the applicant's details and application ID to the FrankieOne API. Nothing is re-keyed between registries, spreadsheets and systems.</p></div>
+    <div class="card tint"><h4><span class="num" style="background:var(--purple)">2</span>Back in full</h4><p style="margin:0">The registry record, ownership, screening matches and documents land on the Dynamics applicant file, each with its source and time.</p></div>
+    <div class="card tint"><h4><span class="num" style="background:var(--green)">3</span>Decided in Dynamics</h4><p style="margin:0">Officers complete due diligence and the delegate approves in Dynamics. The decision updates the applicant file.</p></div>
+  </div>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">2</span></div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+  <div class="runner"><span><b>DAFF OTP</b> · Design architecture</span><span>Applicant flow</span></div>
+  <span class="eyebrow">03 · Applicant flow</span>
+  <h2>One OTP applicant, end to end</h2>
+  <p class="lede">The API calls are asynchronous and webhook-driven, so Dynamics stays current without polling. Dynamics is mapped to the FrankieOne data model once, and every case after that flows through automatically.</p>
+
+  <div class="fig">
+  <svg viewBox="0 0 680 380" width="100%">
+    <defs>
+      </defs>
+    <g font-size="9.4" font-weight="700">
+      <rect x="5" y="0" width="130" height="34" rx="7" fill="#fff" stroke="#0C1C2B" /><text x="70" y="21" text-anchor="middle" fill="#0C1C2B">ProviderHub</text>
+      <rect x="190" y="0" width="130" height="34" rx="7" fill="#0C1C2B" /><text x="255" y="21" text-anchor="middle" fill="#fff">FrankieOne API</text>
+      <rect x="370" y="0" width="120" height="34" rx="7" fill="#EBF2FE" /><text x="430" y="21" text-anchor="middle" fill="#0C1C2B">Sources</text>
+      <rect x="545" y="0" width="130" height="34" rx="7" fill="#86BC25" /><text x="610" y="21" text-anchor="middle" fill="#fff">Dynamics</text>
+    </g>
+    <g stroke="#C7CDD8" stroke-dasharray="3 4" stroke-width="1.2">
+      <line x1="70" y1="34" x2="70" y2="378" /><line x1="255" y1="34" x2="255" y2="378" /><line x1="430" y1="34" x2="430" y2="378" /><line x1="610" y1="34" x2="610" y2="378" />
+    </g>
+    <g font-size="8.6" fill="#0C1C2B">
+      <path d="M 70.0 62.0 L 245.6 62.0" stroke="#4284FB" stroke-width="1.6" />
+      <circle cx="84" cy="54" r="7" fill="#4284FB" /><text x="84" y="57" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">1</text>
+      <text x="96" y="57">applicant submitted: org details</text>
+      <path d="M 255.0 92.0 L 420.9 92.0" stroke="#4284FB" stroke-width="1.3" />
+      <circle cx="269" cy="84" r="7" fill="#4284FB" /><text x="269" y="87" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">2</text>
+      <text x="281" y="87">routed registry search</text>
+      <path d="M 255.0 118.0 L 420.9 118.0" stroke="#4284FB" stroke-width="1.3" />
+      <text x="281" y="113" fill="#626679" font-size="8">ownership, UBOs, officeholders</text>
+      <path d="M 255.0 144.0 L 420.9 144.0" stroke="#4284FB" stroke-width="1.3" />
+      <text x="281" y="139" fill="#626679" font-size="8">screen people: PEP, sanctions, media</text>
+      <path d="M 255.0 178.0 L 600.4 178.0" stroke="#8A6CF0" stroke-width="1.8" />
+      <circle cx="269" cy="170" r="7" fill="#8A6CF0" /><text x="269" y="173" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">3</text>
+      <text x="281" y="173" fill="#8A6CF0" font-weight="700">webhook + results → applicant file (with source and time)</text>
+      <rect x="560" y="198" width="100" height="40" rx="6" fill="#F4F9EA" stroke="#86BC25" />
+      <circle cx="560" cy="198" r="7" fill="#86BC25" /><text x="560" y="201" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">4</text>
+      <text x="610" y="215" text-anchor="middle" font-weight="700">Due diligence</text><text x="610" y="228" text-anchor="middle" font-size="7.8" fill="#626679">match resolution</text>
+      <path d="M 606.0 258.0 L 264.4 258.0" stroke="#44B988" stroke-width="1.6" stroke-dasharray="5 3" />
+      <text x="300" y="252" fill="#2E8A63" font-weight="700">officer decisions written back for audit</text>
+      <rect x="560" y="272" width="100" height="40" rx="6" fill="#0C1C2B" />
+      <circle cx="560" cy="272" r="7" fill="#86BC25" /><text x="560" y="275" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">5</text>
+      <text x="610" y="289" text-anchor="middle" font-weight="700" fill="#fff">Delegate approval</text><text x="610" y="302" text-anchor="middle" font-size="7.8" fill="#AFC0D3">updates applicant file</text>
+      <path d="M 255.0 340.0 L 600.6 340.0" stroke="#8A6CF0" stroke-width="1.6" stroke-dasharray="4 3" />
+      <circle cx="269" cy="332" r="7" fill="#8A6CF0" /><text x="269" y="335" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">6</text>
+      <text x="281" y="335" fill="#8A6CF0" font-weight="700">ongoing monitoring: new alert → applicant file re-opened</text>
+    </g>
+  <g><polygon points="251.0,62.0 243.3,65.3 243.3,58.7" fill="#4284FB" /><polygon points="426.0,92.0 418.7,95.1 418.7,88.9" fill="#4284FB" /><polygon points="426.0,118.0 418.7,121.1 418.7,114.9" fill="#4284FB" /><polygon points="426.0,144.0 418.7,147.1 418.7,140.9" fill="#4284FB" /><polygon points="606.0,178.0 598.0,181.4 598.0,174.6" fill="#8A6CF0" /><polygon points="259.0,258.0 266.7,254.7 266.7,261.3" fill="#44B988" /><polygon points="606.0,340.0 598.3,343.3 598.3,336.7" fill="#8A6CF0" /></g></svg>
+  <div class="figcap">Figure 2 — Sequence for one OTP applicant.</div>
+  </div>
+
+  <h3>What comes back on every applicant</h3>
+  <table>
+    <tr><th style="width:28%">Data</th><th>What Dynamics receives</th></tr>
+    <tr><td><b>Registry record</b></td><td>The entity as held by the registry, with which source it came from and when</td></tr>
+    <tr><td><b>Ownership</b></td><td>Officeholders, shareholders and ultimate beneficial owners, as a structure</td></tr>
+    <tr><td><b>Screening matches</b></td><td>PEP, sanctions and adverse media results for the business and the people behind it</td></tr>
+    <tr><td><b>Documents</b></td><td>Registry extracts and supporting documents attached to the applicant</td></tr>
+    <tr><td><b>Officer decisions</b></td><td>Every match resolution and approval, with who made it and when</td></tr>
+  </table>
+  <p style="margin-top:3mm">Everything arrives in one common data model, so Dynamics consumes a single schema rather than 26 different registry formats.</p>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">3</span></div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+  <div class="runner"><span><b>DAFF OTP</b> · Design architecture</span><span>Extensibility and next steps</span></div>
+  <span class="eyebrow">04 · Built to extend</span>
+  <h2>Change the approach without rewriting Dynamics</h2>
+  <p class="lede">Dynamics integrates once, to FrankieOne. Because the data stays consistent whichever source sits underneath, the Department can change its approach without rewriting the Dynamics integration.</p>
+
+  <div class="grid2" style="margin-bottom:6mm">
+    <div class="card"><span class="tag t-blue">Sources</span><h3>Add sources and route between them</h3><p style="margin:0">Add further registry sources and route between them, for a better chance of resolving entities in harder jurisdictions.</p></div>
+    <div class="card"><span class="tag t-amber">Risk</span><h3>Enhanced due diligence</h3><p style="margin:0">Introduce enhanced due diligence for higher-risk applicants as a workflow step, not a new integration.</p></div>
+    <div class="card"><span class="tag t-purple">People</span><h3>KYC on individuals</h3><p style="margin:0">Run KYC on directors, UBOs and treatment personnel, the future requirement flagged in the ATM.</p></div>
+    <div class="card"><span class="tag t-green">Screening</span><h3>Extend screening</h3><p style="margin:0">Extend PEP, sanctions and adverse media screening as the Department's requirements change.</p></div>
+  </div>
+
+  <h3>Hosting and data</h3>
+  <div class="grid3" style="margin-bottom:6mm">
+    <div class="card tint"><h4>Australian hosting</h4><p style="margin:0">Hosted in AWS Sydney, with backups in AWS Melbourne.</p></div>
+    <div class="card tint"><h4>Headless by design</h4><p style="margin:0">No Department officer needs FrankieOne portal access.</p></div>
+    <div class="card tint"><h4>Complete audit trail</h4><p style="margin:0">Every result and decision is held with its source and time.</p></div>
+  </div>
+
+  <h3>Next steps to submission</h3>
+  <table>
+    <tr><th style="width:6%">#</th><th style="width:54%">Action</th><th>Owner</th></tr>
+    <tr><td>1</td><td>Confirm the division of responsibilities and the assumptions on page 5</td><td>Deloitte (Ahsan) and FrankieOne (Dave)</td></tr>
+    <tr><td>2</td><td>Share ProviderHub integration points and the Dynamics data model</td><td>Deloitte</td></tr>
+    <tr><td>3</td><td>Map FrankieOne capability to KYIB-010 to KYIB-200 for the solution document</td><td>FrankieOne</td></tr>
+    <tr><td>4</td><td>Finalise the joint solution document</td><td>Joint, before the Fri 16 Oct, 2:00 pm close</td></tr>
+  </table>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">4</span></div>
+</section>
+
+
+<!-- PAGE 5 -->
+<section class="page">
+  <div class="runner"><span><b>DAFF OTP</b> · Design architecture</span><span>Assumptions</span></div>
+  <span class="eyebrow">05 · Assumptions to confirm</span>
+  <h2>What this design assumes</h2>
+  <p class="lede">This architecture is based on what we know today. The points below need confirming with Deloitte and the Department before the design is final. None of them changes FrankieOne's role; some change where the connection sits.</p>
+
+  <table>
+    <tr><th style="width:4%">#</th><th style="width:44%">Assumption</th><th style="width:34%">Why it matters</th><th>Confirm with</th></tr>
+    <tr><td>1</td><td><b>ProviderHub can call an external API</b>, or Deloitte can add that capability as part of its module.</td><td>The design has ProviderHub sending applicant details to FrankieOne.</td><td>Deloitte, Department</td></tr>
+    <tr><td>2</td><td><b>ProviderHub owns the connection to FrankieOne</b>, as drawn. The alternative is ProviderHub → Dynamics → FrankieOne.</td><td>One integration point (Dynamics) is simpler to build and support. If ProviderHub runs on the same Microsoft platform, the question goes away.</td><td>Deloitte</td></tr>
+    <tr><td>3</td><td><b>A shared application ID</b> is sent with each applicant and returned on every FrankieOne result.</td><td>Dynamics uses it to match results to the right applicant file.</td><td>Deloitte</td></tr>
+    <tr><td>4</td><td><b>The Department can receive FrankieOne webhooks</b> at an HTTPS endpoint, directly in Dynamics or through its own API gateway.</td><td>Results and monitoring alerts are pushed, not polled. Scheduled polling is the fallback if inbound webhooks are not allowed.</td><td>Department security, Deloitte</td></tr>
+    <tr><td>5</td><td><b>Officers work only in Dynamics.</b> FrankieOne's own case management is not used.</td><td>Keeps one system for officers, in line with the Department's existing infrastructure.</td><td>Department</td></tr>
+    <tr><td>6</td><td><b>Registry and ownership coverage</b> is confirmed for the countries OTP applicants come from.</td><td>Some jurisdictions do not return ownership or UBO data electronically from any source. Those need a document-upload fallback.</td><td>FrankieOne, Department</td></tr>
+    <tr><td>7</td><td><b>KYIB-010 to KYIB-200</b> are mapped line by line against FrankieOne capability.</td><td>The solution document needs explicit coverage per requirement.</td><td>FrankieOne</td></tr>
+    <tr><td>8</td><td><b>Hosting in AWS Sydney</b>, with backups in AWS Melbourne, meets the Department's data and security requirements.</td><td>Any security assessment the Department requires needs to be known now.</td><td>Department</td></tr>
+    <tr><td>9</td><td><b>Documents are stored</b> in the Department's document storage, linked from the applicant file.</td><td>Storing large files directly in Dynamics gets expensive.</td><td>Deloitte</td></tr>
+    <tr><td>10</td><td><b>Commercial model</b>: the Department contracts with Deloitte or directly with FrankieOne.</td><td>FrankieOne is flexible on either.</td><td>Deloitte, FrankieOne</td></tr>
+  </table>
+
+  <div class="foot"><span>Deloitte × FrankieOne · Commercial-in-confidence</span><span class="pn">5</span></div>
+</section>
+
+</body>
+</html>

@@ -40,7 +40,7 @@ export function BusinessSearchForm() {
     { name: 'FOX PTY. LTD.', abn: '37052121347', notes: '2 UBOs pass KYC' },
     { name: 'MR. FOX CO. PTY. LTD.', abn: '53638148811', notes: '2 directors pass KYC' },
     { name: 'TOLL PTY LIMITED', abn: '59000697861', notes: 'UBO is a PEP' },
-    { name: 'BOOTH CORPORATION PTY LTD', abn: '89060748156', notes: 'UBO is sanctioned' },
+    { name: 'BOOTH CORPORATION PTY LTD', abn: '650193865', notes: 'UBO is sanctioned' },
     { name: 'ULTRA TUNE AUSTRALIA PTY. LTD.', abn: '52065214708', notes: '1 UBO + 3 directors' },
     { name: 'ALPHABET TECHNOLOGIES PTY LTD', abn: '37615828816', notes: '3+ directors' },
     { name: 'THE FALCON COMPANY PTY. LTD.', abn: '54154382331', notes: '5 directors, blocking test' },
